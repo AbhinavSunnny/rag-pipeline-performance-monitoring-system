@@ -1,0 +1,41 @@
+name: rag-perf-monitor-step1
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg17@sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061
+    environment:
+      POSTGRES_USER: ${RAG_POSTGRES_USER:-rag_dev}
+      POSTGRES_PASSWORD: ${RAG_POSTGRES_PASSWORD:-rag_dev_local_only}
+      POSTGRES_DB: ${RAG_POSTGRES_DB:-rag_dev}
+    ports:
+      - "127.0.0.1:${RAG_POSTGRES_PORT:-5433}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "pg_isready -U ${RAG_POSTGRES_USER:-rag_dev} -d ${RAG_POSTGRES_DB:-rag_dev}",
+        ]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+    restart: unless-stopped
+
+  valkey:
+    image: valkey/valkey:8-alpine@sha256:082126f460d612af52b7266ca1b20e870a2f03487c680fabd1d6c053f6d2d6b1
+    command: ["valkey-server", "--appendonly", "yes"]
+    ports:
+      - "127.0.0.1:${RAG_VALKEY_PORT:-6380}:6379"
+    volumes:
+      - valkey_data:/data
+    healthcheck:
+      test: ["CMD", "valkey-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+  valkey_data:

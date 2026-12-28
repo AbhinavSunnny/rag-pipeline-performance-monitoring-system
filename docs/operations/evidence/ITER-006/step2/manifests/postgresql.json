@@ -1,0 +1,1103 @@
+{
+  "artefacts": [
+    {
+      "canonical_url": "https://github.com/postgres/postgres/blob/5c839a2a08b9b87a349be97371fac6c5a2873b10/COPYRIGHT",
+      "digest": "3d6af92ff8a4c2cdf69afb1cf44edea727922f5cd0cf8b5f72b11cdecac8fdfd",
+      "mime_type": "text/plain",
+      "name": "COPYRIGHT",
+      "object_key": "tenant/tenant_iter006_dev/sources/src_466315644e664e65b426d45075a4de4f/snap_6daa1ac3e0b444a7b4e1906717b1bb8e/artefacts/COPYRIGHT",
+      "size_bytes": 1198
+    }
+  ],
+  "commit_sha": "5c839a2a08b9b87a349be97371fac6c5a2873b10",
+  "created_at": "2026-12-28T14:56:08.525444Z",
+  "discovered_page_count": 106,
+  "licence": {
+    "attribution": "PostgreSQL 19.0 documentation (tag REL_19_0, commit 5c839a2a08b9b87a349be97371fac6c5a2873b10). PostgreSQL Licence; SPDX identifier confirmation remains an open follow-up. Observe the complete required notice and grant in all copies: Portions Copyright \u00a9 1996-2026, PostgreSQL Global Development Group. Portions Copyright \u00a9 1994, The Regents of the University of California. Permission to use, copy, modify, and distribute this software and its documentation for any purpose, without fee, and without a written agreement is hereby granted, provided that the above copyright notice and this paragraph and the following two paragraphs appear in all copies. IN NO EVENT SHALL THE UNIVERSITY OF CALIFORNIA BE LIABLE TO ANY PARTY FOR DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, INCLUDING LOST PROFITS, ARISING OUT OF THE USE OF THIS SOFTWARE AND ITS DOCUMENTATION, EVEN IF THE UNIVERSITY OF CALIFORNIA HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. THE UNIVERSITY OF CALIFORNIA SPECIFICALLY DISCLAIMS ANY WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. THE SOFTWARE PROVIDED HEREUNDER IS ON AN \"AS-IS\" BASIS, AND THE UNIVERSITY OF CALIFORNIA HAS NO OBLIGATIONS TO PROVIDE MAINTENANCE, SUPPORT, UPDATES, ENHANCEMENTS, OR MODIFICATIONS. Version-specific legal reference: https://www.postgresql.org/docs/19/legalnotice.html (not /docs/current/). No endorsement or trademark rights (PostgreSQL is a registered trademark of the PostgreSQL Community Association of Canada). Local development/testing only; manual approval-bound synchronisation only.",
+    "reference": "https://www.postgresql.org/docs/19/legalnotice.html",
+    "spdx": "PostgreSQL"
+  },
+  "manifest_digest": "35e11d6af5ced8d9e0414207abaa855f8330a9909797ce0b015e9acae3f7a1cd",
+  "manifest_version": 1,
+  "notes": {
+    "discovery": "links from https://www.postgresql.org/docs/19/index.html",
+    "scope": "PostgreSQL 19.0 documentation HTML under /docs/19/ (version-pinned)",
+    "selected_page_count": 106,
+    "truncated": false
+  },
+  "pages": [
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/acronyms.html",
+      "digest": "2a506a567edd121e83465e89d9a510ac570461f14544f1f4c69e9b1347c5fffb",
+      "doc_type": "html",
+      "filename": "acronyms.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 34267,
+      "title": "Appendix L. Acronyms"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/admin.html",
+      "digest": "137a1553497cd75f50ef48a78d3194059fd6f862c3e508e49ac62947f5b873e9",
+      "doc_type": "html",
+      "filename": "admin.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 31599,
+      "title": "Part III. Server Administration"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/appendix-obsolete.html",
+      "digest": "d6923ea4f2633a77a39a42514abc5269276f9d02f23b767a7b3d9ec526d4c24b",
+      "doc_type": "html",
+      "filename": "appendix-obsolete.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 13174,
+      "title": "Appendix O. Obsolete or Renamed Features"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/appendixes.html",
+      "digest": "0515ceaa3e94b821c89d817dd8d50b36e25ccdd1f574e033030314f95d8d0510",
+      "doc_type": "html",
+      "filename": "appendixes.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 27210,
+      "title": "Part VIII. Appendixes"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/archive-modules.html",
+      "digest": "c612a10c652070d9547ca0ceb4e2918ed5b2c8b4bc08878239997cc8d348cd7f",
+      "doc_type": "html",
+      "filename": "archive-modules.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 13094,
+      "title": "Chapter 49. Archive Modules"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/backup-manifest-format.html",
+      "digest": "4f2f6325cebcb16356933877b874bdd987816f796c67e4c8216ba92b22fadf6b",
+      "doc_type": "html",
+      "filename": "backup-manifest-format.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 12769,
+      "title": "Chapter 70. Backup Manifest Format"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/backup.html",
+      "digest": "f43270ee3ee0c219757e3863f3918a5ff0f97c92dc83d1a5a25962359f610d30",
+      "doc_type": "html",
+      "filename": "backup.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 17315,
+      "title": "Chapter 25. Backup and Restore"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/bgworker.html",
+      "digest": "b36556a969f1e2f0eb2bb493f292952b6ae74f61e7cf4958661af6a3312d35f8",
+      "doc_type": "html",
+      "filename": "bgworker.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 29677,
+      "title": "Chapter 46. Background Worker Processes"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/biblio.html",
+      "digest": "e71322a2772e1cc5de27c86057c914c4cd448521d5d688bd05a8c7cbc23beb0a",
+      "doc_type": "html",
+      "filename": "biblio.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 28716,
+      "title": "Bibliography"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/bki.html",
+      "digest": "889c2bca4a6630bc5364d292dc14ce4164facf1bab11c23d329cb3ba6eeabaad",
+      "doc_type": "html",
+      "filename": "bki.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 20265,
+      "title": "Chapter 68. System Catalog Declarations and Initial Contents"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/bookindex.html",
+      "digest": "53553c960c078c80a9f61927625a413686aa18031f15c4b15560d883f0598bd7",
+      "doc_type": "html",
+      "filename": "bookindex.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 589479,
+      "title": "Index"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/bug-reporting.html",
+      "digest": "7b6a9a7460ce97544ee44405fbb7e8f11000074072d4a7ea41e7cbc776a4421e",
+      "doc_type": "html",
+      "filename": "bug-reporting.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 31682,
+      "title": "5. Bug Reporting Guidelines"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/catalogs.html",
+      "digest": "674aabacc55ba34313bedf85eb9eeec8940a38431bbcb75a0f6bd42270488bf4",
+      "doc_type": "html",
+      "filename": "catalogs.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 23940,
+      "title": "Chapter 52. System Catalogs"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/charset.html",
+      "digest": "df577dcfdd864c35f29f2db3289a33f99b8cc5fdd3ed3ae8a28f2ad6327d22e3",
+      "doc_type": "html",
+      "filename": "charset.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 17423,
+      "title": "Chapter 23. Localization"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/client-authentication.html",
+      "digest": "05529202fab70debb6b2164363cce4ca6d19c5a87210aef62470842f35ad89eb",
+      "doc_type": "html",
+      "filename": "client-authentication.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 18860,
+      "title": "Chapter 20. Client Authentication"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/client-interfaces.html",
+      "digest": "5462aafa43af889bac24fdb7bcd7f9391da7a238d555f1a380f13187c2feb033",
+      "doc_type": "html",
+      "filename": "client-interfaces.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 30511,
+      "title": "Part IV. Client Interfaces"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/color.html",
+      "digest": "fd5659f77b122233cb3be1bce52bad8fef5150e48ba1d65cda73e248d2d76aa7",
+      "doc_type": "html",
+      "filename": "color.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 11167,
+      "title": "Appendix N. Color Support"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/contrib-prog.html",
+      "digest": "7783010e9426ba9ad4f6d10478cda64a3b6a74daba7ee5085c31d12fc6f1dfeb",
+      "doc_type": "html",
+      "filename": "contrib-prog.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 14336,
+      "title": "Appendix G. Additional Supplied Programs"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/contrib.html",
+      "digest": "dac0589a54ec60adbc383db5a4b8c17d0d582b5b3f5293761c874c9e0d9eb7e8",
+      "doc_type": "html",
+      "filename": "contrib.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 59882,
+      "title": "Appendix F. Additional Supplied Modules and Extensions"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/custom-scan.html",
+      "digest": "80d23d77558fd1d32a57b0230e9c075fed93052745c4e041f0c587288de407c4",
+      "doc_type": "html",
+      "filename": "custom-scan.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 14442,
+      "title": "Chapter 60. Writing a Custom Scan Provider"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/datatype.html",
+      "digest": "b1fdec9512580993ce350a5ba14996fd05c87ab8ecd8b40327fc416e0ec77319",
+      "doc_type": "html",
+      "filename": "datatype.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 36471,
+      "title": "Chapter 8. Data Types"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/datetime-appendix.html",
+      "digest": "4277471e3eaf510e191740e7538ac0f22295add4b3fdb20cdcc80fd809906993",
+      "doc_type": "html",
+      "filename": "datetime-appendix.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 16286,
+      "title": "Appendix B. Date/Time Support"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/ddl.html",
+      "digest": "92df9059a17ef7b739ca9202d1caeb88f83b5c1d5093309aeb8190e44e266458",
+      "doc_type": "html",
+      "filename": "ddl.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 20177,
+      "title": "Chapter 5. Data Definition"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/dml.html",
+      "digest": "34cd3b089149cd5dc6093b3eb61e21a101306d0de59c4785a79278bd6d7b4200",
+      "doc_type": "html",
+      "filename": "dml.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 14497,
+      "title": "Chapter 6. Data Manipulation"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/docguide.html",
+      "digest": "fc5a7c120b1c388b2ce8694019c3df1c337bb45028924024e8a2d0efa33bc781",
+      "doc_type": "html",
+      "filename": "docguide.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 17576,
+      "title": "Appendix J. Documentation"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/ecpg.html",
+      "digest": "8312cdb03e95ce9af2715403bcb5fef799e8fe189b1299f9ca894ef9ed5b76ec",
+      "doc_type": "html",
+      "filename": "ecpg.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 26268,
+      "title": "Chapter 34. ECPG \u2014 Embedded SQL in C"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/errcodes-appendix.html",
+      "digest": "946536becd37c7baf3dd2e106478200eb537932442c09525e10329fe013d960d",
+      "doc_type": "html",
+      "filename": "errcodes-appendix.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 66452,
+      "title": "Appendix A. PostgreSQL Error Codes"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/event-triggers.html",
+      "digest": "449bed4b93b2886adeeffd4a7d0408093d6eb9ec0c2c46ba16b8d321b013c65c",
+      "doc_type": "html",
+      "filename": "event-triggers.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 14727,
+      "title": "Chapter 38. Event Triggers"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/extend.html",
+      "digest": "419103f26dec5763ba634060b2df60d901c099544ca39e0d94bedcf995bba6ea",
+      "doc_type": "html",
+      "filename": "extend.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 27048,
+      "title": "Chapter 36. Extending SQL"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/external-projects.html",
+      "digest": "adbcb3c2460183ae69e7e11b79838a37f4838105d054b57732df742b5995b673",
+      "doc_type": "html",
+      "filename": "external-projects.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 14610,
+      "title": "Appendix H. External Projects"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/fdwhandler.html",
+      "digest": "96f4c36902ed92d61320f19f278e15744033ba7e8e512a870b6e05e7afda0cdc",
+      "doc_type": "html",
+      "filename": "fdwhandler.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 16769,
+      "title": "Chapter 58. Writing a Foreign Data Wrapper"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/features.html",
+      "digest": "f2d3d2b8929fa618c2c6294b26c0f87c7e495d0a047169359dc444f96f8751bd",
+      "doc_type": "html",
+      "filename": "features.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 20758,
+      "title": "Appendix D. SQL Conformance"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/functions.html",
+      "digest": "9bf96472fb5bd4b51fd22201e157ff83134f3b9f275a440c1f27a3027c805301",
+      "doc_type": "html",
+      "filename": "functions.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 29848,
+      "title": "Chapter 9. Functions and Operators"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/geqo.html",
+      "digest": "b7029905085bcbae63b958b9fea0928ecf1599d8b47c044ecc51de2fe90cd63d",
+      "doc_type": "html",
+      "filename": "geqo.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 15819,
+      "title": "Chapter 61. Genetic Query Optimizer"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/glossary.html",
+      "digest": "12e225b04d323b66fc9f4519f5fd13afc8ed234c30791bdf757b515b7f21076f",
+      "doc_type": "html",
+      "filename": "glossary.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 127773,
+      "title": "Appendix M. Glossary"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/high-availability.html",
+      "digest": "94d2877f45456508bee7a7e354519df0cd31fd7b229ddceddce3d7d73ed3c6c8",
+      "doc_type": "html",
+      "filename": "high-availability.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 20554,
+      "title": "Chapter 26. High Availability, Load Balancing, and Replication"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/history.html",
+      "digest": "2a62916b7404d824d56d37936547f0989da2b664537e3da99c467ba02cef7828",
+      "doc_type": "html",
+      "filename": "history.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 24429,
+      "title": "2. A Brief History of PostgreSQL"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/index.html",
+      "digest": "66fcbecf4f8e5e701195636988c579040d172559070d9fa6b44e34c2be22449d",
+      "doc_type": "html",
+      "filename": "index.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 25368,
+      "title": "PostgreSQL 19.0 Documentation"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/indexam.html",
+      "digest": "b167c52f34908f529446a531b4ba647905bd906d9ba50dea70923c96bd12f88a",
+      "doc_type": "html",
+      "filename": "indexam.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 17353,
+      "title": "Chapter 63. Index Access Method Interface Definition"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/indexes.html",
+      "digest": "c5af38a21a9377427ee6c58c833413bf3e30878e07911716865ec187aea82baa",
+      "doc_type": "html",
+      "filename": "indexes.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 16261,
+      "title": "Chapter 11. Indexes"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/indextypes.html",
+      "digest": "695a571b3eb02c1c8c200b532f15d32b1ff30bb348b12ffc0e2886f3e8183ff6",
+      "doc_type": "html",
+      "filename": "indextypes.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 13748,
+      "title": "Chapter 65. Built-in Index Access Methods"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/information-schema.html",
+      "digest": "b574cd36eb8f95071e4305abeb39452d9a3dab0b583ed6fa3f2c734ce70b24ca",
+      "doc_type": "html",
+      "filename": "information-schema.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 25540,
+      "title": "Chapter 35. The Information Schema"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/install-binaries.html",
+      "digest": "70460fb19f2ec45f1733e3dcc8ab860c50cbfaf182b970f1be2acbf7048b4001",
+      "doc_type": "html",
+      "filename": "install-binaries.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 11787,
+      "title": "Chapter 16. Installation from Binaries"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/installation.html",
+      "digest": "e17b22e5b17495477ad60b1c1f4e2ae08532ac17c0375883d85737e9b195bcee",
+      "doc_type": "html",
+      "filename": "installation.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 18578,
+      "title": "Chapter 17. Installation from Source Code"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/internals.html",
+      "digest": "8e5406a4e6a5d30f39e04259803a2f1f703a4759933db144e027b9c8d72afa3e",
+      "doc_type": "html",
+      "filename": "internals.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 40286,
+      "title": "Part VII. Internals"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/intro-whatis.html",
+      "digest": "24e8cac4b587928537adb8217dccb92d1f59b550dc06b8785a30fb2c72af9183",
+      "doc_type": "html",
+      "filename": "intro-whatis.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 15988,
+      "title": "1. What Is PostgreSQL?"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/jit.html",
+      "digest": "227f67df6853631ee696882edfc8a5f65fe1f202d499189e9745cff29bee46d6",
+      "doc_type": "html",
+      "filename": "jit.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 13084,
+      "title": "Chapter 30. Just-in-Time Compilation (JIT)"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/largeobjects.html",
+      "digest": "642f98bbf5e44a89c21baad58d4ce871e860d298723274285a983c391c2d06cb",
+      "doc_type": "html",
+      "filename": "largeobjects.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 17286,
+      "title": "Chapter 33. Large Objects"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/legalnotice.html",
+      "digest": "93a41e4db44010fe8b8a929c3b88d3e64681d2dda8ff115fcb3cfa7652875063",
+      "doc_type": "html",
+      "filename": "legalnotice.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 12712,
+      "title": "Legal Notice"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/libpq.html",
+      "digest": "868fe22e83b53b54b5790daf16f51e31ac1bb51e3af2480c79bfd670c777ef51",
+      "doc_type": "html",
+      "filename": "libpq.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 22985,
+      "title": "Chapter 32. libpq \u2014 C Library"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/limits.html",
+      "digest": "03c63a9660f9e1e1ec1bde43a77683f2994aa3d6db4d6c7363e51f21f4ac2f2a",
+      "doc_type": "html",
+      "filename": "limits.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 16212,
+      "title": "Appendix K. PostgreSQL Limits"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/logical-replication.html",
+      "digest": "4f58d6fd6cd2531d76ea920d8a8eacdcdd8b5aa1fcca50b039e893e23a09cc8d",
+      "doc_type": "html",
+      "filename": "logical-replication.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 20394,
+      "title": "Chapter 29. Logical Replication"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/logicaldecoding.html",
+      "digest": "c6f15330bda5de316ebaf63a7e82601335e52e59bc248e1636deed00ba01a6f3",
+      "doc_type": "html",
+      "filename": "logicaldecoding.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 17910,
+      "title": "Chapter 47. Logical Decoding"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/maintenance.html",
+      "digest": "cccd108da40f9d313727025f73ddd35c3ab1b230a03f8cbe559b97ddbad551f2",
+      "doc_type": "html",
+      "filename": "maintenance.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 18669,
+      "title": "Chapter 24. Routine Database Maintenance Tasks"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/managing-databases.html",
+      "digest": "dd8b8dd2955aa3b46de4c94b6b54f8b4dbdd14abf372b9b45a789947f8b25863",
+      "doc_type": "html",
+      "filename": "managing-databases.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 15838,
+      "title": "Chapter 22. Managing Databases"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/monitoring.html",
+      "digest": "24f8b3f56c0e9624f49cd6606ed9cd5cde32a1712fb007bd1c8b48199d1a7165",
+      "doc_type": "html",
+      "filename": "monitoring.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 23438,
+      "title": "Chapter 27. Monitoring Database Activity"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/mvcc.html",
+      "digest": "60ed242dbe767a276fb173965f12e522ae3183f2d82c12fe4f3f334fbb219134",
+      "doc_type": "html",
+      "filename": "mvcc.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 17051,
+      "title": "Chapter 13. Concurrency Control"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/nls.html",
+      "digest": "867c3bf6f263caf5073afbea507911f6f4eae66d9286ea3fe1aedfb1bf35a693",
+      "doc_type": "html",
+      "filename": "nls.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 15380,
+      "title": "Chapter 56. Native Language Support"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/notation.html",
+      "digest": "302d7684a04a4bdabcd1b5f22da66666a9683b08f4a43fcb6b31f28b5479d861",
+      "doc_type": "html",
+      "filename": "notation.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 14890,
+      "title": "3. Conventions"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/oauth-validators.html",
+      "digest": "d1fe0d47554e30321a5e1f71865e851c9aacabedd673fdb96d85d27e95c7f121",
+      "doc_type": "html",
+      "filename": "oauth-validators.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 13171,
+      "title": "Chapter 50. OAuth Validator Modules"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/overview.html",
+      "digest": "4e2abbd9f740e790282d0181a423f130e016ad4af2558e8947fbb05ad75d90b4",
+      "doc_type": "html",
+      "filename": "overview.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 16822,
+      "title": "Chapter 51. Overview of PostgreSQL Internals"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/parallel-query.html",
+      "digest": "11c72783c86f279d3cd0f23f990d2a30bb03d665c9611cf4d5329cbb7e471b52",
+      "doc_type": "html",
+      "filename": "parallel-query.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 13966,
+      "title": "Chapter 15. Parallel Query"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/performance-tips.html",
+      "digest": "1b926f39f9f3a6a06ac5f8673b4161f1788410aef14c8fdc620cfe393b6653c7",
+      "doc_type": "html",
+      "filename": "performance-tips.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 17696,
+      "title": "Chapter 14. Performance Tips"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/planner-stats-details.html",
+      "digest": "0772bc3cc2313c07fa3ecbf1fb72e80049e7655785b7a3a94b79afe4c0795534",
+      "doc_type": "html",
+      "filename": "planner-stats-details.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 15820,
+      "title": "Chapter 69. How the Planner Uses Statistics"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/plhandler.html",
+      "digest": "f9659a25c52083f3ef7ef2538363c8bae86ca09a255574f8410e2d6ee7e5fff2",
+      "doc_type": "html",
+      "filename": "plhandler.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 24485,
+      "title": "Chapter 57. Writing a Procedural Language Handler"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/plperl.html",
+      "digest": "90c81deeffbf02f5a6de2b282f4c84a6bf5147140bb999e5b8b74c95ea83e4e5",
+      "doc_type": "html",
+      "filename": "plperl.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 17980,
+      "title": "Chapter 43. PL/Perl \u2014 Perl Procedural Language"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/plpgsql.html",
+      "digest": "ac2928841b852bbf27f42a57c2741d7b42281ff375a80c71e2393b9658e878d8",
+      "doc_type": "html",
+      "filename": "plpgsql.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 22774,
+      "title": "Chapter 41. PL/pgSQL \u2014 SQL Procedural Language"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/plpython.html",
+      "digest": "9f265406d6a03ecd36790f43dbc08a008129384cb8b5724f5c88905d1eca5cd4",
+      "doc_type": "html",
+      "filename": "plpython.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 19243,
+      "title": "Chapter 44. PL/Python \u2014 Python Procedural Language"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/pltcl.html",
+      "digest": "6126c800857da0810d7e08794c73d985da511d20bd0d0e6969c0af2f614635cf",
+      "doc_type": "html",
+      "filename": "pltcl.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 16613,
+      "title": "Chapter 42. PL/Tcl \u2014 Tcl Procedural Language"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/preface.html",
+      "digest": "610af730c54f1f8a70a13cb567096dace421f4557ce00d4b7e8db0a0058e5c74",
+      "doc_type": "html",
+      "filename": "preface.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 17746,
+      "title": "Preface"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/protocol.html",
+      "digest": "8a2d394fbc3726a6e3a13214d29d89d4c0315149597c067ac28bcda6ba86dd78",
+      "doc_type": "html",
+      "filename": "protocol.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 20464,
+      "title": "Chapter 54. Frontend/Backend Protocol"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/queries.html",
+      "digest": "882c63a9381d8f2a38ecfbcb930aed20ce28eb7c95079c772d81abcc23838435",
+      "doc_type": "html",
+      "filename": "queries.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 17470,
+      "title": "Chapter 7. Queries"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/reference-client.html",
+      "digest": "a3b4e18dfe1c0afc45837eb1a1bae2c753fa7b0343cf6e0f283cd7ceb4f77188",
+      "doc_type": "html",
+      "filename": "reference-client.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 20251,
+      "title": "PostgreSQL Client Applications"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/reference-server.html",
+      "digest": "ac74aa1f93b6631f69dbc57248b315d20dd90b8b821dd04a8cf69799bece96f1",
+      "doc_type": "html",
+      "filename": "reference-server.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 18447,
+      "title": "PostgreSQL Server Applications"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/reference.html",
+      "digest": "a25c5f937729c99644f1cf2f7d3d63f10e3e29ab9a7fb2c58a75a130fb388a60",
+      "doc_type": "html",
+      "filename": "reference.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 56190,
+      "title": "Part VI. Reference"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/regress.html",
+      "digest": "abcd5a9449671fbdcd5e45ae665ae095545294b47c05fef38c186736c43c3ea3",
+      "doc_type": "html",
+      "filename": "regress.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 18171,
+      "title": "Chapter 31. Regression Tests"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/release.html",
+      "digest": "3c132818a0970a8419a3bd709025a87d69e60d1dcd1678d1bef7e27bbf3c9893",
+      "doc_type": "html",
+      "filename": "release.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 16640,
+      "title": "Appendix E. Release Notes"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/replication-origins.html",
+      "digest": "89faf9012c9e3bc4e5eb852da63f73df093f80c3110dfb686295a8472dc46c25",
+      "doc_type": "html",
+      "filename": "replication-origins.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 17185,
+      "title": "Chapter 48. Replication Progress Tracking"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/resources.html",
+      "digest": "cb193b57b4d45a5b8ef30753b5f99715de69c08cb0d2d4a4970ad22dc577fdcd",
+      "doc_type": "html",
+      "filename": "resources.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 15984,
+      "title": "4. Further Information"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/rules.html",
+      "digest": "d21a98ed3975f50d200c9f92a0476d1f81dc007afc4394f40dd50a03b59f0077",
+      "doc_type": "html",
+      "filename": "rules.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 17182,
+      "title": "Chapter 39. The Rule System"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/runtime-config.html",
+      "digest": "c4297a23e68c17c04e8f7bf08ba9c3d560e4e3be2c868ad43fa320a68fe97281",
+      "doc_type": "html",
+      "filename": "runtime-config.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 24815,
+      "title": "Chapter 19. Server Configuration"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/runtime.html",
+      "digest": "a09ba1043b30ac84ab045ec567ce856f51df7f6cf991536e253f5140849c272a",
+      "doc_type": "html",
+      "filename": "runtime.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 19780,
+      "title": "Chapter 18. Server Setup and Operation"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/server-programming.html",
+      "digest": "24021b0d19a80981e4d0bfb9a39b739bf8465fcfab56f11aaad5f83805379831",
+      "doc_type": "html",
+      "filename": "server-programming.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 29671,
+      "title": "Part V. Server Programming"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/source.html",
+      "digest": "6d1f5a1597383949c0134ce4ab52febaa8b91c4fe4a9df1614cc31f26ab4179d",
+      "doc_type": "html",
+      "filename": "source.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 15187,
+      "title": "Chapter 55. PostgreSQL Coding Conventions"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/sourcerepo.html",
+      "digest": "dc2ef80bd4490676b1d7e7a2ceff6cc4dd6a18aef95357ab6435a01930933c47",
+      "doc_type": "html",
+      "filename": "sourcerepo.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 14829,
+      "title": "Appendix I. The Source Code Repository"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/spi.html",
+      "digest": "51c9a56960763031d6f0fd2d161eb9483c3416303f52cac1da2d90d7698f304f",
+      "doc_type": "html",
+      "filename": "spi.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 27664,
+      "title": "Chapter 45. Server Programming Interface"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/sql-commands.html",
+      "digest": "39d38b3c021f27490f9e1035161ce55ba6286bebf56338894671657dddaa39c3",
+      "doc_type": "html",
+      "filename": "sql-commands.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 45863,
+      "title": "SQL Commands"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/sql-keywords-appendix.html",
+      "digest": "bff0ce2f0b5d29f105759548bdc8bb4e4bde744196a50218b41d303f091fc4b4",
+      "doc_type": "html",
+      "filename": "sql-keywords-appendix.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 201647,
+      "title": "Appendix C. SQL Key Words"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/sql-syntax.html",
+      "digest": "439679971eb267ab23856feee6161a9c1ec13fdb7a39710bfbfe7af135074e8d",
+      "doc_type": "html",
+      "filename": "sql-syntax.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 18273,
+      "title": "Chapter 4. SQL Syntax"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/sql.html",
+      "digest": "8ee5a9496d1499f367a13bbc5de70ff422da82eeb6f38012c4c145920ecc250f",
+      "doc_type": "html",
+      "filename": "sql.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 32069,
+      "title": "Part II. The SQL Language"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/storage.html",
+      "digest": "0cb73840dd3c2c223169ead9785640a4664083e1ac1a8aa4d966b042ecf9fa49",
+      "doc_type": "html",
+      "filename": "storage.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 15615,
+      "title": "Chapter 66. Database Physical Storage"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/tableam.html",
+      "digest": "10051d2a8db0be1b28b146a99adb8b4c792c49737689dac4305cca25b79729c5",
+      "doc_type": "html",
+      "filename": "tableam.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 17649,
+      "title": "Chapter 62. Table Access Method Interface Definition"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/tablesample-method.html",
+      "digest": "1c8f61e0c2507723fe9756397ae9eab3ad9e8e48ecd2f746810af855021270c5",
+      "doc_type": "html",
+      "filename": "tablesample-method.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 16387,
+      "title": "Chapter 59. Writing a Table Sampling Method"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/textsearch.html",
+      "digest": "ebb9cb08a1a3f3d7e915ee292788974cd3abc27e7ee7b3b854524fe39b794f10",
+      "doc_type": "html",
+      "filename": "textsearch.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 17889,
+      "title": "Chapter 12. Full Text Search"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/transactions.html",
+      "digest": "88fa3f7ced697b949a0328c32106fbc7ad8add648255bf9fe3c6c552c1c0adee",
+      "doc_type": "html",
+      "filename": "transactions.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 10926,
+      "title": "Chapter 67. Transaction Processing"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/triggers.html",
+      "digest": "acfb83af13b4c4346094175b6a7a3b583e0937c5df8ed89bcb7b4eb4b84d1471",
+      "doc_type": "html",
+      "filename": "triggers.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 15961,
+      "title": "Chapter 37. Triggers"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/tutorial-advanced.html",
+      "digest": "af804feb28f31391440692da47b684506135dee8586fbf735b62dd9b0d1378ae",
+      "doc_type": "html",
+      "filename": "tutorial-advanced.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 15080,
+      "title": "Chapter 3. Advanced Features"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/tutorial-sql.html",
+      "digest": "26942f795f0ef275f3fa693669293419cff851813cc5291fa8dcb1cb77c7414c",
+      "doc_type": "html",
+      "filename": "tutorial-sql.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 15178,
+      "title": "Chapter 2. The SQL Language"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/tutorial-start.html",
+      "digest": "0625127bfbdd32b45f3fb7214f4100ba60d106d75ea5f40ad1bbe7f928f852fa",
+      "doc_type": "html",
+      "filename": "tutorial-start.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 14661,
+      "title": "Chapter 1. Getting Started"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/tutorial.html",
+      "digest": "de5a0b430007afd79f5db64046740a3bc6c512f6fc8ae787f52b43e4a5164ec9",
+      "doc_type": "html",
+      "filename": "tutorial.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 17844,
+      "title": "Part I. Tutorial"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/typeconv.html",
+      "digest": "305e4a8506d8bc131d47fa19338121d62f3d29f7865e4a27d30650259c37f4c4",
+      "doc_type": "html",
+      "filename": "typeconv.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 16150,
+      "title": "Chapter 10. Type Conversion"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/user-manag.html",
+      "digest": "ba702a777c5be0790796e34714aafa69ca02afb8c677b918f2c49afb13831228",
+      "doc_type": "html",
+      "filename": "user-manag.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 16249,
+      "title": "Chapter 21. Database Roles"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/views.html",
+      "digest": "4c286649bdd40aaf8851f9fdefaae289dda7e55ce941ae29dc0465a27f1cdf76",
+      "doc_type": "html",
+      "filename": "views.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 17002,
+      "title": "Chapter 53. System Views"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/wal-for-extensions.html",
+      "digest": "ba40a296a1a8baf792fb568e6868a7659f31562acd7a7d65cbdf0e79939c4eaf",
+      "doc_type": "html",
+      "filename": "wal-for-extensions.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 11461,
+      "title": "Chapter 64. Write Ahead Logging for Extensions"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/wal.html",
+      "digest": "e263f875f0f26cdacae24e21542c32916f93f257ed26d508ab545c1d1aa4e3ef",
+      "doc_type": "html",
+      "filename": "wal.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 15823,
+      "title": "Chapter 28. Reliability and the Write-Ahead Log"
+    },
+    {
+      "canonical_url": "https://www.postgresql.org/docs/19/xplang.html",
+      "digest": "358ba6657a79c5795add4bcfa5ca7c8192533c1600f1357812a28160f18f06d9",
+      "doc_type": "html",
+      "filename": "xplang.html",
+      "http_status": 200,
+      "mime_type": "text/html",
+      "size_bytes": 16920,
+      "title": "Chapter 40. Procedural Languages"
+    }
+  ],
+  "selected_page_count": 106,
+  "snapshot_date": "2026-12-28",
+  "snapshot_id": "snap_6daa1ac3e0b444a7b4e1906717b1bb8e",
+  "snapshot_limits": {
+    "max_page_bytes": 1048576,
+    "max_pages": 200,
+    "max_total_bytes": 5242880
+  },
+  "source_id": "src_466315644e664e65b426d45075a4de4f",
+  "source_name": "PostgreSQL",
+  "source_version_id": "srcv_840be2390d5c4230a94fc5fe9bf34d92",
+  "truncated": false,
+  "version_label": "19.0"
+}

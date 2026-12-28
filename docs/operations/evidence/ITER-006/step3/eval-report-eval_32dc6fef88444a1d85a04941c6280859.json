@@ -1,0 +1,360 @@
+{
+  "cases": [
+    {
+      "answer_id": "ans_50afb20f184c48a8a7ae7d989895a3d1",
+      "answer_text": "A scope is identified by a (name, version, schema_url, attributes) tuple, where version, schema_url, and attributes are optional. cope name and version are added as otel_scope_name and otel_scope_version labels on every metric point.",
+      "answered": true,
+      "case_id": "sup-opentelemetry-01",
+      "citation_valid": true,
+      "expected_key_passages": [
+        "chunk_ff14a086f88a4aeeac5f191de8a46be3"
+      ],
+      "expected_outcome": "answered",
+      "expected_reason_code": null,
+      "groundedness": 1.0,
+      "notes": null,
+      "outcome": "answered",
+      "outcome_match": true,
+      "question": "What does the documentation state about: ## How a scope is defined A scope is identified by a (name, version, schema_url, attributes) tuple, where version, schema_url, and attributes are optional?",
+      "reason_code": null,
+      "request_id": "req_e4551783da7d44a6b04c410840ea593b",
+      "retrieved_chunk_ids": [
+        "chunk_ff14a086f88a4aeeac5f191de8a46be3",
+        "chunk_5fe50401ed1a417689e9e042f11f67c9",
+        "chunk_c7a617ef666246b88d4d23c787e499c4",
+        "chunk_043d3b906a6d4b6eba93dd6bfad9ce9e",
+        "chunk_3f3e231b6d1945b9afc31973c21ed1a5"
+      ]
+    },
+    {
+      "answer_id": "ans_25f28b91edc943d79a96aded9497832c",
+      "answer_text": "title: Using Metrics and Traces to diagnose a memory leak linkTitle: Diagnosing memory leaks aliases: - Exports metrics and traces to the observability vendor via OTLP",
+      "answered": true,
+      "case_id": "sup-opentelemetry-02",
+      "citation_valid": true,
+      "expected_key_passages": [
+        "chunk_e000a0f2cf494eaba2e613b15309525e"
+      ],
+      "expected_outcome": "answered",
+      "expected_reason_code": null,
+      "groundedness": 1.0,
+      "notes": null,
+      "outcome": "answered",
+      "outcome_match": true,
+      "question": "What does the documentation state about: title: Using Metrics and Traces to diagnose a memory leak linkTitle: Diagnosing memory leaks aliases: - ../scenarios/recommendation-cache - ../scenarios/recommendation_cache Application telemetry, such as the kind that O?",
+      "reason_code": null,
+      "request_id": "req_4afb87c678074ae685b6e2665d20e3bb",
+      "retrieved_chunk_ids": [
+        "chunk_e000a0f2cf494eaba2e613b15309525e",
+        "chunk_408264720672458e8abb49698bffda72",
+        "chunk_eead17a788744b8699a1734b65ff62c8",
+        "chunk_5f45e8514b38446fb53338ed9a413f39",
+        "chunk_163dedae82134b30a6000e4486e40e8b"
+      ]
+    },
+    {
+      "answer_id": "ans_463033d021134c808606f79bf8b28895",
+      "answer_text": "--------------------------------------------------------------------------------------------------------------------------------- | | accounting             | .NET       | Processes incoming orders and count the sum of all orders (mock/). OpenTelemetry for .NET supports all officially supported versions of .NET and .NET Framework except for .NET Framework 3.5 SP1.",
+      "answered": true,
+      "case_id": "sup-opentelemetry-03",
+      "citation_valid": true,
+      "expected_key_passages": [
+        "chunk_d0f790e2304144a98e14a38c0e94c41a"
+      ],
+      "expected_outcome": "answered",
+      "expected_reason_code": null,
+      "groundedness": 1.0,
+      "notes": null,
+      "outcome": "answered",
+      "outcome_match": true,
+      "question": "What does the documentation state about: --------------------------------------------------------------------------------------------------------------------------------- | | accounting | .NET | Processes incoming orders and count the sum of all orders (mock/)?",
+      "reason_code": null,
+      "request_id": "req_75209e68a2b942b692a5d17614575688",
+      "retrieved_chunk_ids": [
+        "chunk_d0f790e2304144a98e14a38c0e94c41a",
+        "chunk_2989329428d8440ebb6f2e30a5de84f3",
+        "chunk_c6f1ad9144ef425f9960d4ab37374542",
+        "chunk_4b8f743cebd0485380efc90fad16b276",
+        "chunk_1a6029ef062a481f88e2c82b6761e278"
+      ]
+    },
+    {
+      "answer_id": "ans_fefbef7536424b259ea90e8a63e158b7",
+      "answer_text": "The following sections will guide you through the planning phase discussing which components to scale, how to determine when it\u2019s time to scale up, and how to execute the plan. If you want to track the amount of time since something happened, export the Unix timestamp at which it happened - not the time since it happened.",
+      "answered": true,
+      "case_id": "sup-opentelemetry-04",
+      "citation_valid": true,
+      "expected_key_passages": [
+        "chunk_5b0f5052108d41c1a45946ea2e3f3075"
+      ],
+      "expected_outcome": "answered",
+      "expected_reason_code": null,
+      "groundedness": 1.0,
+      "notes": null,
+      "outcome": "answered",
+      "outcome_match": true,
+      "question": "What does the documentation state about: The following sections will guide you through the planning phase discussing which components to scale, how to determine when it\u2019s time to scale up, and how to execute the plan?",
+      "reason_code": null,
+      "request_id": "req_d940494dfb5149079289add9b78396df",
+      "retrieved_chunk_ids": [
+        "chunk_5b0f5052108d41c1a45946ea2e3f3075",
+        "chunk_aed65ff3b16f4495b8517756d6a28b26",
+        "chunk_e22f362bbcd449b0b234a0e6cfdd6dfc",
+        "chunk_1586d0eb54d74cd3a9d07ff0970fa8a8",
+        "chunk_1c6dfd13660f47d9a62c1c861d76aa4e"
+      ]
+    },
+    {
+      "answer_id": "ans_17c25792dc724300929bbe4c9ce9ca03",
+      "answer_text": "This chapter covers how one creates the database structures that will hold one's data. The previous chapter discussed how to create tables and other structures to hold your data.",
+      "answered": true,
+      "case_id": "sup-postgresql-01",
+      "citation_valid": true,
+      "expected_key_passages": [
+        "chunk_15649c92576a4b61b4d9f378fe3d39f5"
+      ],
+      "expected_outcome": "answered",
+      "expected_reason_code": null,
+      "groundedness": 1.0,
+      "notes": null,
+      "outcome": "answered",
+      "outcome_match": true,
+      "question": "What does the documentation state about: This chapter covers how one creates the database structures that will hold one's data?",
+      "reason_code": null,
+      "request_id": "req_849bdbccd40a433f8f554e6a3248cff6",
+      "retrieved_chunk_ids": [
+        "chunk_15649c92576a4b61b4d9f378fe3d39f5",
+        "chunk_a59fe5e6bff54a8499546d20cb15969a",
+        "chunk_b6b1a977375f4ca88dfce83cb9ee711b",
+        "chunk_d93e80d6077e4a9f9396d4c32851793e",
+        "chunk_371bfc12ebdf41d4ab220c583b38895f"
+      ]
+    },
+    {
+      "answer_id": "ans_bc98937dd1fb44b38756501fb93379b0",
+      "answer_text": "other SQL database management systems, and in many cases this functionality is compatible and consistent between the various implementations. cepts remote connections might have many database users who have no local operating system account, and in such cases there need be no connection between database user names and OS user names.",
+      "answered": true,
+      "case_id": "sup-postgresql-02",
+      "citation_valid": true,
+      "expected_key_passages": [
+        "chunk_c7f0b8fa1fcf4bf3b1c553e1ae7ec6ad"
+      ],
+      "expected_outcome": "answered",
+      "expected_reason_code": null,
+      "groundedness": 1.0,
+      "notes": null,
+      "outcome": "answered",
+      "outcome_match": true,
+      "question": "What does the documentation state about: other SQL database management systems, and in many cases this functionality is compatible and consistent between the various implementations?",
+      "reason_code": null,
+      "request_id": "req_ea5f479b6492460588fcbb45e3af7503",
+      "retrieved_chunk_ids": [
+        "chunk_c7f0b8fa1fcf4bf3b1c553e1ae7ec6ad",
+        "chunk_12f252a265e3419da5dcb29a2f5c99b1",
+        "chunk_c095365c7cdb442094db029cc60f94e3",
+        "chunk_c4ae272f89f94ab3a001acba2cd961cd",
+        "chunk_afbb36dc345b46a5b3ae6e6f87fe0209"
+      ]
+    },
+    {
+      "answer_id": "ans_89d67d30d91d4df28efece18e47862ce",
+      "answer_text": "Written by Martin Utesch (<utesch@aut.tu-freiberg.de>) for the Institute of Automatic Control at the University of Mining and Technology in Freiberg, Germany. If you have a problem with the documentation, the best place to report it is the documentation mailing list <pgsql-docs@lists.postgresql.org>.",
+      "answered": true,
+      "case_id": "sup-postgresql-03",
+      "citation_valid": true,
+      "expected_key_passages": [
+        "chunk_72db6760757b4fd4950b0316dd20303b"
+      ],
+      "expected_outcome": "answered",
+      "expected_reason_code": null,
+      "groundedness": 1.0,
+      "notes": null,
+      "outcome": "answered",
+      "outcome_match": true,
+      "question": "What does the documentation state about: Written by Martin Utesch (<utesch@aut.tu-freiberg.de>) for the Institute of Automatic Control at the University of Mining and Technology in Freiberg, Germany?",
+      "reason_code": null,
+      "request_id": "req_43cab4eda5e84320b6fe6bfc888be7ca",
+      "retrieved_chunk_ids": [
+        "chunk_72db6760757b4fd4950b0316dd20303b",
+        "chunk_d6c783afa96b482bb12154898e43ca51",
+        "chunk_ea992f9ab5d342eead9289f9a40b650e",
+        "chunk_a64d1375d78243d5b00952bfeff06bbc",
+        "chunk_6ca2afd4a7604f71b6a50ec6075f9e37"
+      ]
+    },
+    {
+      "answer_id": "ans_fda6a9f86df14c739f46f19104e1f2e2",
+      "answer_text": "This chapter provides general information about writing trigger functions. The information schema (Chapter 35) provides an alternative set of views which overlap the functionality of the system views.",
+      "answered": true,
+      "case_id": "sup-postgresql-04",
+      "citation_valid": true,
+      "expected_key_passages": [
+        "chunk_6d2ed0664f61463ca8a6b2beb5b382ea"
+      ],
+      "expected_outcome": "answered",
+      "expected_reason_code": null,
+      "groundedness": 1.0,
+      "notes": null,
+      "outcome": "answered",
+      "outcome_match": true,
+      "question": "What does the documentation state about: Table of Contents This chapter provides general information about writing trigger functions?",
+      "reason_code": null,
+      "request_id": "req_642a15b520254e4b8cc4f45ae531acec",
+      "retrieved_chunk_ids": [
+        "chunk_6d2ed0664f61463ca8a6b2beb5b382ea",
+        "chunk_f273ac8bb7df473792fec4e5d090ce5f",
+        "chunk_57fd489ecaec42e88bde79c54f829d9a",
+        "chunk_0a37b15656e24c09a08115436e1b105e",
+        "chunk_ebf64250f7214115870117a651537b4a"
+      ]
+    },
+    {
+      "answer_id": "ans_1e9c8f7907d9478f9b280b29cdf9b44a",
+      "answer_text": "Fill out the appropriate information at the prompts, and make sure to enter example.com at the Common Name prompt. ily name as the label name and the state name as the label value.",
+      "answered": true,
+      "case_id": "sup-prometheus-01",
+      "citation_valid": true,
+      "expected_key_passages": [
+        "chunk_8157779c7fe144919a5b29cc9fa814f9"
+      ],
+      "expected_outcome": "answered",
+      "expected_reason_code": null,
+      "groundedness": 1.0,
+      "notes": null,
+      "outcome": "answered",
+      "outcome_match": true,
+      "question": "What does the documentation state about: ample.com.key \\ -out example.com.crt Fill out the appropriate information at the prompts, and make sure to enter example.com at the Common Name prompt?",
+      "reason_code": null,
+      "request_id": "req_190497eb552547778739c207df692927",
+      "retrieved_chunk_ids": [
+        "chunk_8157779c7fe144919a5b29cc9fa814f9",
+        "chunk_8f2547fc444c44638170cf5474bce327",
+        "chunk_92943030f2514293abef3024fd243c21",
+        "chunk_3b56036e8e394da4b8f6aed393501fbe",
+        "chunk_75549eccdc1b4167b1e14d012473a42e"
+      ]
+    },
+    {
+      "answer_id": "ans_0caa0139e4274041a5c8e25eb3915d6e",
+      "answer_text": "In addition to client libraries and exporters and related libraries, there are numerous other generic integration points in Prometheus. ## title: Grafana support for Prometheus nav_title: Grafana sort_rank: 2",
+      "answered": true,
+      "case_id": "sup-prometheus-02",
+      "citation_valid": true,
+      "expected_key_passages": [
+        "chunk_b607821762c74a189843f06392908c55"
+      ],
+      "expected_outcome": "answered",
+      "expected_reason_code": null,
+      "groundedness": 1.0,
+      "notes": null,
+      "outcome": "answered",
+      "outcome_match": true,
+      "question": "What does the documentation state about: ## title: Integrations sort_rank: 5 In addition to client libraries and exporters and related libraries, there are numerous other generic integration points in Prometheus?",
+      "reason_code": null,
+      "request_id": "req_815a6fb571f94779b7af1900da5567d1",
+      "retrieved_chunk_ids": [
+        "chunk_b607821762c74a189843f06392908c55",
+        "chunk_4db7d90b9dbb4aeb986016f45a8c3cba",
+        "chunk_1bd00c9985e14dc2bcfc48f1ceb4a1cf",
+        "chunk_128766c83f2f4f42846b4a58b9a4c851",
+        "chunk_7d458c841249454e878e76c0a370c28a"
+      ]
+    },
+    {
+      "answer_id": "ans_9c37b074563a4978b965fcd83d00b419",
+      "answer_text": "- let the blackbox exporter run basic metric queries against the Prometheus website, - run the blackbox exporter as an example of the pattern,",
+      "answered": true,
+      "case_id": "sup-prometheus-03",
+      "citation_valid": true,
+      "expected_key_passages": [
+        "chunk_fb405ee167b044d79f2d11b04b251ae1"
+      ],
+      "expected_outcome": "answered",
+      "expected_reason_code": null,
+      "groundedness": 1.0,
+      "notes": null,
+      "outcome": "answered",
+      "outcome_match": true,
+      "question": "What does the documentation state about: query module for the blackbox exporter, - let the blackbox exporter run basic metric queries against the Prometheus website, - examine a popular pattern of configuring Prometheus to scrape exporters using relabeling?",
+      "reason_code": null,
+      "request_id": "req_2fbfa5b7b2b347dcaae48e142ad71710",
+      "retrieved_chunk_ids": [
+        "chunk_fb405ee167b044d79f2d11b04b251ae1",
+        "chunk_93f1e902e0cc4cc4817fb41c1560ffb8",
+        "chunk_c83175f5ec854c6783c0df8784c34d8c",
+        "chunk_7596056f9fb541b5b09a382428033616",
+        "chunk_742c189755e2403a8202d058707c79a2"
+      ]
+    },
+    {
+      "answer_id": "ans_509885c497d74e5c9a764bd0be6e8410",
+      "answer_text": "Some of these exporters are maintained as part of the official Prometheus GitHub organization, those are marked as official, others are externally contributed and maintained. Currently (2026-06-15), there are three official Prometheus instrumentation libraries supporting native histograms:",
+      "answered": true,
+      "case_id": "sup-prometheus-04",
+      "citation_valid": true,
+      "expected_key_passages": [
+        "chunk_9912e2d3ff0c43059e6199c58ab6bc10"
+      ],
+      "expected_outcome": "answered",
+      "expected_reason_code": null,
+      "groundedness": 1.0,
+      "notes": null,
+      "outcome": "answered",
+      "outcome_match": true,
+      "question": "What does the documentation state about: ## Third-party exporters Some of these exporters are maintained as part of the official Prometheus GitHub organization, those are marked as official, others are externally contributed and maintained?",
+      "reason_code": null,
+      "request_id": "req_b65e0aef131c49d1947321d2976cab05",
+      "retrieved_chunk_ids": [
+        "chunk_9912e2d3ff0c43059e6199c58ab6bc10",
+        "chunk_c41260a804cf4cfca1a7ff06205b21c9",
+        "chunk_183bac2bdee448a4a3c1da71d582b0e8",
+        "chunk_a3b4ffb762d0470da46201b75124f483",
+        "chunk_36c86d91b7c040d0a8f27c4055445b4f"
+      ]
+    }
+  ],
+  "data_classification": "evaluation",
+  "dataset_id": "ds_cac7df394ac442df97cd619d3310768d",
+  "dataset_version": "2026-12-28.1",
+  "eval_run_id": "eval_32dc6fef88444a1d85a04941c6280859",
+  "gate_checks": {
+    "min_citation_validity": {
+      "actual": 1.0,
+      "metric": "citation_validity",
+      "pass": true,
+      "threshold": 1.0
+    },
+    "min_groundedness": {
+      "actual": 1.0,
+      "metric": "faithfulness_groundedness",
+      "pass": true,
+      "threshold": 0.9
+    },
+    "min_outcome_accuracy": {
+      "actual": 1.0,
+      "metric": "outcome_accuracy",
+      "pass": true,
+      "threshold": 1.0
+    }
+  },
+  "gate_result": "pass",
+  "generated_at": "2026-12-28T15:34:40.892892Z",
+  "index_access_mode": "read_only_production_index",
+  "index_manifest_digest_snapshot": "43a2c9b9160395c4675c950ef3765c6646eed7a99ca6bcaaa41781ddf5bede05",
+  "index_version_id": "idx_ebf2fd84cb814633b4eb6213c09e44f2",
+  "kb_id": "kb_external_docs_test",
+  "mode": "answer",
+  "scores": {
+    "abstention_reason_accuracy": 0.0,
+    "answer_relevance": 0.871991,
+    "case_count": 12,
+    "citation_validity": 1.0,
+    "context_precision": 0.2,
+    "context_recall": 1.0,
+    "faithfulness_groundedness": 1.0,
+    "hit_at_k": 1.0,
+    "mrr": 1.0,
+    "outcome_accuracy": 1.0,
+    "retrieval_case_count": 12
+  }
+}

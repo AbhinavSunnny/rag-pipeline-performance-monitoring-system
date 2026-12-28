@@ -1,0 +1,535 @@
+{
+  "api_base_url": "http://127.0.0.1:8010",
+  "authorization": {
+    "ingestion_service": {
+      "authorized_kb_ids": [
+        "kb_external_docs_test"
+      ],
+      "capabilities": [
+        "manage_kb",
+        "manage_sources",
+        "sync_source"
+      ],
+      "has_approval_capability": false
+    },
+    "owner": {
+      "authorized_kb_ids": [
+        "kb_external_docs_test"
+      ],
+      "capabilities": [
+        "approve.source_registry_change",
+        "ask_question",
+        "manage_document",
+        "manage_kb",
+        "manage_sources",
+        "sync_source",
+        "upload_document",
+        "view_audit",
+        "view_operations"
+      ],
+      "roles": [
+        "tenant_admin"
+      ]
+    },
+    "viewer": {
+      "authorized_kb_ids": [
+        "kb_external_docs_test"
+      ],
+      "capabilities": [
+        "ask_question"
+      ],
+      "registry_change_attempt_status": 403,
+      "roles": [
+        "viewer"
+      ],
+      "sync_attempt_code": "insufficient_capability",
+      "sync_attempt_status": 403
+    }
+  },
+  "backend_health": {
+    "health": {
+      "status": "ok"
+    },
+    "ready": {
+      "status": "ready"
+    }
+  },
+  "citations": {
+    "OpenTelemetry": {
+      "answer_id": "ans_a6ad573383d34490a35586c3b54d83d0",
+      "answer_text_excerpt": "The OpenTelemetry SDKs can emit their own internal metrics (using the experimental otel.sdk.* semantic conventions) that describe how the SDK is behaving \u2014 for example whether a service is dropping telemetry, how long exports take, or wheth",
+      "attempted_questions": 1,
+      "citation": {
+        "chunk_id": "chunk_6f7098a4d1204bb59462927b785d4514",
+        "citation_id": "cit_39fd0bcbc0f14e5fbcd40563b420976a",
+        "doc_id": "doc_7bb004a486894749a4cdf33131bc64fd",
+        "doc_version_id": "docv_463ce42ffd77460abddb266ebfdb587d",
+        "resolved": true,
+        "source": {
+          "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/compatibility/migration/_index.md",
+          "kind": "preloaded",
+          "licence_spdx": "CC-BY-4.0",
+          "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+          "source_version_label": "2026.09"
+        }
+      },
+      "question": "## title: Self-Observability Dashboard The OpenTelemetry SDKs can emit their own internal metrics (using the experimental otel.sdk.* semantic conventions) that describe how the SDK is behaving \u2014 for example whether a ser?",
+      "source": "OpenTelemetry",
+      "status": "answered"
+    },
+    "PostgreSQL": {
+      "answer_id": "ans_de02e3f9f9624b7b902405b86453fd08",
+      "answer_text_excerpt": "This chapter explains how to control the reliability of PostgreSQL, including details about the Write-Ahead Log. If you see anything in the documentation that is not correct, does not match your experience with the particular feature or req",
+      "attempted_questions": 1,
+      "citation": {
+        "chunk_id": "chunk_0124d9ff2c394b64b0b92a0ef1d32b7b",
+        "citation_id": "cit_0e8f3afa092142379254bc4029cb791e",
+        "doc_id": "doc_02f734ea1b81417dbe7d884b6f6c6ca5",
+        "doc_version_id": "docv_b26b2875074047e8b03f255ef8199ab8",
+        "resolved": true,
+        "source": {
+          "canonical_url": "https://www.postgresql.org/docs/19/wal.html",
+          "kind": "preloaded",
+          "licence_spdx": "PostgreSQL",
+          "source_id": "src_466315644e664e65b426d45075a4de4f",
+          "source_version_label": "19.0"
+        }
+      },
+      "question": "Table of Contents This chapter explains how to control the reliability of PostgreSQL, including details about the Write-Ahead Log. If you see anything in the documentation that is not correct, does not match your experie?",
+      "source": "PostgreSQL",
+      "status": "answered"
+    },
+    "Prometheus": {
+      "answer_id": "ans_2524eb44a6644b47ad7df89308d170d5",
+      "answer_text_excerpt": "Prometheus can discover targets in a Docker Swarm cluster, as of v2.20.0. We will assume that Prometheus runs on a Docker Swarm manager node and has access to the Docker socket at /var/run/docker.sock.",
+      "attempted_questions": 1,
+      "citation": {
+        "chunk_id": "chunk_32c54b4c41464ac49c9d8e9756250812",
+        "citation_id": "cit_8a56b95b5bc94193bfc633f6d7192bf1",
+        "doc_id": "doc_38f0681b20064a8cadfe19e0a0b53471",
+        "doc_version_id": "docv_93fedcb7097c42a2856802d9811ebef1",
+        "resolved": true,
+        "source": {
+          "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/guides/dockerswarm.md",
+          "kind": "preloaded",
+          "licence_spdx": "Apache-2.0",
+          "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+          "source_version_label": "commit-2397028e2a89"
+        }
+      },
+      "question": "## title: Docker Swarm sort_rank: 1 Prometheus can discover targets in a Docker Swarm cluster, as of v2.20.0. This guide demonstrates how to use that service discovery mechanism. ## Docker Swarm service discovery archite?",
+      "source": "Prometheus",
+      "status": "answered"
+    }
+  },
+  "deferred_sources": {
+    "Docker": {
+      "enabled": false,
+      "licence_spdx": null,
+      "source_id": "src_dfed4a286e2e405985effee56f26f92e",
+      "status": "pending_verification",
+      "sync_attempt_code": "source_disabled",
+      "sync_attempt_status": 409
+    },
+    "FastAPI": {
+      "enabled": false,
+      "licence_spdx": null,
+      "source_id": "src_8b68294ee3c84c23add1caa0f3334d0c",
+      "status": "pending_verification",
+      "sync_attempt_code": "source_disabled",
+      "sync_attempt_status": 409
+    }
+  },
+  "frontend_url": "http://127.0.0.1:8510",
+  "generated_at": "2026-12-28T14:57:13.881453Z",
+  "kb": "kb_external_docs_test",
+  "registration": {
+    "Docker": {
+      "approval_decision": "existing",
+      "change": null,
+      "source": {
+        "canonical_location": "https://docs.docker.com/",
+        "enabled": false,
+        "licence_reference": null,
+        "licence_spdx": null,
+        "name": "Docker",
+        "publisher": "Docker Inc.",
+        "source_id": "src_dfed4a286e2e405985effee56f26f92e",
+        "status": "pending_verification",
+        "versions": [
+          {
+            "commit_sha": "5103ce13ce3cd0bf242f0bc278d2fe2f50e21e60",
+            "licence_snapshot": null,
+            "snapshot_date": "2026-12-28",
+            "source_version_id": "srcv_a3eb7952de8643fcb94c5f3e9fb5eba8",
+            "verification_state": "pending",
+            "version_label": "main-5103ce13ce3c"
+          }
+        ]
+      }
+    },
+    "FastAPI": {
+      "approval_decision": "existing",
+      "change": null,
+      "source": {
+        "canonical_location": "https://fastapi.tiangolo.com/",
+        "enabled": false,
+        "licence_reference": null,
+        "licence_spdx": null,
+        "name": "FastAPI",
+        "publisher": "FastAPI project (Sebasti\u00e1n Ram\u00edrez)",
+        "source_id": "src_8b68294ee3c84c23add1caa0f3334d0c",
+        "status": "pending_verification",
+        "versions": [
+          {
+            "commit_sha": "daed8bb9bb6b89cfff877aa7014fe82d6352add1",
+            "licence_snapshot": null,
+            "snapshot_date": "2026-12-28",
+            "source_version_id": "srcv_de7b888863bc42abaff9d5493b8576a9",
+            "verification_state": "pending",
+            "version_label": "0.169.1"
+          }
+        ]
+      }
+    },
+    "OpenTelemetry": {
+      "approval_decision": "existing",
+      "change": null,
+      "source": {
+        "canonical_location": "https://github.com/open-telemetry/opentelemetry.io",
+        "enabled": true,
+        "licence_reference": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/LICENSE",
+        "licence_spdx": "CC-BY-4.0",
+        "name": "OpenTelemetry",
+        "publisher": "OpenTelemetry Authors (CNCF)",
+        "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+        "status": "verified",
+        "versions": [
+          {
+            "commit_sha": "f1a074a1d8dc390c2abcac98ad671f38d0c73d88",
+            "licence_snapshot": "CC-BY-4.0 | https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/LICENSE",
+            "snapshot_date": "2026-12-28",
+            "source_version_id": "srcv_4903c1ee55f24576a81a9be28789dab6",
+            "verification_state": "verified",
+            "version_label": "2026.09"
+          }
+        ]
+      }
+    },
+    "PostgreSQL": {
+      "approval_decision": "existing",
+      "change": null,
+      "source": {
+        "canonical_location": "https://www.postgresql.org/docs/19/",
+        "enabled": true,
+        "licence_reference": "https://www.postgresql.org/docs/19/legalnotice.html",
+        "licence_spdx": "PostgreSQL",
+        "name": "PostgreSQL",
+        "publisher": "PostgreSQL Global Development Group",
+        "source_id": "src_466315644e664e65b426d45075a4de4f",
+        "status": "indexed",
+        "versions": [
+          {
+            "commit_sha": "5c839a2a08b9b87a349be97371fac6c5a2873b10",
+            "licence_snapshot": "PostgreSQL | https://www.postgresql.org/docs/19/legalnotice.html",
+            "snapshot_date": "2026-12-28",
+            "source_version_id": "srcv_840be2390d5c4230a94fc5fe9bf34d92",
+            "verification_state": "verified",
+            "version_label": "19.0"
+          }
+        ]
+      }
+    },
+    "Prometheus": {
+      "approval_decision": "existing",
+      "change": null,
+      "source": {
+        "canonical_location": "https://github.com/prometheus/docs",
+        "enabled": true,
+        "licence_reference": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/LICENSE",
+        "licence_spdx": "Apache-2.0",
+        "name": "Prometheus",
+        "publisher": "The Prometheus Authors",
+        "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+        "status": "verified",
+        "versions": [
+          {
+            "commit_sha": "2397028e2a89442aa38efd02d61b3c7cdff32b96",
+            "licence_snapshot": "Apache-2.0 | https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/LICENSE",
+            "snapshot_date": "2026-12-28",
+            "source_version_id": "srcv_52e27cf62c9b49d3b51ad24a34acb65c",
+            "verification_state": "verified",
+            "version_label": "commit-2397028e2a89"
+          }
+        ]
+      }
+    }
+  },
+  "registry_export": {
+    "items": [
+      {
+        "allowed_use_note": "DEFERRED pending candidate (D-097 owner decision): Docker is deferred from ITER-006 Step 2 and remains disabled/pending verification. Candidate metadata preserved: docs https://docs.docker.com/; repo https://github.com/docker/docs; candidate dated snapshot main commit 5103ce13ce3cd0bf242f0bc278d2fe2f50e21e60 (2026-12-28); repository licence Apache-2.0; published documentation-content licence UNVERIFIED (HOLD under D-092) \u2014 not approved for fetch or ingestion.",
+        "canonical_location": "https://docs.docker.com/",
+        "enabled": false,
+        "last_checked_at": null,
+        "licence_reference": null,
+        "licence_spdx": null,
+        "licence_verified_at": null,
+        "name": "Docker",
+        "next_check_at": null,
+        "owner_actor_id": "actor_iter006_ingest",
+        "pinned_policy": "hold",
+        "publisher": "Docker Inc.",
+        "scope": "tenant",
+        "source_id": "src_dfed4a286e2e405985effee56f26f92e",
+        "staleness_tolerance_seconds": null,
+        "status": "pending_verification",
+        "update_cadence": "manual"
+      },
+      {
+        "allowed_use_note": "DEFERRED pending candidate (D-097 owner decision): FastAPI is deferred from ITER-006 Step 2 and remains disabled/pending verification. Candidate metadata preserved: docs https://fastapi.tiangolo.com/; repo https://github.com/fastapi/fastapi; candidate release 0.169.1 commit daed8bb9bb6b89cfff877aa7014fe82d6352add1; software licence MIT; documentation-content licence UNVERIFIED (HOLD under D-092) \u2014 not approved for fetch or ingestion.",
+        "canonical_location": "https://fastapi.tiangolo.com/",
+        "enabled": false,
+        "last_checked_at": null,
+        "licence_reference": null,
+        "licence_spdx": null,
+        "licence_verified_at": null,
+        "name": "FastAPI",
+        "next_check_at": null,
+        "owner_actor_id": "actor_iter006_ingest",
+        "pinned_policy": "hold",
+        "publisher": "FastAPI project (Sebasti\u00e1n Ram\u00edrez)",
+        "scope": "tenant",
+        "source_id": "src_8b68294ee3c84c23add1caa0f3334d0c",
+        "staleness_tolerance_seconds": null,
+        "status": "pending_verification",
+        "update_cadence": "manual"
+      },
+      {
+        "allowed_use_note": "OpenTelemetry documentation repository open-telemetry/opentelemetry.io release 2026.09 at immutable commit f1a074a1d8dc390c2abcac98ad671f38d0c73d88; content/en/docs markdown documentation only (partials under _includes excluded, 200-page snapshot limit applied). OpenTelemetry documentation content licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/ \u2014 creator/rightsholder: OpenTelemetry Authors (OpenTelemetry project, CNCF). Copyright and licence notices retained from the pinned repository LICENSE. Modifications are indicated: pages are extracted, chunked and embedded for local-development retrieval/answering with citations. No endorsement by the OpenTelemetry project or CNCF is implied. Software/specification licence remains Apache-2.0. Excluded: unverified third-party material, logos and trademark assets. Local development/testing only; manual approval-bound synchronisation only.",
+        "canonical_location": "https://github.com/open-telemetry/opentelemetry.io",
+        "enabled": true,
+        "last_checked_at": "2026-12-28T15:04:08.023134Z",
+        "licence_reference": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/LICENSE",
+        "licence_spdx": "CC-BY-4.0",
+        "licence_verified_at": "2026-12-28T14:55:35.026162Z",
+        "name": "OpenTelemetry",
+        "next_check_at": null,
+        "owner_actor_id": "actor_iter006_ingest",
+        "pinned_policy": "hold",
+        "publisher": "OpenTelemetry Authors (CNCF)",
+        "scope": "tenant",
+        "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+        "staleness_tolerance_seconds": null,
+        "status": "indexed",
+        "update_cadence": "manual"
+      },
+      {
+        "allowed_use_note": "PostgreSQL 19.0 documentation (tag REL_19_0, commit 5c839a2a08b9b87a349be97371fac6c5a2873b10). PostgreSQL Licence; SPDX identifier confirmation remains an open follow-up. Observe the complete required notice and grant in all copies: Portions Copyright \u00a9 1996-2026, PostgreSQL Global Development Group. Portions Copyright \u00a9 1994, The Regents of the University of California. Permission to use, copy, modify, and distribute this software and its documentation for any purpose, without fee, and without a written agreement is hereby granted, provided that the above copyright notice and this paragraph and the following two paragraphs appear in all copies. IN NO EVENT SHALL THE UNIVERSITY OF CALIFORNIA BE LIABLE TO ANY PARTY FOR DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, INCLUDING LOST PROFITS, ARISING OUT OF THE USE OF THIS SOFTWARE AND ITS DOCUMENTATION, EVEN IF THE UNIVERSITY OF CALIFORNIA HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. THE UNIVERSITY OF CALIFORNIA SPECIFICALLY DISCLAIMS ANY WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. THE SOFTWARE PROVIDED HEREUNDER IS ON AN \"AS-IS\" BASIS, AND THE UNIVERSITY OF CALIFORNIA HAS NO OBLIGATIONS TO PROVIDE MAINTENANCE, SUPPORT, UPDATES, ENHANCEMENTS, OR MODIFICATIONS. Version-specific legal reference: https://www.postgresql.org/docs/19/legalnotice.html (not /docs/current/). No endorsement or trademark rights (PostgreSQL is a registered trademark of the PostgreSQL Community Association of Canada). Local development/testing only; manual approval-bound synchronisation only.",
+        "canonical_location": "https://www.postgresql.org/docs/19/",
+        "enabled": true,
+        "last_checked_at": "2026-12-28T15:02:37.101552Z",
+        "licence_reference": "https://www.postgresql.org/docs/19/legalnotice.html",
+        "licence_spdx": "PostgreSQL",
+        "licence_verified_at": "2026-12-28T14:55:34.621272Z",
+        "name": "PostgreSQL",
+        "next_check_at": null,
+        "owner_actor_id": "actor_iter006_ingest",
+        "pinned_policy": "hold",
+        "publisher": "PostgreSQL Global Development Group",
+        "scope": "tenant",
+        "source_id": "src_466315644e664e65b426d45075a4de4f",
+        "staleness_tolerance_seconds": null,
+        "status": "indexed",
+        "update_cadence": "manual"
+      },
+      {
+        "allowed_use_note": "Scope: local documentation content under docs/ of repository prometheus/docs at immutable commit 2397028e2a89442aa38efd02d61b3c7cdff32b96 only. Apache-2.0 per dedicated docs-repository LICENSE, README and NOTICE at the pin. Prometheus documentation: content and static site generator. Copyright 2014-2025 The Prometheus Authors (preserved; the upstream site footer states 2014-2026 \u2014 the known discrepancy is preserved for review). This product includes software developed at SoundCloud Ltd. (http://soundcloud.com/). Uses code from npm packages per the repository NOTICE and package.json/package-lock.json at the pinned commit. LICENSE and NOTICE preserved as snapshot artefacts; modified/derived material (extraction, chunking, embeddings) is indicated. Excluded: prometheus/prometheus external docs, prometheus/alertmanager external docs, prometheus/governance content, blog/ and public/ assets, and any claim of a complete prometheus.io site snapshot. No endorsement or trademark permission is implied. Local development/testing only; manual approval-bound synchronisation only.",
+        "canonical_location": "https://github.com/prometheus/docs",
+        "enabled": true,
+        "last_checked_at": "2026-12-28T15:03:10.111093Z",
+        "licence_reference": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/LICENSE",
+        "licence_spdx": "Apache-2.0",
+        "licence_verified_at": "2026-12-28T14:55:34.821431Z",
+        "name": "Prometheus",
+        "next_check_at": null,
+        "owner_actor_id": "actor_iter006_ingest",
+        "pinned_policy": "hold",
+        "publisher": "The Prometheus Authors",
+        "scope": "tenant",
+        "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+        "staleness_tolerance_seconds": null,
+        "status": "indexed",
+        "update_cadence": "manual"
+      }
+    ]
+  },
+  "sources": {
+    "OpenTelemetry": {
+      "artefacts": [
+        {
+          "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/LICENSE",
+          "digest": "6f9997b6f85f473f853aeef19b5f16504dd228ba99cee70e5a19211df947a2b3",
+          "name": "LICENSE"
+        }
+      ],
+      "commit_sha": "f1a074a1d8dc390c2abcac98ad671f38d0c73d88",
+      "db_counts": {
+        "chunks": 3997,
+        "documents": 200,
+        "job_stages_succeeded": 1200,
+        "provenance_rows": 200,
+        "snapshot_pages": 200
+      },
+      "discovered_page_count": 430,
+      "item_summary": {
+        "indexed": 200
+      },
+      "licence_reference": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/LICENSE",
+      "licence_spdx": "CC-BY-4.0",
+      "licence_verified_at": "2026-12-28T14:55:35.026162Z",
+      "manifest_digest": "d6cadb8b25676688ac4f22b206aa3a66be9a02de4fa85b2e4e2569a146118205",
+      "manifest_digest_verified": true,
+      "manifest_object_key": "tenant/tenant_iter006_dev/sources/src_5ac2413d3a534ee98454b04fbcf0210e/snap_2a91f723b31c4967901b24f29f6f1848/manifest.json",
+      "page_count": 200,
+      "snapshot_id": "snap_2a91f723b31c4967901b24f29f6f1848",
+      "snapshot_status": "complete",
+      "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+      "status_after_sync": "indexed",
+      "sync_duration_seconds": 215.8,
+      "sync_status": "indexed",
+      "total_bytes": 1397385,
+      "truncated": true,
+      "unchanged_resync": {
+        "chunks_after": 3997,
+        "chunks_before": 3997,
+        "documents_after": 200,
+        "documents_before": 200,
+        "duration_seconds": 57.88,
+        "job_id": null,
+        "snapshot_count": 1,
+        "unchanged": true
+      },
+      "version_label": "2026.09",
+      "version_snapshot_date": "2026-12-28"
+    },
+    "PostgreSQL": {
+      "artefacts": [
+        {
+          "canonical_url": "https://github.com/postgres/postgres/blob/5c839a2a08b9b87a349be97371fac6c5a2873b10/COPYRIGHT",
+          "digest": "3d6af92ff8a4c2cdf69afb1cf44edea727922f5cd0cf8b5f72b11cdecac8fdfd",
+          "name": "COPYRIGHT"
+        }
+      ],
+      "commit_sha": "5c839a2a08b9b87a349be97371fac6c5a2873b10",
+      "db_counts": {
+        "chunks": 1383,
+        "documents": 106,
+        "job_stages_succeeded": 636,
+        "provenance_rows": 106,
+        "snapshot_pages": 106
+      },
+      "discovered_page_count": 106,
+      "item_summary": {
+        "indexed": 106
+      },
+      "licence_reference": "https://www.postgresql.org/docs/19/legalnotice.html",
+      "licence_spdx": "PostgreSQL",
+      "licence_verified_at": "2026-12-28T14:55:34.621272Z",
+      "manifest_digest": "35e11d6af5ced8d9e0414207abaa855f8330a9909797ce0b015e9acae3f7a1cd",
+      "manifest_digest_verified": true,
+      "manifest_object_key": "tenant/tenant_iter006_dev/sources/src_466315644e664e65b426d45075a4de4f/snap_6daa1ac3e0b444a7b4e1906717b1bb8e/manifest.json",
+      "page_count": 106,
+      "snapshot_id": "snap_6daa1ac3e0b444a7b4e1906717b1bb8e",
+      "snapshot_status": "complete",
+      "source_id": "src_466315644e664e65b426d45075a4de4f",
+      "status_after_sync": "indexed",
+      "sync_duration_seconds": 0.0,
+      "sync_status": "indexed",
+      "total_bytes": 3055521,
+      "truncated": false,
+      "unchanged_resync": {
+        "chunks_after": 1383,
+        "chunks_before": 1383,
+        "documents_after": 106,
+        "documents_before": 106,
+        "duration_seconds": 31.36,
+        "job_id": null,
+        "snapshot_count": 1,
+        "unchanged": true
+      },
+      "version_label": "19.0",
+      "version_snapshot_date": "2026-12-28"
+    },
+    "Prometheus": {
+      "artefacts": [
+        {
+          "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/LICENSE",
+          "digest": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "name": "LICENSE"
+        },
+        {
+          "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/NOTICE",
+          "digest": "6fa92bb37cbf5fb7b09e08c5f60e652ed52df750b3cdcf4d64cdde51fb788633",
+          "name": "NOTICE"
+        }
+      ],
+      "commit_sha": "2397028e2a89442aa38efd02d61b3c7cdff32b96",
+      "db_counts": {
+        "chunks": 2444,
+        "documents": 70,
+        "job_stages_succeeded": 420,
+        "provenance_rows": 70,
+        "snapshot_pages": 70
+      },
+      "discovered_page_count": 70,
+      "item_summary": {
+        "indexed": 70
+      },
+      "licence_reference": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/LICENSE",
+      "licence_spdx": "Apache-2.0",
+      "licence_verified_at": "2026-12-28T14:55:34.821431Z",
+      "manifest_digest": "bc02a4f8592ffec85e0354dd33c6b65b3cdd07b88351b8d11375e1d6dc8ba7fe",
+      "manifest_digest_verified": true,
+      "manifest_object_key": "tenant/tenant_iter006_dev/sources/src_d41e3c7835b04726b032856d9eb5efc0/snap_7ebf7744a11f435cbf9a0b00a9413faf/manifest.json",
+      "page_count": 70,
+      "snapshot_id": "snap_7ebf7744a11f435cbf9a0b00a9413faf",
+      "snapshot_status": "complete",
+      "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+      "status_after_sync": "indexed",
+      "sync_duration_seconds": 75.54,
+      "sync_status": "indexed",
+      "total_bytes": 834162,
+      "truncated": false,
+      "unchanged_resync": {
+        "chunks_after": 2444,
+        "chunks_before": 2444,
+        "documents_after": 70,
+        "documents_before": 70,
+        "duration_seconds": 33.01,
+        "job_id": null,
+        "snapshot_count": 1,
+        "unchanged": true
+      },
+      "version_label": "commit-2397028e2a89",
+      "version_snapshot_date": "2026-12-28"
+    }
+  },
+  "tenant": "tenant_iter006_dev",
+  "tenant_isolation": {
+    "rag_eval_separation": {
+      "evaluation_kb_count": 0,
+      "evaluation_schema_absent_from_main": true,
+      "rag_app_can_connect_rag_eval": false,
+      "rag_approval_writer_can_connect_rag_eval": false,
+      "rag_eval_can_connect_rag_eval": true,
+      "rag_eval_database_exists": true
+    },
+    "unrelated_tenant_visible_rows": {
+      "document_provenance": 0,
+      "knowledge_base": 0,
+      "snapshot": 0,
+      "source": 0
+    }
+  }
+}

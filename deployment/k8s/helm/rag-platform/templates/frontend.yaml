@@ -1,0 +1,50 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: rag-streamlit
+  labels:
+    app: rag-streamlit
+    {{- include "rag-platform.labels" . | nindent 4 }}
+spec:
+  replicas: {{ .Values.frontend.replicas }}
+  selector:
+    matchLabels:
+      app: rag-streamlit
+  template:
+    metadata:
+      labels:
+        app: rag-streamlit
+    spec:
+      securityContext:
+        {{- include "rag-platform.podSecurityContext" . | nindent 8 }}
+      containers:
+        - name: rag-streamlit
+          image: {{ .Values.frontend.image | quote }}
+          ports:
+            - containerPort: {{ .Values.frontend.port }}
+          readinessProbe:
+            httpGet:
+              path: "/_stcore/health"
+              port: {{ .Values.frontend.port }}
+          envFrom:
+            - secretRef:
+                name: {{ .Values.secretRefName | quote }}
+                optional: {{ .Values.secretRefOptional }}
+          resources:
+            {{- toYaml .Values.frontend.resources | nindent 12 }}
+          securityContext:
+            {{- include "rag-platform.containerSecurityContext" . | nindent 12 }}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: rag-streamlit
+  labels:
+    app: rag-streamlit
+    {{- include "rag-platform.labels" . | nindent 4 }}
+spec:
+  selector:
+    app: rag-streamlit
+  ports:
+    - port: {{ .Values.frontend.port }}
+      targetPort: {{ .Values.frontend.port }}

@@ -1,0 +1,32 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: rag-celery-worker
+  labels:
+    app: rag-celery-worker
+    {{- include "rag-platform.labels" . | nindent 4 }}
+spec:
+  replicas: {{ .Values.worker.replicas }}
+  selector:
+    matchLabels:
+      app: rag-celery-worker
+  template:
+    metadata:
+      labels:
+        app: rag-celery-worker
+    spec:
+      securityContext:
+        {{- include "rag-platform.podSecurityContext" . | nindent 8 }}
+      containers:
+        - name: rag-celery-worker
+          image: {{ .Values.worker.image | quote }}
+          command:
+            {{- toYaml .Values.worker.command | nindent 12 }}
+          envFrom:
+            - secretRef:
+                name: {{ .Values.secretRefName | quote }}
+                optional: {{ .Values.secretRefOptional }}
+          resources:
+            {{- toYaml .Values.worker.resources | nindent 12 }}
+          securityContext:
+            {{- include "rag-platform.containerSecurityContext" . | nindent 12 }}

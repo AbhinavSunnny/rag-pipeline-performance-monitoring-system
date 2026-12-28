@@ -1,0 +1,170 @@
+name: rag-perf-monitor-staging
+
+services:
+  migrate:
+    profiles: ["staging"]
+    build:
+      context: ..
+      dockerfile: deployment/docker/api.Dockerfile
+    image: rag-platform-api:staging
+    command: ["alembic", "upgrade", "head"]
+    env_file:
+      - path: ${RAG_STAGING_ENV_FILE:-./staging/staging.env.example}
+        required: true
+      - path: ${RAG_STAGING_SECRET_ENV_FILE:-./staging/secrets.env}
+        required: false
+    environment:
+      RAG_DB_PASSWORD_FILE: /run/secrets/rag_db_password
+    secrets:
+      - rag_db_password
+      - rag_reauth_hmac
+      - rag_raw_content_key
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: "no"
+    read_only: true
+    tmpfs: ["/tmp"]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: ["ALL"]
+    mem_limit: 256m
+    cpus: 0.5
+
+  api:
+    profiles: ["staging"]
+    build:
+      context: ..
+      dockerfile: deployment/docker/api.Dockerfile
+    image: rag-platform-api:staging
+    command: ["python", "/app/deployment/docker/api_entrypoint.py"]
+    env_file:
+      - path: ${RAG_STAGING_ENV_FILE:-./staging/staging.env.example}
+        required: true
+      - path: ${RAG_STAGING_SECRET_ENV_FILE:-./staging/secrets.env}
+        required: false
+    environment:
+      RAG_DB_PASSWORD_FILE: /run/secrets/rag_db_password
+    secrets:
+      - rag_db_password
+      - rag_reauth_hmac
+      - rag_raw_content_key
+    depends_on:
+      postgres:
+        condition: service_healthy
+      valkey:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    expose: ["8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready', timeout=2).read()"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    volumes:
+      - objects_data:/app/data/objects
+    restart: unless-stopped
+    read_only: true
+    tmpfs: ["/tmp"]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: ["ALL"]
+    mem_limit: 512m
+    cpus: 1.0
+
+  worker:
+    profiles: ["staging"]
+    build:
+      context: ..
+      dockerfile: deployment/docker/api.Dockerfile
+    image: rag-platform-api:staging
+    command: ["celery", "-A", "rag.celery_app:celery_app", "worker", "-Q", "ingestion,celery", "--loglevel=INFO"]
+    env_file:
+      - path: ${RAG_STAGING_ENV_FILE:-./staging/staging.env.example}
+        required: true
+      - path: ${RAG_STAGING_SECRET_ENV_FILE:-./staging/secrets.env}
+        required: false
+    environment:
+      RAG_DB_PASSWORD_FILE: /run/secrets/rag_db_password
+    secrets:
+      - rag_db_password
+      - rag_reauth_hmac
+      - rag_raw_content_key
+    depends_on:
+      postgres:
+        condition: service_healthy
+      valkey:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    volumes:
+      - objects_data:/app/data/objects
+    restart: unless-stopped
+    read_only: true
+    tmpfs: ["/tmp"]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: ["ALL"]
+    mem_limit: 512m
+    cpus: 1.0
+
+  frontend:
+    profiles: ["staging"]
+    build:
+      context: ..
+      dockerfile: deployment/docker/frontend.Dockerfile
+    image: rag-platform-frontend:staging
+    env_file:
+      - path: ${RAG_STAGING_ENV_FILE:-./staging/staging.env.example}
+        required: true
+      - path: ${RAG_STAGING_SECRET_ENV_FILE:-./staging/secrets.env}
+        required: false
+    environment:
+      RAG_API_URL: http://api:8000
+    depends_on:
+      api:
+        condition: service_healthy
+    expose: ["8501"]
+    restart: unless-stopped
+    read_only: true
+    tmpfs: ["/tmp"]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: ["ALL"]
+    mem_limit: 512m
+    cpus: 1.0
+
+  caddy:
+    profiles: ["staging"]
+    image: caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+    ports:
+      - "127.0.0.1:${RAG_STAGING_HTTPS_PORT:-8443}:8443"
+      - "127.0.0.1:${RAG_STAGING_HTTP_PORT:-8080}:8080"
+    environment:
+      RAG_STAGING_HOSTNAME: ${RAG_STAGING_HOSTNAME:-localhost}
+    volumes:
+      - ./staging/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      api:
+        condition: service_healthy
+      frontend:
+        condition: service_started
+    restart: unless-stopped
+    read_only: true
+    tmpfs: ["/tmp"]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: ["ALL"]
+    mem_limit: 128m
+    cpus: 0.25
+
+secrets:
+  rag_db_password:
+    file: ./staging/secrets/rag_db_password
+  rag_reauth_hmac:
+    file: ./staging/secrets/rag_reauth_hmac
+  rag_raw_content_key:
+    file: ./staging/secrets/rag_raw_content_key
+
+volumes:
+  objects_data:
+  caddy_data:
+  caddy_config:

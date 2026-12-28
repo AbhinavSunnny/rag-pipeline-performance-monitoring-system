@@ -1,0 +1,46 @@
+# Production-reference values only. No production credentials or data belong here;
+# runtime secrets are supplied by an external Secret referenced through secretRef.
+secretRefName: rag-api-secrets
+secretRefOptional: true
+
+api:
+  replicas: 1
+  image: rag-platform-api:local
+  port: 8000
+  resources:
+    requests:
+      cpu: 100m
+      memory: 256Mi
+    limits:
+      cpu: "1"
+      memory: 1Gi
+
+worker:
+  replicas: 1
+  image: rag-platform-api:local
+  command:
+    - celery
+    - -A
+    - rag.celery_app:celery_app
+    - worker
+    - -Q
+    - ingestion,celery
+  resources:
+    requests:
+      cpu: 100m
+      memory: 256Mi
+    limits:
+      cpu: "1"
+      memory: 1Gi
+
+frontend:
+  replicas: 1
+  image: rag-platform-frontend:local
+  port: 8501
+  resources:
+    requests:
+      cpu: 100m
+      memory: 256Mi
+    limits:
+      cpu: "1"
+      memory: 1Gi

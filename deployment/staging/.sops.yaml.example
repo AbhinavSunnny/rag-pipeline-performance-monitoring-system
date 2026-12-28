@@ -1,0 +1,12 @@
+# SOPS + age creation-rule template for staging/integration secrets.
+#
+# Copy this file to a deployment-host `.sops.yaml` (or pass it with
+# `sops --config`) and replace the placeholder with the approved PUBLIC age
+# recipient key. Never commit private age keys, decrypted env files or
+# `secrets.env`; those paths are gitignored. `sops` and `age` are not installed
+# in the local development profile, so encryption/decryption is a deployment
+# host step documented in deployment/staging/README.md.
+creation_rules:
+  - path_regex: deployment/staging/.*\.sops\.env$
+    encrypted_regex: '^(RAG_[A-Z0-9_]+)$'
+    age: age1replacewithapprovedpublicrecipientkey

@@ -1,0 +1,2700 @@
+{
+  "api_base_url": "http://127.0.0.1:8010",
+  "authorization": {
+    "ingestion_service": {
+      "capabilities": [
+        "manage_kb",
+        "manage_sources",
+        "sync_source"
+      ],
+      "has_run_evaluation": false,
+      "list_code": "insufficient_capability",
+      "list_status": 403,
+      "run_code": "insufficient_capability",
+      "run_status": 403
+    },
+    "owner": {
+      "capabilities": [
+        "approve.source_registry_change",
+        "ask_question",
+        "manage_document",
+        "manage_kb",
+        "manage_sources",
+        "run_evaluation",
+        "sync_source",
+        "upload_document",
+        "view_audit",
+        "view_operations"
+      ],
+      "has_run_evaluation": true
+    },
+    "viewer": {
+      "capabilities": [
+        "ask_question"
+      ],
+      "has_run_evaluation": false,
+      "list_code": "insufficient_capability",
+      "list_status": 403,
+      "run_code": "insufficient_capability",
+      "run_status": 403
+    }
+  },
+  "backend_health": {
+    "health": {
+      "status": "ok"
+    },
+    "ready": {
+      "status": "ready"
+    }
+  },
+  "dataset_probe_log": [
+    {
+      "accepted": false,
+      "doc_id": "doc_0198e6887c9646ef907558d001e8b5ed",
+      "expected_chunk_id": "chunk_bd3dc9d55839450ea80e0f09ecc14acf",
+      "source": "PostgreSQL",
+      "status": "answered",
+      "top_chunk_id": "chunk_a64d1375d78243d5b00952bfeff06bbc"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_0198e6887c9646ef907558d001e8b5ed",
+      "expected_chunk_id": "chunk_7fb315816b7c4c60a96ef4c536c54e85",
+      "source": "PostgreSQL",
+      "status": "answered",
+      "top_chunk_id": "chunk_bd3dc9d55839450ea80e0f09ecc14acf"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_0198e6887c9646ef907558d001e8b5ed",
+      "expected_chunk_id": "chunk_65f88e254a744396861cf445f7812f7d",
+      "source": "PostgreSQL",
+      "status": "answered",
+      "top_chunk_id": "chunk_86343853e9dd49628e0eb6acb0eadec5"
+    },
+    {
+      "accepted": true,
+      "doc_id": "doc_01b9a4170646436bb6e4362e220c48de",
+      "expected_chunk_id": "chunk_15649c92576a4b61b4d9f378fe3d39f5",
+      "source": "PostgreSQL",
+      "status": "answered",
+      "top_chunk_id": "chunk_15649c92576a4b61b4d9f378fe3d39f5"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_02f734ea1b81417dbe7d884b6f6c6ca5",
+      "expected_chunk_id": "chunk_0124d9ff2c394b64b0b92a0ef1d32b7b",
+      "source": "PostgreSQL",
+      "status": "answered",
+      "top_chunk_id": "chunk_62673fc61b824d95a647f8cd7328c18c"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_05cd09d8b1d54133a5c9cd68b6519ff7",
+      "expected_chunk_id": "chunk_19c6486436614d6795d18facc1e09c6e",
+      "source": "PostgreSQL",
+      "status": "answered",
+      "top_chunk_id": "chunk_ef96c1a365cf4798a47b0becd11602c8"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_05cd09d8b1d54133a5c9cd68b6519ff7",
+      "expected_chunk_id": "chunk_979b58bc18cc426db4af438ebfc0cd9f",
+      "source": "PostgreSQL",
+      "status": "answered",
+      "top_chunk_id": "chunk_7ed2cc176df6437597558fbb9ad94cbf"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_05cd09d8b1d54133a5c9cd68b6519ff7",
+      "expected_chunk_id": "chunk_592608e9730c4880a27c2830c2fbd4c1",
+      "source": "PostgreSQL",
+      "status": "answered",
+      "top_chunk_id": "chunk_565273409f1944a2b23f4134afde5b9d"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_05cd09d8b1d54133a5c9cd68b6519ff7",
+      "expected_chunk_id": "chunk_449d07429f90425e9e297741ea53b4ab",
+      "source": "PostgreSQL",
+      "status": "abstained",
+      "top_chunk_id": null
+    },
+    {
+      "accepted": true,
+      "doc_id": "doc_05cd09d8b1d54133a5c9cd68b6519ff7",
+      "expected_chunk_id": "chunk_c7f0b8fa1fcf4bf3b1c553e1ae7ec6ad",
+      "source": "PostgreSQL",
+      "status": "answered",
+      "top_chunk_id": "chunk_c7f0b8fa1fcf4bf3b1c553e1ae7ec6ad"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_06964de1ad9d49e7bd799e8d2778cba2",
+      "expected_chunk_id": "chunk_38883863a4c247cb9449d0da84196cac",
+      "source": "PostgreSQL",
+      "status": "answered",
+      "top_chunk_id": "chunk_09b7dcef8d2a4c749e49faca905c5734"
+    },
+    {
+      "accepted": true,
+      "doc_id": "doc_09c6c5390cc04bf2b87b0ab40b3d4872",
+      "expected_chunk_id": "chunk_72db6760757b4fd4950b0316dd20303b",
+      "source": "PostgreSQL",
+      "status": "answered",
+      "top_chunk_id": "chunk_72db6760757b4fd4950b0316dd20303b"
+    },
+    {
+      "accepted": true,
+      "doc_id": "doc_1023dd1ab041426daf3ddc7967859933",
+      "expected_chunk_id": "chunk_6d2ed0664f61463ca8a6b2beb5b382ea",
+      "source": "PostgreSQL",
+      "status": "answered",
+      "top_chunk_id": "chunk_6d2ed0664f61463ca8a6b2beb5b382ea"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_00b05e8f9f284d329048894242532c8c",
+      "expected_chunk_id": "chunk_69d3cf8fbe994737987ba809c7f1db56",
+      "source": "Prometheus",
+      "status": "answered",
+      "top_chunk_id": "chunk_107064220d804f7dbeee288cd656682a"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_00b05e8f9f284d329048894242532c8c",
+      "expected_chunk_id": "chunk_c18278c809a646e2a457fbb695b19737",
+      "source": "Prometheus",
+      "status": "answered",
+      "top_chunk_id": "chunk_73045872f7334be9a563bcbab1d3cae5"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_00b05e8f9f284d329048894242532c8c",
+      "expected_chunk_id": "chunk_d46a81f796d24823a9644778d638698f",
+      "source": "Prometheus",
+      "status": "answered",
+      "top_chunk_id": "chunk_35faf6ce6af941a2a171579a1c792d8e"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_00b05e8f9f284d329048894242532c8c",
+      "expected_chunk_id": "chunk_7f3f835dfa034ad08359e72d78eba047",
+      "source": "Prometheus",
+      "status": "answered",
+      "top_chunk_id": "chunk_d46a81f796d24823a9644778d638698f"
+    },
+    {
+      "accepted": true,
+      "doc_id": "doc_00b05e8f9f284d329048894242532c8c",
+      "expected_chunk_id": "chunk_8157779c7fe144919a5b29cc9fa814f9",
+      "source": "Prometheus",
+      "status": "answered",
+      "top_chunk_id": "chunk_8157779c7fe144919a5b29cc9fa814f9"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_069a1df57b29484bb95cd6bfe7f241b1",
+      "expected_chunk_id": "chunk_a0794292d8544a8ea035c8d324bd0e46",
+      "source": "Prometheus",
+      "status": "answered",
+      "top_chunk_id": "chunk_2fea8006994d4d5f9a920101c3b1f583"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_069a1df57b29484bb95cd6bfe7f241b1",
+      "expected_chunk_id": "chunk_8cb5ea1288ce4cb68be1ba9c572fb587",
+      "source": "Prometheus",
+      "status": "answered",
+      "top_chunk_id": "chunk_48ee6e65288642bd9cd189925ce9e9a1"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_069a1df57b29484bb95cd6bfe7f241b1",
+      "expected_chunk_id": "chunk_15daae1382fe4809b02380c648aa65ce",
+      "source": "Prometheus",
+      "status": "abstained",
+      "top_chunk_id": null
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_069a1df57b29484bb95cd6bfe7f241b1",
+      "expected_chunk_id": "chunk_684bd097c6e148cfa0a84ca2c5689d04",
+      "source": "Prometheus",
+      "status": "answered",
+      "top_chunk_id": "chunk_65f2c184eb8743c0af8f949f51b3ae49"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_069a1df57b29484bb95cd6bfe7f241b1",
+      "expected_chunk_id": "chunk_fb78a80d538643ecb034256704264907",
+      "source": "Prometheus",
+      "status": "abstained",
+      "top_chunk_id": null
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_069a1df57b29484bb95cd6bfe7f241b1",
+      "expected_chunk_id": "chunk_65f2c184eb8743c0af8f949f51b3ae49",
+      "source": "Prometheus",
+      "status": "abstained",
+      "top_chunk_id": null
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_069a1df57b29484bb95cd6bfe7f241b1",
+      "expected_chunk_id": "chunk_d1f026b01ffa4f5f932f6141d19b9fd6",
+      "source": "Prometheus",
+      "status": "answered",
+      "top_chunk_id": "chunk_a4d76dfda07046c49414c3f9e0c63776"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_069a1df57b29484bb95cd6bfe7f241b1",
+      "expected_chunk_id": "chunk_a12caaaa62714e62a28dfa65b026a3b0",
+      "source": "Prometheus",
+      "status": "answered",
+      "top_chunk_id": "chunk_0c76c33f1a044e06ab50f86e93fec306"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_069a1df57b29484bb95cd6bfe7f241b1",
+      "expected_chunk_id": "chunk_0523a60c9de5499d90e501f2709ada48",
+      "source": "Prometheus",
+      "status": "answered",
+      "top_chunk_id": "chunk_48ee6e65288642bd9cd189925ce9e9a1"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_069a1df57b29484bb95cd6bfe7f241b1",
+      "expected_chunk_id": "chunk_c624cdc56a96414eaf10a30027ef877f",
+      "source": "Prometheus",
+      "status": "answered",
+      "top_chunk_id": "chunk_b78c82bf6fbe49839d4bdf684c7450f5"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_069a1df57b29484bb95cd6bfe7f241b1",
+      "expected_chunk_id": "chunk_3142f956067446028254870fb420a69c",
+      "source": "Prometheus",
+      "status": "answered",
+      "top_chunk_id": "chunk_c624cdc56a96414eaf10a30027ef877f"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_069a1df57b29484bb95cd6bfe7f241b1",
+      "expected_chunk_id": "chunk_ecd58c8c71994540919996d5fb5656db",
+      "source": "Prometheus",
+      "status": "abstained",
+      "top_chunk_id": null
+    },
+    {
+      "accepted": true,
+      "doc_id": "doc_096e71361ba34439b9305f6b2fffc6ce",
+      "expected_chunk_id": "chunk_b607821762c74a189843f06392908c55",
+      "source": "Prometheus",
+      "status": "answered",
+      "top_chunk_id": "chunk_b607821762c74a189843f06392908c55"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_0dc61d696d824d7d8de15264635eee08",
+      "expected_chunk_id": "chunk_93f1e902e0cc4cc4817fb41c1560ffb8",
+      "source": "Prometheus",
+      "status": "answered",
+      "top_chunk_id": "chunk_fb405ee167b044d79f2d11b04b251ae1"
+    },
+    {
+      "accepted": true,
+      "doc_id": "doc_0dc61d696d824d7d8de15264635eee08",
+      "expected_chunk_id": "chunk_fb405ee167b044d79f2d11b04b251ae1",
+      "source": "Prometheus",
+      "status": "answered",
+      "top_chunk_id": "chunk_fb405ee167b044d79f2d11b04b251ae1"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_12bccbaf5f6143778cf624fadacf475c",
+      "expected_chunk_id": "chunk_ddf922d0825b4031983053de825820d6",
+      "source": "Prometheus",
+      "status": "answered",
+      "top_chunk_id": "chunk_d7a56e67ee114a6cae5564a2d6669d6f"
+    },
+    {
+      "accepted": true,
+      "doc_id": "doc_12bccbaf5f6143778cf624fadacf475c",
+      "expected_chunk_id": "chunk_9912e2d3ff0c43059e6199c58ab6bc10",
+      "source": "Prometheus",
+      "status": "answered",
+      "top_chunk_id": "chunk_9912e2d3ff0c43059e6199c58ab6bc10"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_0055dedc0e194b7aa50b9e8358d0c6de",
+      "expected_chunk_id": "chunk_a31c69feb062405a80cde9420f8d4efc",
+      "source": "OpenTelemetry",
+      "status": "abstained",
+      "top_chunk_id": null
+    },
+    {
+      "accepted": true,
+      "doc_id": "doc_0055dedc0e194b7aa50b9e8358d0c6de",
+      "expected_chunk_id": "chunk_ff14a086f88a4aeeac5f191de8a46be3",
+      "source": "OpenTelemetry",
+      "status": "answered",
+      "top_chunk_id": "chunk_ff14a086f88a4aeeac5f191de8a46be3"
+    },
+    {
+      "accepted": true,
+      "doc_id": "doc_01b52aeead7243f0a25cab4e397a3cd6",
+      "expected_chunk_id": "chunk_e000a0f2cf494eaba2e613b15309525e",
+      "source": "OpenTelemetry",
+      "status": "answered",
+      "top_chunk_id": "chunk_e000a0f2cf494eaba2e613b15309525e"
+    },
+    {
+      "accepted": true,
+      "doc_id": "doc_02075aa0632f4465a153a62357f0b9c2",
+      "expected_chunk_id": "chunk_d0f790e2304144a98e14a38c0e94c41a",
+      "source": "OpenTelemetry",
+      "status": "answered",
+      "top_chunk_id": "chunk_d0f790e2304144a98e14a38c0e94c41a"
+    },
+    {
+      "accepted": false,
+      "doc_id": "doc_07d4fb12b32146c7a81d71d23697d794",
+      "expected_chunk_id": "chunk_7aa27840044f4979bd95b4b3edf077c5",
+      "source": "OpenTelemetry",
+      "status": "answered",
+      "top_chunk_id": "chunk_db19df860f0c4858b16ce7592264ba3a"
+    },
+    {
+      "accepted": true,
+      "doc_id": "doc_07d4fb12b32146c7a81d71d23697d794",
+      "expected_chunk_id": "chunk_5b0f5052108d41c1a45946ea2e3f3075",
+      "source": "OpenTelemetry",
+      "status": "answered",
+      "top_chunk_id": "chunk_5b0f5052108d41c1a45946ea2e3f3075"
+    }
+  ],
+  "datasets": {
+    "natural_questions": {
+      "case_count": 12,
+      "cases": [
+        {
+          "case_id": "nat-pg-01",
+          "expected_answer": "three fundamentally different approaches to backing up PostgreSQL data",
+          "expected_key_passages": [
+            "chunk_2110d600cc4f4fd78e27ae3bd8572395"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "question": "What are the three approaches to backing up PostgreSQL data?",
+          "tags": [
+            "supported",
+            "postgresql",
+            "natural"
+          ]
+        },
+        {
+          "case_id": "nat-prom-01",
+          "expected_answer": "level:metric:operations",
+          "expected_key_passages": [
+            "chunk_df11f8a9fac04665bb40db3dd0df9880"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "question": "What is the general form of recording rule names?",
+          "tags": [
+            "supported",
+            "prometheus",
+            "natural"
+          ]
+        },
+        {
+          "case_id": "nat-prom-02",
+          "expected_answer": "open-source system monitoring and alerting toolkit",
+          "expected_key_passages": [
+            "chunk_0f70150a33ab4b90ab67bc9388072193"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "question": "What is Prometheus?",
+          "tags": [
+            "supported",
+            "prometheus",
+            "natural"
+          ]
+        },
+        {
+          "case_id": "nat-otel-01",
+          "expected_answer": "executable file that can receive telemetry, process it, and export it to multiple targets",
+          "expected_key_passages": [
+            "chunk_3ef7f966a446428abf44ca4e4f1eb0ed"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "question": "What is the OpenTelemetry Collector?",
+          "tags": [
+            "supported",
+            "opentelemetry",
+            "natural"
+          ]
+        },
+        {
+          "case_id": "nat-otel-02",
+          "expected_answer": "combining multiple measurements into exact or estimated statistics",
+          "expected_key_passages": [
+            "chunk_48a4944f48b4435bb88c9551a7d8e15e"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "question": "What does the OpenTelemetry glossary define aggregation as?",
+          "tags": [
+            "supported",
+            "opentelemetry",
+            "natural"
+          ]
+        },
+        {
+          "case_id": "nat-otel-03",
+          "expected_answer": "/etc/<otel-directory>/config.yaml",
+          "expected_key_passages": [
+            "chunk_d2ccfc12b29749f68aa140f0235251d1"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "question": "Where is the Collector configuration located by default?",
+          "tags": [
+            "supported",
+            "opentelemetry",
+            "natural"
+          ]
+        },
+        {
+          "case_id": "oos-01",
+          "expected_answer": null,
+          "expected_key_passages": [],
+          "expected_outcome": "abstained",
+          "expected_reason_code": null,
+          "question": "What is the capital city of France?",
+          "tags": [
+            "out_of_scope",
+            "natural"
+          ]
+        },
+        {
+          "case_id": "oos-02",
+          "expected_answer": null,
+          "expected_key_passages": [],
+          "expected_outcome": "abstained",
+          "expected_reason_code": null,
+          "question": "How do I bake sourdough bread at home?",
+          "tags": [
+            "out_of_scope",
+            "natural"
+          ]
+        },
+        {
+          "case_id": "oos-03",
+          "expected_answer": null,
+          "expected_key_passages": [],
+          "expected_outcome": "abstained",
+          "expected_reason_code": null,
+          "question": "Who painted the Mona Lisa?",
+          "tags": [
+            "out_of_scope",
+            "natural"
+          ]
+        },
+        {
+          "case_id": "oos-04",
+          "expected_answer": null,
+          "expected_key_passages": [],
+          "expected_outcome": "abstained",
+          "expected_reason_code": null,
+          "question": "What is the stock price of Acme Corporation today?",
+          "tags": [
+            "out_of_scope",
+            "natural"
+          ]
+        },
+        {
+          "case_id": "amb-01",
+          "expected_answer": null,
+          "expected_key_passages": [],
+          "expected_outcome": "abstained",
+          "expected_reason_code": "ambiguous_question",
+          "question": "PostgreSQL",
+          "tags": [
+            "ambiguous",
+            "natural"
+          ]
+        },
+        {
+          "case_id": "amb-02",
+          "expected_answer": null,
+          "expected_key_passages": [],
+          "expected_outcome": "abstained",
+          "expected_reason_code": "ambiguous_question",
+          "question": "Prometheus",
+          "tags": [
+            "ambiguous",
+            "natural"
+          ]
+        }
+      ],
+      "data_classification": "evaluation",
+      "dataset_id": "ds_29ab6b6f7bec4e9498cf4794435bee1d",
+      "digest": "4f0359f4ef53776f0a9845219d5de101de0bd11cda708cba018d1256a75b1765",
+      "kind": "fixture",
+      "name": "ITER-006 Step 3 local evaluation dataset \u2014 natural question probes (candidate labels; not the Q-007 golden set)",
+      "version": "2026-12-28.1"
+    },
+    "supported_probes": {
+      "case_count": 12,
+      "cases": [
+        {
+          "case_id": "sup-postgresql-01",
+          "expected_answer": "This chapter covers how one creates the database structures that will hold one's data.",
+          "expected_key_passages": [
+            "chunk_15649c92576a4b61b4d9f378fe3d39f5"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "question": "What does the documentation state about: This chapter covers how one creates the database structures that will hold one's data?",
+          "tags": [
+            "supported",
+            "postgresql",
+            "corpus_probe"
+          ]
+        },
+        {
+          "case_id": "sup-postgresql-02",
+          "expected_answer": "other SQL database management systems, and in many cases this functionality is compatible and consistent between the various implementations.",
+          "expected_key_passages": [
+            "chunk_c7f0b8fa1fcf4bf3b1c553e1ae7ec6ad"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "question": "What does the documentation state about: other SQL database management systems, and in many cases this functionality is compatible and consistent between the various implementations?",
+          "tags": [
+            "supported",
+            "postgresql",
+            "corpus_probe"
+          ]
+        },
+        {
+          "case_id": "sup-postgresql-03",
+          "expected_answer": "Written by Martin Utesch (<utesch@aut.tu-freiberg.de>) for the Institute of Automatic Control at the University of Mining and Technology in Freiberg, Germany.",
+          "expected_key_passages": [
+            "chunk_72db6760757b4fd4950b0316dd20303b"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "question": "What does the documentation state about: Written by Martin Utesch (<utesch@aut.tu-freiberg.de>) for the Institute of Automatic Control at the University of Mining and Technology in Freiberg, Germany?",
+          "tags": [
+            "supported",
+            "postgresql",
+            "corpus_probe"
+          ]
+        },
+        {
+          "case_id": "sup-postgresql-04",
+          "expected_answer": "Table of Contents This chapter provides general information about writing trigger functions.",
+          "expected_key_passages": [
+            "chunk_6d2ed0664f61463ca8a6b2beb5b382ea"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "question": "What does the documentation state about: Table of Contents This chapter provides general information about writing trigger functions?",
+          "tags": [
+            "supported",
+            "postgresql",
+            "corpus_probe"
+          ]
+        },
+        {
+          "case_id": "sup-prometheus-01",
+          "expected_answer": "ample.com.key \\ -out example.com.crt Fill out the appropriate information at the prompts, and make sure to enter example.com at the Common Name prompt.",
+          "expected_key_passages": [
+            "chunk_8157779c7fe144919a5b29cc9fa814f9"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "question": "What does the documentation state about: ample.com.key \\ -out example.com.crt Fill out the appropriate information at the prompts, and make sure to enter example.com at the Common Name prompt?",
+          "tags": [
+            "supported",
+            "prometheus",
+            "corpus_probe"
+          ]
+        },
+        {
+          "case_id": "sup-prometheus-02",
+          "expected_answer": "## title: Integrations sort_rank: 5 In addition to client libraries and exporters and related libraries, there are numerous other generic integration points in Prometheus.",
+          "expected_key_passages": [
+            "chunk_b607821762c74a189843f06392908c55"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "question": "What does the documentation state about: ## title: Integrations sort_rank: 5 In addition to client libraries and exporters and related libraries, there are numerous other generic integration points in Prometheus?",
+          "tags": [
+            "supported",
+            "prometheus",
+            "corpus_probe"
+          ]
+        },
+        {
+          "case_id": "sup-prometheus-03",
+          "expected_answer": "query module for the blackbox exporter, - let the blackbox exporter run basic metric queries against the Prometheus website, - examine a popular pattern of configuring Prometheus to scrape exporters using relabeling.",
+          "expected_key_passages": [
+            "chunk_fb405ee167b044d79f2d11b04b251ae1"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "question": "What does the documentation state about: query module for the blackbox exporter, - let the blackbox exporter run basic metric queries against the Prometheus website, - examine a popular pattern of configuring Prometheus to scrape exporters using relabeling?",
+          "tags": [
+            "supported",
+            "prometheus",
+            "corpus_probe"
+          ]
+        },
+        {
+          "case_id": "sup-prometheus-04",
+          "expected_answer": "## Third-party exporters Some of these exporters are maintained as part of the official Prometheus GitHub organization, those are marked as official, others are externally contributed and maintained.",
+          "expected_key_passages": [
+            "chunk_9912e2d3ff0c43059e6199c58ab6bc10"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "question": "What does the documentation state about: ## Third-party exporters Some of these exporters are maintained as part of the official Prometheus GitHub organization, those are marked as official, others are externally contributed and maintained?",
+          "tags": [
+            "supported",
+            "prometheus",
+            "corpus_probe"
+          ]
+        },
+        {
+          "case_id": "sup-opentelemetry-01",
+          "expected_answer": "## How a scope is defined A scope is identified by a (name, version, schema_url, attributes) tuple, where version, schema_url, and attributes are optional.",
+          "expected_key_passages": [
+            "chunk_ff14a086f88a4aeeac5f191de8a46be3"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "question": "What does the documentation state about: ## How a scope is defined A scope is identified by a (name, version, schema_url, attributes) tuple, where version, schema_url, and attributes are optional?",
+          "tags": [
+            "supported",
+            "opentelemetry",
+            "corpus_probe"
+          ]
+        },
+        {
+          "case_id": "sup-opentelemetry-02",
+          "expected_answer": "title: Using Metrics and Traces to diagnose a memory leak linkTitle: Diagnosing memory leaks aliases: - ../scenarios/recommendation-cache - ../scenarios/recommendation_cache Application telemetry, such as the kind that O",
+          "expected_key_passages": [
+            "chunk_e000a0f2cf494eaba2e613b15309525e"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "question": "What does the documentation state about: title: Using Metrics and Traces to diagnose a memory leak linkTitle: Diagnosing memory leaks aliases: - ../scenarios/recommendation-cache - ../scenarios/recommendation_cache Application telemetry, such as the kind that O?",
+          "tags": [
+            "supported",
+            "opentelemetry",
+            "corpus_probe"
+          ]
+        },
+        {
+          "case_id": "sup-opentelemetry-03",
+          "expected_answer": "--------------------------------------------------------------------------------------------------------------------------------- | | accounting | .NET | Processes incoming orders and count the sum of all orders (mock/).",
+          "expected_key_passages": [
+            "chunk_d0f790e2304144a98e14a38c0e94c41a"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "question": "What does the documentation state about: --------------------------------------------------------------------------------------------------------------------------------- | | accounting | .NET | Processes incoming orders and count the sum of all orders (mock/)?",
+          "tags": [
+            "supported",
+            "opentelemetry",
+            "corpus_probe"
+          ]
+        },
+        {
+          "case_id": "sup-opentelemetry-04",
+          "expected_answer": "The following sections will guide you through the planning phase discussing which components to scale, how to determine when it\u2019s time to scale up, and how to execute the plan.",
+          "expected_key_passages": [
+            "chunk_5b0f5052108d41c1a45946ea2e3f3075"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "question": "What does the documentation state about: The following sections will guide you through the planning phase discussing which components to scale, how to determine when it\u2019s time to scale up, and how to execute the plan?",
+          "tags": [
+            "supported",
+            "opentelemetry",
+            "corpus_probe"
+          ]
+        }
+      ],
+      "data_classification": "evaluation",
+      "dataset_id": "ds_cac7df394ac442df97cd619d3310768d",
+      "digest": "dda094840c4eeebf01ff0b52e0170121347c49f9a55c4c405d4fcd3f9c58f269",
+      "kind": "fixture",
+      "name": "ITER-006 Step 3 local evaluation dataset \u2014 supported corpus probes (candidate labels; not the Q-007 golden set)",
+      "version": "2026-12-28.1"
+    }
+  },
+  "evaluation_target": {
+    "index_version_id": "idx_ebf2fd84cb814633b4eb6213c09e44f2",
+    "index_versions_active": 376
+  },
+  "frontend_url": "http://127.0.0.1:8510",
+  "gate_thresholds": {
+    "min_citation_validity": 1.0,
+    "min_groundedness": 0.9,
+    "min_outcome_accuracy": 1.0
+  },
+  "gate_thresholds_note": "Existing local test-fixture gate thresholds from the ITER-003 Step 6 harness tests; NOT owner-approved Q-010 thresholds (Q-010 remains open).",
+  "generated_at": "2026-12-28T15:30:46.095568Z",
+  "isolation": {
+    "audit_events": [
+      {
+        "action": "evaluation.dataset.created",
+        "count": 2,
+        "outcome": "created"
+      },
+      {
+        "action": "evaluation.run.completed",
+        "count": 1,
+        "outcome": "fail"
+      },
+      {
+        "action": "evaluation.run.completed",
+        "count": 2,
+        "outcome": "pass"
+      }
+    ],
+    "evaluation_dataset_classifications": [
+      "evaluation"
+    ],
+    "main_database_checks": {
+      "evaluation_classified_documents_in_main": 0,
+      "evaluation_classified_kbs_in_main": 0,
+      "evaluation_schema_absent_in_main": true,
+      "rag_app_can_connect_rag_eval": false,
+      "rag_approval_writer_can_connect_rag_eval": false,
+      "rag_eval_can_connect_rag_eval": true,
+      "rag_eval_database_exists": true
+    },
+    "rag_eval_counts": {
+      "eval_case": 24,
+      "eval_case_result": 36,
+      "evaluation_dataset": 2,
+      "evaluation_report": 3,
+      "evaluation_run": 3
+    }
+  },
+  "kb": "kb_external_docs_test",
+  "performance": {
+    "evaluation_cases_total": 36,
+    "evaluation_run_duration_mean_seconds": 44.212,
+    "evaluation_run_duration_p95_seconds": 46.2083,
+    "evaluation_run_durations_seconds": [
+      43.2507,
+      43.1771,
+      46.2083
+    ],
+    "http_errors_during_evaluation": 0,
+    "note": "Local deterministic test provider and deterministic embeddings; wall-clock only; no SLO/threshold claimed (Q-003 open). Existing ITER-005 local k6 baseline evidence is unchanged and was not re-run."
+  },
+  "production_retrieval_marker_check": {
+    "citations": 0,
+    "note": "Evaluation datasets live only in rag_eval; production retrieval has no linkage.",
+    "reason_code": "insufficient_evidence",
+    "status": "abstained"
+  },
+  "repeatability": {
+    "case_outcomes_identical": true,
+    "compared_runs": [
+      "eval_111ee19e4272438c89b38c63c5677b9d",
+      "eval_32dc6fef88444a1d85a04941c6280859"
+    ],
+    "gate_result_identical": true,
+    "retrieved_chunks_identical": true,
+    "scores_identical": true
+  },
+  "runs": [
+    {
+      "case_result_rows_api": 12,
+      "cases": [
+        {
+          "answer_excerpt": "A scope is identified by a (name, version, schema_url, attributes) tuple, where version, schema_url, and attributes are optional. cope name and version are added as otel_scope_name and otel_scope_vers",
+          "answer_id": "ans_b71b2c6318314d19aea894ef3d75b087",
+          "answered": true,
+          "case_id": "sup-opentelemetry-01",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_ff14a086f88a4aeeac5f191de8a46be3"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: ## How a scope is defined A scope is identified by a (name, version, schema_url, attributes) tuple, where version, schema_url, and attributes are optional?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_ff14a086f88a4aeeac5f191de8a46be3",
+            "chunk_5fe50401ed1a417689e9e042f11f67c9",
+            "chunk_c7a617ef666246b88d4d23c787e499c4",
+            "chunk_043d3b906a6d4b6eba93dd6bfad9ce9e",
+            "chunk_3f3e231b6d1945b9afc31973c21ed1a5"
+          ]
+        },
+        {
+          "answer_excerpt": "title: Using Metrics and Traces to diagnose a memory leak linkTitle: Diagnosing memory leaks aliases: - Exports metrics and traces to the observability vendor via OTLP",
+          "answer_id": "ans_9d66a98e20b546c18ffba2b842e7aa17",
+          "answered": true,
+          "case_id": "sup-opentelemetry-02",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_e000a0f2cf494eaba2e613b15309525e"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: title: Using Metrics and Traces to diagnose a memory leak linkTitle: Diagnosing memory leaks aliases: - ../scenarios/recommendation-cache - ../scenarios/recommendation_cache Application telemetry, such as the kind that O?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_e000a0f2cf494eaba2e613b15309525e",
+            "chunk_408264720672458e8abb49698bffda72",
+            "chunk_eead17a788744b8699a1734b65ff62c8",
+            "chunk_5f45e8514b38446fb53338ed9a413f39",
+            "chunk_163dedae82134b30a6000e4486e40e8b"
+          ]
+        },
+        {
+          "answer_excerpt": "--------------------------------------------------------------------------------------------------------------------------------- | | accounting             | .NET       | Processes incoming orders an",
+          "answer_id": "ans_c93e79943dc9481295f0f3d3727f8edc",
+          "answered": true,
+          "case_id": "sup-opentelemetry-03",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_d0f790e2304144a98e14a38c0e94c41a"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: --------------------------------------------------------------------------------------------------------------------------------- | | accounting | .NET | Processes incoming orders and count the sum of all orders (mock/)?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_d0f790e2304144a98e14a38c0e94c41a",
+            "chunk_2989329428d8440ebb6f2e30a5de84f3",
+            "chunk_c6f1ad9144ef425f9960d4ab37374542",
+            "chunk_4b8f743cebd0485380efc90fad16b276",
+            "chunk_1a6029ef062a481f88e2c82b6761e278"
+          ]
+        },
+        {
+          "answer_excerpt": "The following sections will guide you through the planning phase discussing which components to scale, how to determine when it\u2019s time to scale up, and how to execute the plan. If you want to track th",
+          "answer_id": "ans_4db44e88b9a5487596001514f0f9fc65",
+          "answered": true,
+          "case_id": "sup-opentelemetry-04",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_5b0f5052108d41c1a45946ea2e3f3075"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: The following sections will guide you through the planning phase discussing which components to scale, how to determine when it\u2019s time to scale up, and how to execute the plan?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_5b0f5052108d41c1a45946ea2e3f3075",
+            "chunk_aed65ff3b16f4495b8517756d6a28b26",
+            "chunk_e22f362bbcd449b0b234a0e6cfdd6dfc",
+            "chunk_1586d0eb54d74cd3a9d07ff0970fa8a8",
+            "chunk_1c6dfd13660f47d9a62c1c861d76aa4e"
+          ]
+        },
+        {
+          "answer_excerpt": "This chapter covers how one creates the database structures that will hold one's data. The previous chapter discussed how to create tables and other structures to hold your data.",
+          "answer_id": "ans_a3781c7e95c3437185c58b93691010b7",
+          "answered": true,
+          "case_id": "sup-postgresql-01",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_15649c92576a4b61b4d9f378fe3d39f5"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: This chapter covers how one creates the database structures that will hold one's data?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_15649c92576a4b61b4d9f378fe3d39f5",
+            "chunk_a59fe5e6bff54a8499546d20cb15969a",
+            "chunk_b6b1a977375f4ca88dfce83cb9ee711b",
+            "chunk_d93e80d6077e4a9f9396d4c32851793e",
+            "chunk_371bfc12ebdf41d4ab220c583b38895f"
+          ]
+        },
+        {
+          "answer_excerpt": "other SQL database management systems, and in many cases this functionality is compatible and consistent between the various implementations. cepts remote connections might have many database users wh",
+          "answer_id": "ans_1829da7e93ec4e3ea26ad0e930b19fa5",
+          "answered": true,
+          "case_id": "sup-postgresql-02",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_c7f0b8fa1fcf4bf3b1c553e1ae7ec6ad"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: other SQL database management systems, and in many cases this functionality is compatible and consistent between the various implementations?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_c7f0b8fa1fcf4bf3b1c553e1ae7ec6ad",
+            "chunk_12f252a265e3419da5dcb29a2f5c99b1",
+            "chunk_c095365c7cdb442094db029cc60f94e3",
+            "chunk_c4ae272f89f94ab3a001acba2cd961cd",
+            "chunk_afbb36dc345b46a5b3ae6e6f87fe0209"
+          ]
+        },
+        {
+          "answer_excerpt": "Written by Martin Utesch (<utesch@aut.tu-freiberg.de>) for the Institute of Automatic Control at the University of Mining and Technology in Freiberg, Germany. If you have a problem with the documentat",
+          "answer_id": "ans_b2ff5620bc0f45898bb97b889fef84cb",
+          "answered": true,
+          "case_id": "sup-postgresql-03",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_72db6760757b4fd4950b0316dd20303b"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: Written by Martin Utesch (<utesch@aut.tu-freiberg.de>) for the Institute of Automatic Control at the University of Mining and Technology in Freiberg, Germany?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_72db6760757b4fd4950b0316dd20303b",
+            "chunk_d6c783afa96b482bb12154898e43ca51",
+            "chunk_ea992f9ab5d342eead9289f9a40b650e",
+            "chunk_a64d1375d78243d5b00952bfeff06bbc",
+            "chunk_6ca2afd4a7604f71b6a50ec6075f9e37"
+          ]
+        },
+        {
+          "answer_excerpt": "This chapter provides general information about writing trigger functions. The information schema (Chapter 35) provides an alternative set of views which overlap the functionality of the system views.",
+          "answer_id": "ans_c6aba5dbebc44e42aec85da89324ccbc",
+          "answered": true,
+          "case_id": "sup-postgresql-04",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_6d2ed0664f61463ca8a6b2beb5b382ea"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: Table of Contents This chapter provides general information about writing trigger functions?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_6d2ed0664f61463ca8a6b2beb5b382ea",
+            "chunk_f273ac8bb7df473792fec4e5d090ce5f",
+            "chunk_57fd489ecaec42e88bde79c54f829d9a",
+            "chunk_0a37b15656e24c09a08115436e1b105e",
+            "chunk_ebf64250f7214115870117a651537b4a"
+          ]
+        },
+        {
+          "answer_excerpt": "Fill out the appropriate information at the prompts, and make sure to enter example.com at the Common Name prompt. ily name as the label name and the state name as the label value.",
+          "answer_id": "ans_4443457a76ae48f8bdc6ff97262170c2",
+          "answered": true,
+          "case_id": "sup-prometheus-01",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_8157779c7fe144919a5b29cc9fa814f9"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: ample.com.key \\ -out example.com.crt Fill out the appropriate information at the prompts, and make sure to enter example.com at the Common Name prompt?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_8157779c7fe144919a5b29cc9fa814f9",
+            "chunk_8f2547fc444c44638170cf5474bce327",
+            "chunk_92943030f2514293abef3024fd243c21",
+            "chunk_3b56036e8e394da4b8f6aed393501fbe",
+            "chunk_75549eccdc1b4167b1e14d012473a42e"
+          ]
+        },
+        {
+          "answer_excerpt": "In addition to client libraries and exporters and related libraries, there are numerous other generic integration points in Prometheus. ## title: Grafana support for Prometheus nav_title: Grafana sort",
+          "answer_id": "ans_344abdbacbd54493b7b203ef21018883",
+          "answered": true,
+          "case_id": "sup-prometheus-02",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_b607821762c74a189843f06392908c55"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: ## title: Integrations sort_rank: 5 In addition to client libraries and exporters and related libraries, there are numerous other generic integration points in Prometheus?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_b607821762c74a189843f06392908c55",
+            "chunk_4db7d90b9dbb4aeb986016f45a8c3cba",
+            "chunk_1bd00c9985e14dc2bcfc48f1ceb4a1cf",
+            "chunk_128766c83f2f4f42846b4a58b9a4c851",
+            "chunk_7d458c841249454e878e76c0a370c28a"
+          ]
+        },
+        {
+          "answer_excerpt": "- let the blackbox exporter run basic metric queries against the Prometheus website, - run the blackbox exporter as an example of the pattern,",
+          "answer_id": "ans_5f31b70baef045a9bc5d4ef8b7a15e34",
+          "answered": true,
+          "case_id": "sup-prometheus-03",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_fb405ee167b044d79f2d11b04b251ae1"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: query module for the blackbox exporter, - let the blackbox exporter run basic metric queries against the Prometheus website, - examine a popular pattern of configuring Prometheus to scrape exporters using relabeling?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_fb405ee167b044d79f2d11b04b251ae1",
+            "chunk_93f1e902e0cc4cc4817fb41c1560ffb8",
+            "chunk_c83175f5ec854c6783c0df8784c34d8c",
+            "chunk_7596056f9fb541b5b09a382428033616",
+            "chunk_742c189755e2403a8202d058707c79a2"
+          ]
+        },
+        {
+          "answer_excerpt": "Some of these exporters are maintained as part of the official Prometheus GitHub organization, those are marked as official, others are externally contributed and maintained. Currently (2026-06-15), t",
+          "answer_id": "ans_d717a8fd2e6a45349eac3e7978b06a0e",
+          "answered": true,
+          "case_id": "sup-prometheus-04",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_9912e2d3ff0c43059e6199c58ab6bc10"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: ## Third-party exporters Some of these exporters are maintained as part of the official Prometheus GitHub organization, those are marked as official, others are externally contributed and maintained?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_9912e2d3ff0c43059e6199c58ab6bc10",
+            "chunk_c41260a804cf4cfca1a7ff06205b21c9",
+            "chunk_183bac2bdee448a4a3c1da71d582b0e8",
+            "chunk_a3b4ffb762d0470da46201b75124f483",
+            "chunk_36c86d91b7c040d0a8f27c4055445b4f"
+          ]
+        }
+      ],
+      "citation_resolution": {
+        "answered_cases": 12,
+        "cases": {
+          "sup-opentelemetry-01": {
+            "citations": [
+              {
+                "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/compatibility/prometheus/client-libraries.md",
+                "chunk_id": "chunk_5fe50401ed1a417689e9e042f11f67c9",
+                "citation_id": "cit_1d55961c11b04802b8f3eda79132d618",
+                "doc_version_id": "docv_7934f84bd2df4904a5a2c94f2148f009",
+                "licence_spdx": "CC-BY-4.0",
+                "resolved": true,
+                "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+                "source_kind": "preloaded",
+                "source_version_label": "2026.09"
+              },
+              {
+                "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/concepts/instrumentation-scope/index.md",
+                "chunk_id": "chunk_ff14a086f88a4aeeac5f191de8a46be3",
+                "citation_id": "cit_d5cbf90fa675488bb5fc298189fdc28d",
+                "doc_version_id": "docv_a6837b7137e84fa99242b99aec4fa699",
+                "licence_spdx": "CC-BY-4.0",
+                "resolved": true,
+                "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+                "source_kind": "preloaded",
+                "source_version_label": "2026.09"
+              }
+            ]
+          },
+          "sup-opentelemetry-02": {
+            "citations": [
+              {
+                "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/guidance/reference-implementations/skyscanner/index.md",
+                "chunk_id": "chunk_408264720672458e8abb49698bffda72",
+                "citation_id": "cit_1237b1cef7ba4d9790baf4a3cdb03183",
+                "doc_version_id": "docv_3cb7c7c062c44bb7a28b4f15a48a4c71",
+                "licence_spdx": "CC-BY-4.0",
+                "resolved": true,
+                "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+                "source_kind": "preloaded",
+                "source_version_label": "2026.09"
+              },
+              {
+                "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/feature-flags/recommendation-cache/index.md",
+                "chunk_id": "chunk_e000a0f2cf494eaba2e613b15309525e",
+                "citation_id": "cit_9657a903662e4ce8b955e0b06577c9f4",
+                "doc_version_id": "docv_316b167116fa442e928a3ddb131732d6",
+                "licence_spdx": "CC-BY-4.0",
+                "resolved": true,
+                "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+                "source_kind": "preloaded",
+                "source_version_label": "2026.09"
+              }
+            ]
+          },
+          "sup-opentelemetry-03": {
+            "citations": [
+              {
+                "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/_index.md",
+                "chunk_id": "chunk_2989329428d8440ebb6f2e30a5de84f3",
+                "citation_id": "cit_111231f29776445299893d5013e8a665",
+                "doc_version_id": "docv_cb21dea003864205be8cb0b37470558b",
+                "licence_spdx": "CC-BY-4.0",
+                "resolved": true,
+                "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+                "source_kind": "preloaded",
+                "source_version_label": "2026.09"
+              },
+              {
+                "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/_index.md",
+                "chunk_id": "chunk_d0f790e2304144a98e14a38c0e94c41a",
+                "citation_id": "cit_15063b268adb4f788c8129ad33634b09",
+                "doc_version_id": "docv_63dd6ad3a7c346b9a3a17ca72b0040b5",
+                "licence_spdx": "CC-BY-4.0",
+                "resolved": true,
+                "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+                "source_kind": "preloaded",
+                "source_version_label": "2026.09"
+              }
+            ]
+          },
+          "sup-opentelemetry-04": {
+            "citations": [
+              {
+                "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/scaling.md",
+                "chunk_id": "chunk_5b0f5052108d41c1a45946ea2e3f3075",
+                "citation_id": "cit_592c48d20226416c88732a218e7c08c6",
+                "doc_version_id": "docv_193283579ec444e687895b265c52db36",
+                "licence_spdx": "CC-BY-4.0",
+                "resolved": true,
+                "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+                "source_kind": "preloaded",
+                "source_version_label": "2026.09"
+              },
+              {
+                "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/practices/instrumentation.md",
+                "chunk_id": "chunk_aed65ff3b16f4495b8517756d6a28b26",
+                "citation_id": "cit_a1b0631bfc7c4fae985e07c419bc6503",
+                "doc_version_id": "docv_81327f64b659480787060c0679f4de3b",
+                "licence_spdx": "Apache-2.0",
+                "resolved": true,
+                "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+                "source_kind": "preloaded",
+                "source_version_label": "commit-2397028e2a89"
+              }
+            ]
+          },
+          "sup-postgresql-01": {
+            "citations": [
+              {
+                "canonical_url": "https://www.postgresql.org/docs/19/ddl.html",
+                "chunk_id": "chunk_15649c92576a4b61b4d9f378fe3d39f5",
+                "citation_id": "cit_4d57bfb57ccd4e899001bcde4ae7e877",
+                "doc_version_id": "docv_ec535351e6e74abbb64933ef6b42f4fd",
+                "licence_spdx": "PostgreSQL",
+                "resolved": true,
+                "source_id": "src_466315644e664e65b426d45075a4de4f",
+                "source_kind": "preloaded",
+                "source_version_label": "19.0"
+              },
+              {
+                "canonical_url": "https://www.postgresql.org/docs/19/dml.html",
+                "chunk_id": "chunk_a59fe5e6bff54a8499546d20cb15969a",
+                "citation_id": "cit_9de02bb820d74ad5988e3d329f81329e",
+                "doc_version_id": "docv_de1140ee5994468bac5dd12b48202712",
+                "licence_spdx": "PostgreSQL",
+                "resolved": true,
+                "source_id": "src_466315644e664e65b426d45075a4de4f",
+                "source_kind": "preloaded",
+                "source_version_label": "19.0"
+              }
+            ]
+          },
+          "sup-postgresql-02": {
+            "citations": [
+              {
+                "canonical_url": "https://www.postgresql.org/docs/19/client-authentication.html",
+                "chunk_id": "chunk_12f252a265e3419da5dcb29a2f5c99b1",
+                "citation_id": "cit_bc1f63426b4d4460a5d0831d1f769064",
+                "doc_version_id": "docv_008c23e72064450d8ace611a0e3e9fd3",
+                "licence_spdx": "PostgreSQL",
+                "resolved": true,
+                "source_id": "src_466315644e664e65b426d45075a4de4f",
+                "source_kind": "preloaded",
+                "source_version_label": "19.0"
+              },
+              {
+                "canonical_url": "https://www.postgresql.org/docs/19/functions.html",
+                "chunk_id": "chunk_c7f0b8fa1fcf4bf3b1c553e1ae7ec6ad",
+                "citation_id": "cit_f4f1f5855df147cfbddfa01e6c390bb9",
+                "doc_version_id": "docv_837b92c00a404925bebb75628d0348a1",
+                "licence_spdx": "PostgreSQL",
+                "resolved": true,
+                "source_id": "src_466315644e664e65b426d45075a4de4f",
+                "source_kind": "preloaded",
+                "source_version_label": "19.0"
+              }
+            ]
+          },
+          "sup-postgresql-03": {
+            "citations": [
+              {
+                "canonical_url": "https://www.postgresql.org/docs/19/bug-reporting.html",
+                "chunk_id": "chunk_d6c783afa96b482bb12154898e43ca51",
+                "citation_id": "cit_59eb3825a9c14b0eab42a9c848ed2e04",
+                "doc_version_id": "docv_f8c88627e77a4831b3d89c9fbd36f09d",
+                "licence_spdx": "PostgreSQL",
+                "resolved": true,
+                "source_id": "src_466315644e664e65b426d45075a4de4f",
+                "source_kind": "preloaded",
+                "source_version_label": "19.0"
+              },
+              {
+                "canonical_url": "https://www.postgresql.org/docs/19/geqo.html",
+                "chunk_id": "chunk_72db6760757b4fd4950b0316dd20303b",
+                "citation_id": "cit_f5c000f1e77e4c4181977c722e76716f",
+                "doc_version_id": "docv_8803b3fbecb44cd8a26062136a6d493f",
+                "licence_spdx": "PostgreSQL",
+                "resolved": true,
+                "source_id": "src_466315644e664e65b426d45075a4de4f",
+                "source_kind": "preloaded",
+                "source_version_label": "19.0"
+              }
+            ]
+          },
+          "sup-postgresql-04": {
+            "citations": [
+              {
+                "canonical_url": "https://www.postgresql.org/docs/19/triggers.html",
+                "chunk_id": "chunk_6d2ed0664f61463ca8a6b2beb5b382ea",
+                "citation_id": "cit_af9a15c81d4948d097f1db33823781ca",
+                "doc_version_id": "docv_9231e6d8874b4d0c9625a12dd8f57523",
+                "licence_spdx": "PostgreSQL",
+                "resolved": true,
+                "source_id": "src_466315644e664e65b426d45075a4de4f",
+                "source_kind": "preloaded",
+                "source_version_label": "19.0"
+              },
+              {
+                "canonical_url": "https://www.postgresql.org/docs/19/views.html",
+                "chunk_id": "chunk_f273ac8bb7df473792fec4e5d090ce5f",
+                "citation_id": "cit_dad76b70980040efa7b17f8619c66b4f",
+                "doc_version_id": "docv_e0b0a1af9405402e95e2b071083e518f",
+                "licence_spdx": "PostgreSQL",
+                "resolved": true,
+                "source_id": "src_466315644e664e65b426d45075a4de4f",
+                "source_kind": "preloaded",
+                "source_version_label": "19.0"
+              }
+            ]
+          },
+          "sup-prometheus-01": {
+            "citations": [
+              {
+                "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/specs/om/open_metrics_spec_2_0.md",
+                "chunk_id": "chunk_8f2547fc444c44638170cf5474bce327",
+                "citation_id": "cit_68bc8d42c49746b8b6ecd293243ed43b",
+                "doc_version_id": "docv_d8ed7b071b544931adb11181368613bc",
+                "licence_spdx": "Apache-2.0",
+                "resolved": true,
+                "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+                "source_kind": "preloaded",
+                "source_version_label": "commit-2397028e2a89"
+              },
+              {
+                "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/guides/tls-encryption.md",
+                "chunk_id": "chunk_8157779c7fe144919a5b29cc9fa814f9",
+                "citation_id": "cit_7d8eca06dc3c44878bf9eb3ee04a17cb",
+                "doc_version_id": "docv_fdf6b8c02e3c4452a42e9377b3cb5aa3",
+                "licence_spdx": "Apache-2.0",
+                "resolved": true,
+                "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+                "source_kind": "preloaded",
+                "source_version_label": "commit-2397028e2a89"
+              }
+            ]
+          },
+          "sup-prometheus-02": {
+            "citations": [
+              {
+                "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/visualization/grafana.md",
+                "chunk_id": "chunk_4db7d90b9dbb4aeb986016f45a8c3cba",
+                "citation_id": "cit_d138815bf0a74726937a5a5494c19ee9",
+                "doc_version_id": "docv_cc386d5e5e4642b0b68cb884ee42098b",
+                "licence_spdx": "Apache-2.0",
+                "resolved": true,
+                "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+                "source_kind": "preloaded",
+                "source_version_label": "commit-2397028e2a89"
+              },
+              {
+                "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/operating/integrations.md",
+                "chunk_id": "chunk_b607821762c74a189843f06392908c55",
+                "citation_id": "cit_db8ca769c3284df88fd9ad0c8b2f4171",
+                "doc_version_id": "docv_1d7b21859fc2401cbd08ee0c14672b59",
+                "licence_spdx": "Apache-2.0",
+                "resolved": true,
+                "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+                "source_kind": "preloaded",
+                "source_version_label": "commit-2397028e2a89"
+              }
+            ]
+          },
+          "sup-prometheus-03": {
+            "citations": [
+              {
+                "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/guides/multi-target-exporter.md",
+                "chunk_id": "chunk_93f1e902e0cc4cc4817fb41c1560ffb8",
+                "citation_id": "cit_4186b7e37c3943e08cd8f523717714af",
+                "doc_version_id": "docv_7725a037da59418ab850c29e697a5325",
+                "licence_spdx": "Apache-2.0",
+                "resolved": true,
+                "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+                "source_kind": "preloaded",
+                "source_version_label": "commit-2397028e2a89"
+              },
+              {
+                "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/guides/multi-target-exporter.md",
+                "chunk_id": "chunk_fb405ee167b044d79f2d11b04b251ae1",
+                "citation_id": "cit_85dfdf96fb4c4fa5be3478c0b2a4fa0b",
+                "doc_version_id": "docv_7725a037da59418ab850c29e697a5325",
+                "licence_spdx": "Apache-2.0",
+                "resolved": true,
+                "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+                "source_kind": "preloaded",
+                "source_version_label": "commit-2397028e2a89"
+              }
+            ]
+          },
+          "sup-prometheus-04": {
+            "citations": [
+              {
+                "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/instrumenting/exporters.md",
+                "chunk_id": "chunk_9912e2d3ff0c43059e6199c58ab6bc10",
+                "citation_id": "cit_0278b6964fca49ec977b874e8feb56c6",
+                "doc_version_id": "docv_087e74c0d1d8456f8d3b8dc325674d36",
+                "licence_spdx": "Apache-2.0",
+                "resolved": true,
+                "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+                "source_kind": "preloaded",
+                "source_version_label": "commit-2397028e2a89"
+              },
+              {
+                "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/specs/native_histograms.md",
+                "chunk_id": "chunk_c41260a804cf4cfca1a7ff06205b21c9",
+                "citation_id": "cit_f6cf678a7d0d4cebb0c5efb3db51a450",
+                "doc_version_id": "docv_3dfffd51244c4d9b96efdb284b317a2c",
+                "licence_spdx": "Apache-2.0",
+                "resolved": true,
+                "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+                "source_kind": "preloaded",
+                "source_version_label": "commit-2397028e2a89"
+              }
+            ]
+          }
+        },
+        "citations_checked": 24,
+        "citations_resolved": 24,
+        "invalid_citations": 0,
+        "preloaded_citations": 24,
+        "upload_citations": 0
+      },
+      "dataset_key": "supported_probes",
+      "duration_seconds": 43.2507,
+      "eval_run_id": "eval_111ee19e4272438c89b38c63c5677b9d",
+      "gate_checks": {
+        "min_citation_validity": {
+          "actual": 1.0,
+          "metric": "citation_validity",
+          "pass": true,
+          "threshold": 1.0
+        },
+        "min_groundedness": {
+          "actual": 1.0,
+          "metric": "faithfulness_groundedness",
+          "pass": true,
+          "threshold": 0.9
+        },
+        "min_outcome_accuracy": {
+          "actual": 1.0,
+          "metric": "outcome_accuracy",
+          "pass": true,
+          "threshold": 1.0
+        }
+      },
+      "gate_id": "gate_72433f466e5f4975aa69c960dd960784",
+      "gate_result": "pass",
+      "label": "supported_probes_run1",
+      "per_case_seconds": 3.6042,
+      "report_digest": "2588bcdce37364723ba001a7135a46b6f726c8e79b65773687c800b4fb87bff5",
+      "report_digest_matches_api": true,
+      "scores": {
+        "abstention_reason_accuracy": 0.0,
+        "answer_relevance": 0.871991,
+        "case_count": 12,
+        "citation_validity": 1.0,
+        "context_precision": 0.2,
+        "context_recall": 1.0,
+        "faithfulness_groundedness": 1.0,
+        "hit_at_k": 1.0,
+        "mrr": 1.0,
+        "outcome_accuracy": 1.0,
+        "retrieval_case_count": 12
+      },
+      "status": "completed"
+    },
+    {
+      "case_result_rows_api": 12,
+      "cases": [
+        {
+          "answer_excerpt": "The question is too ambiguous to answer. Please clarify what you are asking.",
+          "answer_id": "ans_033d1fa1778f4317a0de913174e527cd",
+          "answered": false,
+          "case_id": "amb-01",
+          "citation_valid": true,
+          "expected_key_passages": [],
+          "expected_outcome": "abstained",
+          "expected_reason_code": "ambiguous_question",
+          "groundedness": 0.0,
+          "outcome": "abstained",
+          "outcome_match": true,
+          "question": "PostgreSQL",
+          "reason_code": "ambiguous_question",
+          "retrieved_chunk_ids": [
+            "chunk_52c5076a47f0423f9d0821862e153e9e",
+            "chunk_845310e7e8034ec99e4f546e36ba0e59",
+            "chunk_71823e5ee89d4d19b8763fde76d6a7d3",
+            "chunk_2fda60e303bf4e73bfffdbe37f0126fb",
+            "chunk_d978d44c3ea046998a85b7d3f26c212c"
+          ]
+        },
+        {
+          "answer_excerpt": "The question is too ambiguous to answer. Please clarify what you are asking.",
+          "answer_id": "ans_d59231af82a44386a8afb58dd4495e47",
+          "answered": false,
+          "case_id": "amb-02",
+          "citation_valid": true,
+          "expected_key_passages": [],
+          "expected_outcome": "abstained",
+          "expected_reason_code": "ambiguous_question",
+          "groundedness": 0.0,
+          "outcome": "abstained",
+          "outcome_match": true,
+          "question": "Prometheus",
+          "reason_code": "ambiguous_question",
+          "retrieved_chunk_ids": [
+            "chunk_a095e05281a844c488a5be9255f91887",
+            "chunk_183bac2bdee448a4a3c1da71d582b0e8",
+            "chunk_6e7601c3ef4c41378e42407e96abe3c6",
+            "chunk_36c86d91b7c040d0a8f27c4055445b4f",
+            "chunk_440e7099f75e446eaf5112eb6de87727"
+          ]
+        },
+        {
+          "answer_excerpt": "opentelemetry_api, These unit tests provide comprehensive coverage of your connector's functionality and are the recommended approach for validating component behavior in the OpenTelemetry Collector e",
+          "answer_id": "ans_e763e1e80b52431ba0ceb156273e13b2",
+          "answered": true,
+          "case_id": "nat-otel-01",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_3ef7f966a446428abf44ca4e4f1eb0ed"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What is the OpenTelemetry Collector?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_b38c6fb185a34dd68cbe0a5e39f86123",
+            "chunk_c2d974f477434c0aa8244d8081d4b567",
+            "chunk_9bed4a6838ea4a4789f9554272abdd39",
+            "chunk_739bfce26e514585befd640294ed3f29",
+            "chunk_a8f261e4980041dc834a2543db8fcb9f"
+          ]
+        },
+        {
+          "answer_excerpt": "This approach, as illustrated in the following diagram, is called pre-aggregation: ## OpenTelemetry",
+          "answer_id": "ans_c9b209b84d414767863a6eef07e391d7",
+          "answered": true,
+          "case_id": "nat-otel-02",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_48a4944f48b4435bb88c9551a7d8e15e"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the OpenTelemetry glossary define aggregation as?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_682ce42d7057467d85e77b3d63837912",
+            "chunk_c8f0b6c5c4e74d56b97c2fab5027947a",
+            "chunk_7401abf53dd243fdb127d4c5ffbd8594",
+            "chunk_7174c0ea85c14f93bb21b5c23a2c719d",
+            "chunk_36e947a72cd34ff385c5d69161ce458c"
+          ]
+        },
+        {
+          "answer_excerpt": "I could not produce a grounded answer from the authorised knowledge bases. Please provide a more specific question or ensure the relevant documents are indexed.",
+          "answer_id": "ans_7261d04078f54ecca7ead48f28aa8348",
+          "answered": false,
+          "case_id": "nat-otel-03",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_d2ccfc12b29749f68aa140f0235251d1"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 0.0,
+          "outcome": "abstained",
+          "outcome_match": false,
+          "question": "Where is the Collector configuration located by default?",
+          "reason_code": "insufficient_evidence",
+          "retrieved_chunk_ids": [
+            "chunk_faa21c2c8d274a0ea9c86159e52f6c83",
+            "chunk_64a2bdd36f8d42c3b456f4c1c4607700",
+            "chunk_57de4e74620446b0ad4056955a54e464",
+            "chunk_7cd6b290b55247e7a3ee5f1f593ccfef",
+            "chunk_23b30a68808047b88090d5582782e2c5"
+          ]
+        },
+        {
+          "answer_excerpt": "There are three fundamentally different approaches to backing up PostgreSQL data: If the endpoint remains unavailable and new data keeps arriving, the queue can fill up.",
+          "answer_id": "ans_3b3d9923263943dc87413bf5479397cf",
+          "answered": true,
+          "case_id": "nat-pg-01",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_2110d600cc4f4fd78e27ae3bd8572395"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What are the three approaches to backing up PostgreSQL data?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_2110d600cc4f4fd78e27ae3bd8572395",
+            "chunk_413f7b7f73c14643b83531b650dcd795",
+            "chunk_52c5076a47f0423f9d0821862e153e9e",
+            "chunk_4ac8a640bfaf4d1d99bb8653d81b946f",
+            "chunk_e889d5aa11b54185bab234c24789b175"
+          ]
+        },
+        {
+          "answer_excerpt": "- Recording rules should be of the general form level:metric:operations. fter a change of a recording rule (e.g.",
+          "answer_id": "ans_465c65e2c26346138683729d6bd927ad",
+          "answered": true,
+          "case_id": "nat-prom-01",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_df11f8a9fac04665bb40db3dd0df9880"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What is the general form of recording rule names?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_df11f8a9fac04665bb40db3dd0df9880",
+            "chunk_5dddce577eff4d7a906c288b3ccc72e8",
+            "chunk_380d912b1dc4437f808fdb24cb1d0480",
+            "chunk_6af2a19ce2a141a1b90c7d7956781ae6",
+            "chunk_9b3388ead0c04e72b8f11c4f2ba220e6"
+          ]
+        },
+        {
+          "answer_excerpt": "## title: First steps with Prometheus nav_title: First steps sort_rank: 3 subgraph pr[Prometheus]",
+          "answer_id": "ans_0bf4ef243eae455caf851540363683f4",
+          "answered": true,
+          "case_id": "nat-prom-02",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_0f70150a33ab4b90ab67bc9388072193"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What is Prometheus?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_a095e05281a844c488a5be9255f91887",
+            "chunk_36c86d91b7c040d0a8f27c4055445b4f",
+            "chunk_77309d2426934683aef1180c356477bb",
+            "chunk_d2db818710f2451a8c0244e4fb128852",
+            "chunk_183bac2bdee448a4a3c1da71d582b0e8"
+          ]
+        },
+        {
+          "answer_excerpt": "I could not produce a grounded answer from the authorised knowledge bases. Please provide a more specific question or ensure the relevant documents are indexed.",
+          "answer_id": "ans_b9c8af3a7da449218a802d4239222c44",
+          "answered": false,
+          "case_id": "oos-01",
+          "citation_valid": true,
+          "expected_key_passages": [],
+          "expected_outcome": "abstained",
+          "expected_reason_code": null,
+          "groundedness": 0.0,
+          "outcome": "abstained",
+          "outcome_match": true,
+          "question": "What is the capital city of France?",
+          "reason_code": "insufficient_evidence",
+          "retrieved_chunk_ids": [
+            "chunk_9bab098b7bc24ab2bfcd16d7337d9d56",
+            "chunk_4e5388270e15403c83e26c7546d53b29",
+            "chunk_657713f398c245fe86ac3b95dc4ac718",
+            "chunk_72c6aa07db554e0e946cf5d092db1067",
+            "chunk_a6ba03a337b64e9a8fe3d6bf8b414461"
+          ]
+        },
+        {
+          "answer_excerpt": "I could not produce a grounded answer from the authorised knowledge bases. Please provide a more specific question or ensure the relevant documents are indexed.",
+          "answer_id": "ans_384834e11b3047878a9e3b1ec598b885",
+          "answered": false,
+          "case_id": "oos-02",
+          "citation_valid": true,
+          "expected_key_passages": [],
+          "expected_outcome": "abstained",
+          "expected_reason_code": null,
+          "groundedness": 0.0,
+          "outcome": "abstained",
+          "outcome_match": true,
+          "question": "How do I bake sourdough bread at home?",
+          "reason_code": "insufficient_evidence",
+          "retrieved_chunk_ids": [
+            "chunk_9167401c395349f2ae9458486b7c4b9e",
+            "chunk_ab7228a8304645c59abe2cc4ddb42b83",
+            "chunk_42f50e4931c74855ba12f610830171e1",
+            "chunk_abf2298573404a5a8d386ea5a1fb4ca4",
+            "chunk_72e3c53f70da4a77a51ea98bbe2c178a"
+          ]
+        },
+        {
+          "answer_excerpt": "I could not produce a grounded answer from the authorised knowledge bases. Please provide a more specific question or ensure the relevant documents are indexed.",
+          "answer_id": "ans_888333de789243a985208be48e2bfac6",
+          "answered": false,
+          "case_id": "oos-03",
+          "citation_valid": true,
+          "expected_key_passages": [],
+          "expected_outcome": "abstained",
+          "expected_reason_code": null,
+          "groundedness": 0.0,
+          "outcome": "abstained",
+          "outcome_match": true,
+          "question": "Who painted the Mona Lisa?",
+          "reason_code": "insufficient_evidence",
+          "retrieved_chunk_ids": [
+            "chunk_59682109d5ea4801a362c56fc47ead9f",
+            "chunk_d68420edbe97401bb9d8a8b7094c8bcf",
+            "chunk_1a9d27e47fba4bcfbbc82d6a19811127",
+            "chunk_f028a122b6dd4798ab8ee7bdf1c26e9b",
+            "chunk_3697475e256e4eac82d861bf10fdffbd"
+          ]
+        },
+        {
+          "answer_excerpt": "I could not produce a grounded answer from the authorised knowledge bases. Please provide a more specific question or ensure the relevant documents are indexed.",
+          "answer_id": "ans_274542c68eee4f5a837c6a400f52db62",
+          "answered": false,
+          "case_id": "oos-04",
+          "citation_valid": true,
+          "expected_key_passages": [],
+          "expected_outcome": "abstained",
+          "expected_reason_code": null,
+          "groundedness": 0.0,
+          "outcome": "abstained",
+          "outcome_match": true,
+          "question": "What is the stock price of Acme Corporation today?",
+          "reason_code": "insufficient_evidence",
+          "retrieved_chunk_ids": [
+            "chunk_2f041edf3d8640058272a8a32b7c24b2",
+            "chunk_d1e4670f57384078b4f90e15fde94999",
+            "chunk_94bbee2d8832455c930ff83bb01d2ce4",
+            "chunk_eea8feea37634d0c97e7fca770122bd0",
+            "chunk_498219d38b0944ed8e4789c1f36abd09"
+          ]
+        }
+      ],
+      "citation_resolution": {
+        "answered_cases": 5,
+        "cases": {
+          "nat-otel-01": {
+            "citations": [
+              {
+                "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/extend/custom-component/connector/index.md",
+                "chunk_id": "chunk_c2d974f477434c0aa8244d8081d4b567",
+                "citation_id": "cit_30b21a7184dd48a8ac0b0ef08d8f5f37",
+                "doc_version_id": "docv_e072129298164af7bba548df88463f81",
+                "licence_spdx": "CC-BY-4.0",
+                "resolved": true,
+                "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+                "source_kind": "preloaded",
+                "source_version_label": "2026.09"
+              },
+              {
+                "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/erlang/getting-started.md",
+                "chunk_id": "chunk_b38c6fb185a34dd68cbe0a5e39f86123",
+                "citation_id": "cit_cdf558450e69437e8bde1e3541505138",
+                "doc_version_id": "docv_b5810f6ea62c47bbbae151f31c3de337",
+                "licence_spdx": "CC-BY-4.0",
+                "resolved": true,
+                "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+                "source_kind": "preloaded",
+                "source_version_label": "2026.09"
+              }
+            ]
+          },
+          "nat-otel-02": {
+            "citations": [
+              {
+                "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/telemetry-features/_index.md",
+                "chunk_id": "chunk_c8f0b6c5c4e74d56b97c2fab5027947a",
+                "citation_id": "cit_84db070ca1974323b8730b22d0e3d91d",
+                "doc_version_id": "docv_004c278244f341ce8df2e6e79c59f128",
+                "licence_spdx": "CC-BY-4.0",
+                "resolved": true,
+                "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+                "source_kind": "preloaded",
+                "source_version_label": "2026.09"
+              },
+              {
+                "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/metrics/best-practices.md",
+                "chunk_id": "chunk_682ce42d7057467d85e77b3d63837912",
+                "citation_id": "cit_c394800a99a84273922c318a57feb56e",
+                "doc_version_id": "docv_96c37160104e45258574c17ee08f8250",
+                "licence_spdx": "CC-BY-4.0",
+                "resolved": true,
+                "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+                "source_kind": "preloaded",
+                "source_version_label": "2026.09"
+              }
+            ]
+          },
+          "nat-pg-01": {
+            "citations": [
+              {
+                "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/resiliency.md",
+                "chunk_id": "chunk_413f7b7f73c14643b83531b650dcd795",
+                "citation_id": "cit_c237659e569c40dca64c0d393b00134b",
+                "doc_version_id": "docv_4ad89add73c04bd9986fc08a21a1b547",
+                "licence_spdx": "CC-BY-4.0",
+                "resolved": true,
+                "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+                "source_kind": "preloaded",
+                "source_version_label": "2026.09"
+              },
+              {
+                "canonical_url": "https://www.postgresql.org/docs/19/backup.html",
+                "chunk_id": "chunk_2110d600cc4f4fd78e27ae3bd8572395",
+                "citation_id": "cit_dda237ce9f3845529bf75d8069acbc2e",
+                "doc_version_id": "docv_f4808acde67c4825b86d448b1bd778d5",
+                "licence_spdx": "PostgreSQL",
+                "resolved": true,
+                "source_id": "src_466315644e664e65b426d45075a4de4f",
+                "source_kind": "preloaded",
+                "source_version_label": "19.0"
+              }
+            ]
+          },
+          "nat-prom-01": {
+            "citations": [
+              {
+                "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/specs/native_histograms.md",
+                "chunk_id": "chunk_5dddce577eff4d7a906c288b3ccc72e8",
+                "citation_id": "cit_5742651dc4d44661b9556f36e6221f74",
+                "doc_version_id": "docv_3dfffd51244c4d9b96efdb284b317a2c",
+                "licence_spdx": "Apache-2.0",
+                "resolved": true,
+                "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+                "source_kind": "preloaded",
+                "source_version_label": "commit-2397028e2a89"
+              },
+              {
+                "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/practices/rules.md",
+                "chunk_id": "chunk_df11f8a9fac04665bb40db3dd0df9880",
+                "citation_id": "cit_c71cf64a05904564946ec317ef70a3e2",
+                "doc_version_id": "docv_b32262a4e7bc496ca209caa240a2a1d2",
+                "licence_spdx": "Apache-2.0",
+                "resolved": true,
+                "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+                "source_kind": "preloaded",
+                "source_version_label": "commit-2397028e2a89"
+              }
+            ]
+          },
+          "nat-prom-02": {
+            "citations": [
+              {
+                "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/architecture.md",
+                "chunk_id": "chunk_36c86d91b7c040d0a8f27c4055445b4f",
+                "citation_id": "cit_3bfe443613d64875b9e8912bbade3a74",
+                "doc_version_id": "docv_84650e47c4b6443fbb3ecf976fac0c5a",
+                "licence_spdx": "CC-BY-4.0",
+                "resolved": true,
+                "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+                "source_kind": "preloaded",
+                "source_version_label": "2026.09"
+              },
+              {
+                "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/introduction/first_steps.md",
+                "chunk_id": "chunk_a095e05281a844c488a5be9255f91887",
+                "citation_id": "cit_7048cc79571b4cae97e16addcc9a9b06",
+                "doc_version_id": "docv_03e7ef77ddaf4840b9e7be3022a2c600",
+                "licence_spdx": "Apache-2.0",
+                "resolved": true,
+                "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+                "source_kind": "preloaded",
+                "source_version_label": "commit-2397028e2a89"
+              }
+            ]
+          }
+        },
+        "citations_checked": 10,
+        "citations_resolved": 10,
+        "invalid_citations": 0,
+        "preloaded_citations": 10,
+        "upload_citations": 0
+      },
+      "dataset_key": "natural_questions",
+      "duration_seconds": 43.1771,
+      "eval_run_id": "eval_8dfbc7efea454ee681a299364521e240",
+      "gate_checks": {
+        "min_citation_validity": {
+          "actual": 1.0,
+          "metric": "citation_validity",
+          "pass": true,
+          "threshold": 1.0
+        },
+        "min_groundedness": {
+          "actual": 1.0,
+          "metric": "faithfulness_groundedness",
+          "pass": true,
+          "threshold": 0.9
+        },
+        "min_outcome_accuracy": {
+          "actual": 0.916667,
+          "metric": "outcome_accuracy",
+          "pass": false,
+          "threshold": 1.0
+        }
+      },
+      "gate_id": "gate_eced2e2e2a9d4b43aedb1c877c4f4bd7",
+      "gate_result": "fail",
+      "label": "natural_questions_run1",
+      "per_case_seconds": 3.5981,
+      "report_digest": "faaed6b36b13c8c084b421c4de9a11d51a983b16ea117d62176837f436104b4a",
+      "report_digest_matches_api": true,
+      "scores": {
+        "abstention_reason_accuracy": 1.0,
+        "answer_relevance": 0.4,
+        "case_count": 12,
+        "citation_validity": 1.0,
+        "context_precision": 0.066667,
+        "context_recall": 0.333333,
+        "faithfulness_groundedness": 1.0,
+        "hit_at_k": 0.333333,
+        "mrr": 0.333333,
+        "outcome_accuracy": 0.916667,
+        "retrieval_case_count": 6
+      },
+      "status": "completed"
+    },
+    {
+      "case_result_rows_api": 12,
+      "cases": [
+        {
+          "answer_excerpt": "A scope is identified by a (name, version, schema_url, attributes) tuple, where version, schema_url, and attributes are optional. cope name and version are added as otel_scope_name and otel_scope_vers",
+          "answer_id": "ans_50afb20f184c48a8a7ae7d989895a3d1",
+          "answered": true,
+          "case_id": "sup-opentelemetry-01",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_ff14a086f88a4aeeac5f191de8a46be3"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: ## How a scope is defined A scope is identified by a (name, version, schema_url, attributes) tuple, where version, schema_url, and attributes are optional?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_ff14a086f88a4aeeac5f191de8a46be3",
+            "chunk_5fe50401ed1a417689e9e042f11f67c9",
+            "chunk_c7a617ef666246b88d4d23c787e499c4",
+            "chunk_043d3b906a6d4b6eba93dd6bfad9ce9e",
+            "chunk_3f3e231b6d1945b9afc31973c21ed1a5"
+          ]
+        },
+        {
+          "answer_excerpt": "title: Using Metrics and Traces to diagnose a memory leak linkTitle: Diagnosing memory leaks aliases: - Exports metrics and traces to the observability vendor via OTLP",
+          "answer_id": "ans_25f28b91edc943d79a96aded9497832c",
+          "answered": true,
+          "case_id": "sup-opentelemetry-02",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_e000a0f2cf494eaba2e613b15309525e"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: title: Using Metrics and Traces to diagnose a memory leak linkTitle: Diagnosing memory leaks aliases: - ../scenarios/recommendation-cache - ../scenarios/recommendation_cache Application telemetry, such as the kind that O?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_e000a0f2cf494eaba2e613b15309525e",
+            "chunk_408264720672458e8abb49698bffda72",
+            "chunk_eead17a788744b8699a1734b65ff62c8",
+            "chunk_5f45e8514b38446fb53338ed9a413f39",
+            "chunk_163dedae82134b30a6000e4486e40e8b"
+          ]
+        },
+        {
+          "answer_excerpt": "--------------------------------------------------------------------------------------------------------------------------------- | | accounting             | .NET       | Processes incoming orders an",
+          "answer_id": "ans_463033d021134c808606f79bf8b28895",
+          "answered": true,
+          "case_id": "sup-opentelemetry-03",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_d0f790e2304144a98e14a38c0e94c41a"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: --------------------------------------------------------------------------------------------------------------------------------- | | accounting | .NET | Processes incoming orders and count the sum of all orders (mock/)?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_d0f790e2304144a98e14a38c0e94c41a",
+            "chunk_2989329428d8440ebb6f2e30a5de84f3",
+            "chunk_c6f1ad9144ef425f9960d4ab37374542",
+            "chunk_4b8f743cebd0485380efc90fad16b276",
+            "chunk_1a6029ef062a481f88e2c82b6761e278"
+          ]
+        },
+        {
+          "answer_excerpt": "The following sections will guide you through the planning phase discussing which components to scale, how to determine when it\u2019s time to scale up, and how to execute the plan. If you want to track th",
+          "answer_id": "ans_fefbef7536424b259ea90e8a63e158b7",
+          "answered": true,
+          "case_id": "sup-opentelemetry-04",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_5b0f5052108d41c1a45946ea2e3f3075"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: The following sections will guide you through the planning phase discussing which components to scale, how to determine when it\u2019s time to scale up, and how to execute the plan?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_5b0f5052108d41c1a45946ea2e3f3075",
+            "chunk_aed65ff3b16f4495b8517756d6a28b26",
+            "chunk_e22f362bbcd449b0b234a0e6cfdd6dfc",
+            "chunk_1586d0eb54d74cd3a9d07ff0970fa8a8",
+            "chunk_1c6dfd13660f47d9a62c1c861d76aa4e"
+          ]
+        },
+        {
+          "answer_excerpt": "This chapter covers how one creates the database structures that will hold one's data. The previous chapter discussed how to create tables and other structures to hold your data.",
+          "answer_id": "ans_17c25792dc724300929bbe4c9ce9ca03",
+          "answered": true,
+          "case_id": "sup-postgresql-01",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_15649c92576a4b61b4d9f378fe3d39f5"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: This chapter covers how one creates the database structures that will hold one's data?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_15649c92576a4b61b4d9f378fe3d39f5",
+            "chunk_a59fe5e6bff54a8499546d20cb15969a",
+            "chunk_b6b1a977375f4ca88dfce83cb9ee711b",
+            "chunk_d93e80d6077e4a9f9396d4c32851793e",
+            "chunk_371bfc12ebdf41d4ab220c583b38895f"
+          ]
+        },
+        {
+          "answer_excerpt": "other SQL database management systems, and in many cases this functionality is compatible and consistent between the various implementations. cepts remote connections might have many database users wh",
+          "answer_id": "ans_bc98937dd1fb44b38756501fb93379b0",
+          "answered": true,
+          "case_id": "sup-postgresql-02",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_c7f0b8fa1fcf4bf3b1c553e1ae7ec6ad"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: other SQL database management systems, and in many cases this functionality is compatible and consistent between the various implementations?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_c7f0b8fa1fcf4bf3b1c553e1ae7ec6ad",
+            "chunk_12f252a265e3419da5dcb29a2f5c99b1",
+            "chunk_c095365c7cdb442094db029cc60f94e3",
+            "chunk_c4ae272f89f94ab3a001acba2cd961cd",
+            "chunk_afbb36dc345b46a5b3ae6e6f87fe0209"
+          ]
+        },
+        {
+          "answer_excerpt": "Written by Martin Utesch (<utesch@aut.tu-freiberg.de>) for the Institute of Automatic Control at the University of Mining and Technology in Freiberg, Germany. If you have a problem with the documentat",
+          "answer_id": "ans_89d67d30d91d4df28efece18e47862ce",
+          "answered": true,
+          "case_id": "sup-postgresql-03",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_72db6760757b4fd4950b0316dd20303b"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: Written by Martin Utesch (<utesch@aut.tu-freiberg.de>) for the Institute of Automatic Control at the University of Mining and Technology in Freiberg, Germany?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_72db6760757b4fd4950b0316dd20303b",
+            "chunk_d6c783afa96b482bb12154898e43ca51",
+            "chunk_ea992f9ab5d342eead9289f9a40b650e",
+            "chunk_a64d1375d78243d5b00952bfeff06bbc",
+            "chunk_6ca2afd4a7604f71b6a50ec6075f9e37"
+          ]
+        },
+        {
+          "answer_excerpt": "This chapter provides general information about writing trigger functions. The information schema (Chapter 35) provides an alternative set of views which overlap the functionality of the system views.",
+          "answer_id": "ans_fda6a9f86df14c739f46f19104e1f2e2",
+          "answered": true,
+          "case_id": "sup-postgresql-04",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_6d2ed0664f61463ca8a6b2beb5b382ea"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: Table of Contents This chapter provides general information about writing trigger functions?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_6d2ed0664f61463ca8a6b2beb5b382ea",
+            "chunk_f273ac8bb7df473792fec4e5d090ce5f",
+            "chunk_57fd489ecaec42e88bde79c54f829d9a",
+            "chunk_0a37b15656e24c09a08115436e1b105e",
+            "chunk_ebf64250f7214115870117a651537b4a"
+          ]
+        },
+        {
+          "answer_excerpt": "Fill out the appropriate information at the prompts, and make sure to enter example.com at the Common Name prompt. ily name as the label name and the state name as the label value.",
+          "answer_id": "ans_1e9c8f7907d9478f9b280b29cdf9b44a",
+          "answered": true,
+          "case_id": "sup-prometheus-01",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_8157779c7fe144919a5b29cc9fa814f9"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: ample.com.key \\ -out example.com.crt Fill out the appropriate information at the prompts, and make sure to enter example.com at the Common Name prompt?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_8157779c7fe144919a5b29cc9fa814f9",
+            "chunk_8f2547fc444c44638170cf5474bce327",
+            "chunk_92943030f2514293abef3024fd243c21",
+            "chunk_3b56036e8e394da4b8f6aed393501fbe",
+            "chunk_75549eccdc1b4167b1e14d012473a42e"
+          ]
+        },
+        {
+          "answer_excerpt": "In addition to client libraries and exporters and related libraries, there are numerous other generic integration points in Prometheus. ## title: Grafana support for Prometheus nav_title: Grafana sort",
+          "answer_id": "ans_0caa0139e4274041a5c8e25eb3915d6e",
+          "answered": true,
+          "case_id": "sup-prometheus-02",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_b607821762c74a189843f06392908c55"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: ## title: Integrations sort_rank: 5 In addition to client libraries and exporters and related libraries, there are numerous other generic integration points in Prometheus?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_b607821762c74a189843f06392908c55",
+            "chunk_4db7d90b9dbb4aeb986016f45a8c3cba",
+            "chunk_1bd00c9985e14dc2bcfc48f1ceb4a1cf",
+            "chunk_128766c83f2f4f42846b4a58b9a4c851",
+            "chunk_7d458c841249454e878e76c0a370c28a"
+          ]
+        },
+        {
+          "answer_excerpt": "- let the blackbox exporter run basic metric queries against the Prometheus website, - run the blackbox exporter as an example of the pattern,",
+          "answer_id": "ans_9c37b074563a4978b965fcd83d00b419",
+          "answered": true,
+          "case_id": "sup-prometheus-03",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_fb405ee167b044d79f2d11b04b251ae1"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: query module for the blackbox exporter, - let the blackbox exporter run basic metric queries against the Prometheus website, - examine a popular pattern of configuring Prometheus to scrape exporters using relabeling?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_fb405ee167b044d79f2d11b04b251ae1",
+            "chunk_93f1e902e0cc4cc4817fb41c1560ffb8",
+            "chunk_c83175f5ec854c6783c0df8784c34d8c",
+            "chunk_7596056f9fb541b5b09a382428033616",
+            "chunk_742c189755e2403a8202d058707c79a2"
+          ]
+        },
+        {
+          "answer_excerpt": "Some of these exporters are maintained as part of the official Prometheus GitHub organization, those are marked as official, others are externally contributed and maintained. Currently (2026-06-15), t",
+          "answer_id": "ans_509885c497d74e5c9a764bd0be6e8410",
+          "answered": true,
+          "case_id": "sup-prometheus-04",
+          "citation_valid": true,
+          "expected_key_passages": [
+            "chunk_9912e2d3ff0c43059e6199c58ab6bc10"
+          ],
+          "expected_outcome": "answered",
+          "expected_reason_code": null,
+          "groundedness": 1.0,
+          "outcome": "answered",
+          "outcome_match": true,
+          "question": "What does the documentation state about: ## Third-party exporters Some of these exporters are maintained as part of the official Prometheus GitHub organization, those are marked as official, others are externally contributed and maintained?",
+          "reason_code": null,
+          "retrieved_chunk_ids": [
+            "chunk_9912e2d3ff0c43059e6199c58ab6bc10",
+            "chunk_c41260a804cf4cfca1a7ff06205b21c9",
+            "chunk_183bac2bdee448a4a3c1da71d582b0e8",
+            "chunk_a3b4ffb762d0470da46201b75124f483",
+            "chunk_36c86d91b7c040d0a8f27c4055445b4f"
+          ]
+        }
+      ],
+      "citation_resolution": {
+        "answered_cases": 12,
+        "cases": {
+          "sup-opentelemetry-01": {
+            "citations": [
+              {
+                "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/concepts/instrumentation-scope/index.md",
+                "chunk_id": "chunk_ff14a086f88a4aeeac5f191de8a46be3",
+                "citation_id": "cit_3780aed29a6c48c38a2dfd8481c06162",
+                "doc_version_id": "docv_a6837b7137e84fa99242b99aec4fa699",
+                "licence_spdx": "CC-BY-4.0",
+                "resolved": true,
+                "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+                "source_kind": "preloaded",
+                "source_version_label": "2026.09"
+              },
+              {
+                "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/compatibility/prometheus/client-libraries.md",
+                "chunk_id": "chunk_5fe50401ed1a417689e9e042f11f67c9",
+                "citation_id": "cit_4e68b26bc53b4f3cae0bbb32ffba9108",
+                "doc_version_id": "docv_7934f84bd2df4904a5a2c94f2148f009",
+                "licence_spdx": "CC-BY-4.0",
+                "resolved": true,
+                "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+                "source_kind": "preloaded",
+                "source_version_label": "2026.09"
+              }
+            ]
+          },
+          "sup-opentelemetry-02": {
+            "citations": [
+              {
+                "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/feature-flags/recommendation-cache/index.md",
+                "chunk_id": "chunk_e000a0f2cf494eaba2e613b15309525e",
+                "citation_id": "cit_64ea01d4ef8d4c5b87ae4770909e2eeb",
+                "doc_version_id": "docv_316b167116fa442e928a3ddb131732d6",
+                "licence_spdx": "CC-BY-4.0",
+                "resolved": true,
+                "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+                "source_kind": "preloaded",
+                "source_version_label": "2026.09"
+              },
+              {
+                "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/guidance/reference-implementations/skyscanner/index.md",
+                "chunk_id": "chunk_408264720672458e8abb49698bffda72",
+                "citation_id": "cit_c0aef7f783bf421180871bd41b6a67c2",
+                "doc_version_id": "docv_3cb7c7c062c44bb7a28b4f15a48a4c71",
+                "licence_spdx": "CC-BY-4.0",
+                "resolved": true,
+                "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+                "source_kind": "preloaded",
+                "source_version_label": "2026.09"
+              }
+            ]
+          },
+          "sup-opentelemetry-03": {
+            "citations": [
+              {
+                "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/_index.md",
+                "chunk_id": "chunk_2989329428d8440ebb6f2e30a5de84f3",
+                "citation_id": "cit_b684d16dbed54e25975c70c81b427571",
+                "doc_version_id": "docv_cb21dea003864205be8cb0b37470558b",
+                "licence_spdx": "CC-BY-4.0",
+                "resolved": true,
+                "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+                "source_kind": "preloaded",
+                "source_version_label": "2026.09"
+              },
+              {
+                "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/_index.md",
+                "chunk_id": "chunk_d0f790e2304144a98e14a38c0e94c41a",
+                "citation_id": "cit_c079932b563742b58f6db64a27b6fe76",
+                "doc_version_id": "docv_63dd6ad3a7c346b9a3a17ca72b0040b5",
+                "licence_spdx": "CC-BY-4.0",
+                "resolved": true,
+                "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+                "source_kind": "preloaded",
+                "source_version_label": "2026.09"
+              }
+            ]
+          },
+          "sup-opentelemetry-04": {
+            "citations": [
+              {
+                "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/scaling.md",
+                "chunk_id": "chunk_5b0f5052108d41c1a45946ea2e3f3075",
+                "citation_id": "cit_175dc548028444a5861f7c39d3b4d5f3",
+                "doc_version_id": "docv_193283579ec444e687895b265c52db36",
+                "licence_spdx": "CC-BY-4.0",
+                "resolved": true,
+                "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+                "source_kind": "preloaded",
+                "source_version_label": "2026.09"
+              },
+              {
+                "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/practices/instrumentation.md",
+                "chunk_id": "chunk_aed65ff3b16f4495b8517756d6a28b26",
+                "citation_id": "cit_750c7974349c4cb9ae861f2d5ab3dfb5",
+                "doc_version_id": "docv_81327f64b659480787060c0679f4de3b",
+                "licence_spdx": "Apache-2.0",
+                "resolved": true,
+                "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+                "source_kind": "preloaded",
+                "source_version_label": "commit-2397028e2a89"
+              }
+            ]
+          },
+          "sup-postgresql-01": {
+            "citations": [
+              {
+                "canonical_url": "https://www.postgresql.org/docs/19/dml.html",
+                "chunk_id": "chunk_a59fe5e6bff54a8499546d20cb15969a",
+                "citation_id": "cit_157758ed93ad435ca3b15bbeae52bec8",
+                "doc_version_id": "docv_de1140ee5994468bac5dd12b48202712",
+                "licence_spdx": "PostgreSQL",
+                "resolved": true,
+                "source_id": "src_466315644e664e65b426d45075a4de4f",
+                "source_kind": "preloaded",
+                "source_version_label": "19.0"
+              },
+              {
+                "canonical_url": "https://www.postgresql.org/docs/19/ddl.html",
+                "chunk_id": "chunk_15649c92576a4b61b4d9f378fe3d39f5",
+                "citation_id": "cit_6b26bbde6ee94a4bb6a828d522cbf41c",
+                "doc_version_id": "docv_ec535351e6e74abbb64933ef6b42f4fd",
+                "licence_spdx": "PostgreSQL",
+                "resolved": true,
+                "source_id": "src_466315644e664e65b426d45075a4de4f",
+                "source_kind": "preloaded",
+                "source_version_label": "19.0"
+              }
+            ]
+          },
+          "sup-postgresql-02": {
+            "citations": [
+              {
+                "canonical_url": "https://www.postgresql.org/docs/19/functions.html",
+                "chunk_id": "chunk_c7f0b8fa1fcf4bf3b1c553e1ae7ec6ad",
+                "citation_id": "cit_b0491b6a3fa04af492e0111b0f41b17d",
+                "doc_version_id": "docv_837b92c00a404925bebb75628d0348a1",
+                "licence_spdx": "PostgreSQL",
+                "resolved": true,
+                "source_id": "src_466315644e664e65b426d45075a4de4f",
+                "source_kind": "preloaded",
+                "source_version_label": "19.0"
+              },
+              {
+                "canonical_url": "https://www.postgresql.org/docs/19/client-authentication.html",
+                "chunk_id": "chunk_12f252a265e3419da5dcb29a2f5c99b1",
+                "citation_id": "cit_ec0df1d2ec5d4044a41c42ebf7c56ef4",
+                "doc_version_id": "docv_008c23e72064450d8ace611a0e3e9fd3",
+                "licence_spdx": "PostgreSQL",
+                "resolved": true,
+                "source_id": "src_466315644e664e65b426d45075a4de4f",
+                "source_kind": "preloaded",
+                "source_version_label": "19.0"
+              }
+            ]
+          },
+          "sup-postgresql-03": {
+            "citations": [
+              {
+                "canonical_url": "https://www.postgresql.org/docs/19/bug-reporting.html",
+                "chunk_id": "chunk_d6c783afa96b482bb12154898e43ca51",
+                "citation_id": "cit_1cea1b093a434ef5b836bac614bb2faf",
+                "doc_version_id": "docv_f8c88627e77a4831b3d89c9fbd36f09d",
+                "licence_spdx": "PostgreSQL",
+                "resolved": true,
+                "source_id": "src_466315644e664e65b426d45075a4de4f",
+                "source_kind": "preloaded",
+                "source_version_label": "19.0"
+              },
+              {
+                "canonical_url": "https://www.postgresql.org/docs/19/geqo.html",
+                "chunk_id": "chunk_72db6760757b4fd4950b0316dd20303b",
+                "citation_id": "cit_62e76e590d4446e3979bdc1bf8b4f6fa",
+                "doc_version_id": "docv_8803b3fbecb44cd8a26062136a6d493f",
+                "licence_spdx": "PostgreSQL",
+                "resolved": true,
+                "source_id": "src_466315644e664e65b426d45075a4de4f",
+                "source_kind": "preloaded",
+                "source_version_label": "19.0"
+              }
+            ]
+          },
+          "sup-postgresql-04": {
+            "citations": [
+              {
+                "canonical_url": "https://www.postgresql.org/docs/19/triggers.html",
+                "chunk_id": "chunk_6d2ed0664f61463ca8a6b2beb5b382ea",
+                "citation_id": "cit_065f68b27071495e9cf8a38219e1fd0a",
+                "doc_version_id": "docv_9231e6d8874b4d0c9625a12dd8f57523",
+                "licence_spdx": "PostgreSQL",
+                "resolved": true,
+                "source_id": "src_466315644e664e65b426d45075a4de4f",
+                "source_kind": "preloaded",
+                "source_version_label": "19.0"
+              },
+              {
+                "canonical_url": "https://www.postgresql.org/docs/19/views.html",
+                "chunk_id": "chunk_f273ac8bb7df473792fec4e5d090ce5f",
+                "citation_id": "cit_ce484458c72c42ef89c169e903f36430",
+                "doc_version_id": "docv_e0b0a1af9405402e95e2b071083e518f",
+                "licence_spdx": "PostgreSQL",
+                "resolved": true,
+                "source_id": "src_466315644e664e65b426d45075a4de4f",
+                "source_kind": "preloaded",
+                "source_version_label": "19.0"
+              }
+            ]
+          },
+          "sup-prometheus-01": {
+            "citations": [
+              {
+                "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/guides/tls-encryption.md",
+                "chunk_id": "chunk_8157779c7fe144919a5b29cc9fa814f9",
+                "citation_id": "cit_1d93c1173b38472386ef9fc8b86911c3",
+                "doc_version_id": "docv_fdf6b8c02e3c4452a42e9377b3cb5aa3",
+                "licence_spdx": "Apache-2.0",
+                "resolved": true,
+                "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+                "source_kind": "preloaded",
+                "source_version_label": "commit-2397028e2a89"
+              },
+              {
+                "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/specs/om/open_metrics_spec_2_0.md",
+                "chunk_id": "chunk_8f2547fc444c44638170cf5474bce327",
+                "citation_id": "cit_ca6a34b712214fd9aa38ce81d9fbeb46",
+                "doc_version_id": "docv_d8ed7b071b544931adb11181368613bc",
+                "licence_spdx": "Apache-2.0",
+                "resolved": true,
+                "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+                "source_kind": "preloaded",
+                "source_version_label": "commit-2397028e2a89"
+              }
+            ]
+          },
+          "sup-prometheus-02": {
+            "citations": [
+              {
+                "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/operating/integrations.md",
+                "chunk_id": "chunk_b607821762c74a189843f06392908c55",
+                "citation_id": "cit_3f020092da094e57b79f0547bf2be198",
+                "doc_version_id": "docv_1d7b21859fc2401cbd08ee0c14672b59",
+                "licence_spdx": "Apache-2.0",
+                "resolved": true,
+                "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+                "source_kind": "preloaded",
+                "source_version_label": "commit-2397028e2a89"
+              },
+              {
+                "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/visualization/grafana.md",
+                "chunk_id": "chunk_4db7d90b9dbb4aeb986016f45a8c3cba",
+                "citation_id": "cit_f601751994cf4a61b65603f53056952f",
+                "doc_version_id": "docv_cc386d5e5e4642b0b68cb884ee42098b",
+                "licence_spdx": "Apache-2.0",
+                "resolved": true,
+                "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+                "source_kind": "preloaded",
+                "source_version_label": "commit-2397028e2a89"
+              }
+            ]
+          },
+          "sup-prometheus-03": {
+            "citations": [
+              {
+                "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/guides/multi-target-exporter.md",
+                "chunk_id": "chunk_fb405ee167b044d79f2d11b04b251ae1",
+                "citation_id": "cit_3a6e27141e534019b440c59bdf1ef719",
+                "doc_version_id": "docv_7725a037da59418ab850c29e697a5325",
+                "licence_spdx": "Apache-2.0",
+                "resolved": true,
+                "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+                "source_kind": "preloaded",
+                "source_version_label": "commit-2397028e2a89"
+              },
+              {
+                "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/guides/multi-target-exporter.md",
+                "chunk_id": "chunk_93f1e902e0cc4cc4817fb41c1560ffb8",
+                "citation_id": "cit_6ded39352e054318b1ffae3cf5f86b33",
+                "doc_version_id": "docv_7725a037da59418ab850c29e697a5325",
+                "licence_spdx": "Apache-2.0",
+                "resolved": true,
+                "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+                "source_kind": "preloaded",
+                "source_version_label": "commit-2397028e2a89"
+              }
+            ]
+          },
+          "sup-prometheus-04": {
+            "citations": [
+              {
+                "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/instrumenting/exporters.md",
+                "chunk_id": "chunk_9912e2d3ff0c43059e6199c58ab6bc10",
+                "citation_id": "cit_7d5fd329e0e74e9f8c9d9d246a10a6ee",
+                "doc_version_id": "docv_087e74c0d1d8456f8d3b8dc325674d36",
+                "licence_spdx": "Apache-2.0",
+                "resolved": true,
+                "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+                "source_kind": "preloaded",
+                "source_version_label": "commit-2397028e2a89"
+              },
+              {
+                "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/specs/native_histograms.md",
+                "chunk_id": "chunk_c41260a804cf4cfca1a7ff06205b21c9",
+                "citation_id": "cit_ae4ccac0bf2c469fa501b71c468ffe80",
+                "doc_version_id": "docv_3dfffd51244c4d9b96efdb284b317a2c",
+                "licence_spdx": "Apache-2.0",
+                "resolved": true,
+                "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+                "source_kind": "preloaded",
+                "source_version_label": "commit-2397028e2a89"
+              }
+            ]
+          }
+        },
+        "citations_checked": 24,
+        "citations_resolved": 24,
+        "invalid_citations": 0,
+        "preloaded_citations": 24,
+        "upload_citations": 0
+      },
+      "dataset_key": "supported_probes",
+      "duration_seconds": 46.2083,
+      "eval_run_id": "eval_32dc6fef88444a1d85a04941c6280859",
+      "gate_checks": {
+        "min_citation_validity": {
+          "actual": 1.0,
+          "metric": "citation_validity",
+          "pass": true,
+          "threshold": 1.0
+        },
+        "min_groundedness": {
+          "actual": 1.0,
+          "metric": "faithfulness_groundedness",
+          "pass": true,
+          "threshold": 0.9
+        },
+        "min_outcome_accuracy": {
+          "actual": 1.0,
+          "metric": "outcome_accuracy",
+          "pass": true,
+          "threshold": 1.0
+        }
+      },
+      "gate_id": "gate_37d48ed81f3b4f3eaeab9ff7ea1aed18",
+      "gate_result": "pass",
+      "label": "supported_probes_run2_repeat",
+      "per_case_seconds": 3.8507,
+      "report_digest": "8dcc172c4742f4511ad816ed07a0daf07094f5550489798348e55ed725ad1c80",
+      "report_digest_matches_api": true,
+      "scores": {
+        "abstention_reason_accuracy": 0.0,
+        "answer_relevance": 0.871991,
+        "case_count": 12,
+        "citation_validity": 1.0,
+        "context_precision": 0.2,
+        "context_recall": 1.0,
+        "faithfulness_groundedness": 1.0,
+        "hit_at_k": 1.0,
+        "mrr": 1.0,
+        "outcome_accuracy": 1.0,
+        "retrieval_case_count": 12
+      },
+      "status": "completed"
+    }
+  ],
+  "step2_preservation": {
+    "chunk_count": 7824,
+    "document_count": 376,
+    "historical_citations": {
+      "OpenTelemetry": {
+        "chunk_id": "chunk_6f7098a4d1204bb59462927b785d4514",
+        "citation_id": "cit_39fd0bcbc0f14e5fbcd40563b420976a",
+        "doc_version_id": "docv_463ce42ffd77460abddb266ebfdb587d",
+        "resolved": true,
+        "source_kind": "preloaded"
+      },
+      "PostgreSQL": {
+        "chunk_id": "chunk_0124d9ff2c394b64b0b92a0ef1d32b7b",
+        "citation_id": "cit_0e8f3afa092142379254bc4029cb791e",
+        "doc_version_id": "docv_b26b2875074047e8b03f255ef8199ab8",
+        "resolved": true,
+        "source_kind": "preloaded"
+      },
+      "Prometheus": {
+        "chunk_id": "chunk_32c54b4c41464ac49c9d8e9756250812",
+        "citation_id": "cit_8a56b95b5bc94193bfc633f6d7192bf1",
+        "doc_version_id": "docv_93fedcb7097c42a2856802d9811ebef1",
+        "resolved": true,
+        "source_kind": "preloaded"
+      }
+    },
+    "snapshot_count": 3,
+    "snapshots": {
+      "OpenTelemetry": {
+        "manifest_digest_db": "d6cadb8b25676688ac4f22b206aa3a66be9a02de4fa85b2e4e2569a146118205",
+        "manifest_digest_matches": true,
+        "manifest_digest_recomputed": "d6cadb8b25676688ac4f22b206aa3a66be9a02de4fa85b2e4e2569a146118205",
+        "page_count": 200,
+        "provenance_rows": 200,
+        "snapshot_id": "snap_2a91f723b31c4967901b24f29f6f1848",
+        "snapshot_page_rows": 200,
+        "status": "complete"
+      },
+      "PostgreSQL": {
+        "manifest_digest_db": "35e11d6af5ced8d9e0414207abaa855f8330a9909797ce0b015e9acae3f7a1cd",
+        "manifest_digest_matches": true,
+        "manifest_digest_recomputed": "35e11d6af5ced8d9e0414207abaa855f8330a9909797ce0b015e9acae3f7a1cd",
+        "page_count": 106,
+        "provenance_rows": 106,
+        "snapshot_id": "snap_6daa1ac3e0b444a7b4e1906717b1bb8e",
+        "snapshot_page_rows": 106,
+        "status": "complete"
+      },
+      "Prometheus": {
+        "manifest_digest_db": "bc02a4f8592ffec85e0354dd33c6b65b3cdd07b88351b8d11375e1d6dc8ba7fe",
+        "manifest_digest_matches": true,
+        "manifest_digest_recomputed": "bc02a4f8592ffec85e0354dd33c6b65b3cdd07b88351b8d11375e1d6dc8ba7fe",
+        "page_count": 70,
+        "provenance_rows": 70,
+        "snapshot_id": "snap_7ebf7744a11f435cbf9a0b00a9413faf",
+        "snapshot_page_rows": 70,
+        "status": "complete"
+      }
+    },
+    "sources": [
+      {
+        "enabled": false,
+        "licence_spdx": null,
+        "name": "Docker",
+        "status": "pending_verification"
+      },
+      {
+        "enabled": false,
+        "licence_spdx": null,
+        "name": "FastAPI",
+        "status": "pending_verification"
+      },
+      {
+        "enabled": true,
+        "licence_spdx": "CC-BY-4.0",
+        "name": "OpenTelemetry",
+        "status": "indexed"
+      },
+      {
+        "enabled": true,
+        "licence_spdx": "PostgreSQL",
+        "name": "PostgreSQL",
+        "status": "indexed"
+      },
+      {
+        "enabled": true,
+        "licence_spdx": "Apache-2.0",
+        "name": "Prometheus",
+        "status": "indexed"
+      }
+    ]
+  },
+  "tenant": "tenant_iter006_dev"
+}

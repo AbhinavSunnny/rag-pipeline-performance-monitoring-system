@@ -1,0 +1,40 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: rag-celery-worker
+  labels:
+    app.kubernetes.io/part-of: rag-pipeline-performance-monitoring
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: rag-celery-worker
+  template:
+    metadata:
+      labels:
+        app: rag-celery-worker
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: rag-celery-worker
+          image: rag-platform-api:local
+          command: ["celery", "-A", "rag.celery_app:celery_app", "worker", "-Q", "ingestion,celery"]
+          envFrom:
+            - secretRef:
+                name: rag-api-secrets
+                optional: true
+          resources:
+            requests:
+              cpu: 100m
+              memory: 256Mi
+            limits:
+              cpu: "1"
+              memory: 1Gi
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: ["ALL"]

@@ -1,0 +1,11 @@
+# ITER-006 — Prompt History Record: Owner Final Sign-off and Closure (D-103)
+
+| Field | Value |
+|---|---|
+| Iteration / step | ITER-006 — closure |
+| Date | 2026-12-28 |
+| Record type | Owner decision record |
+| Owner instruction (summary) | "Record my final owner sign-off for ITER-006. APPROVE: Step 2 closure under D-097 through D-101; Step 3 completion for the authorised local development/testing scope; final test results (84 unit and 64 integration tests passed; Ruff, formatting and mypy passed); close ITER-006 as an implementation delivery iteration. PRESERVE AS OPEN: acceptance criteria 11 verified, 25 partial, 9 blocked/pending; natural-question evaluation gate failure (accuracy 0.917); Q-005, Q-007, Q-010 and Q-011; FastAPI and Docker deferred; remaining hosted CI, SBOM, SOPS, staging and external OIDC obligations; oversized-upload verification. Do not mark partial or blocked criteria as passed. Do not claim production readiness or production promotion. Carry outstanding items into the next authorised work backlog. Record the next owner decision ID and update necessary closure records. Do not rerun tests, repeat ingestion, modify application code or modify skills. No Git commits or pushes." |
+| Decision recorded | **D-103 (2026-12-28)** — owner final sign-off: ITER-006 CLOSED as an implementation delivery iteration; preserved-open items carried into the next authorised work backlog. |
+| Closure records updated | `docs/iteration_tracker.md` (D-103 closure record, next authorised work backlog, current-iteration status), `docs/operations/2026-12-28-iter006-final-project-report.md` (status, authority, §1, §2, §11), `docs/operations/2026-12-28-iter006-step3-evaluation-report.md` (status, authority, §15, §16), `docs/operations/2026-12-28-iter006-step2-real-external-sources-report.md` (status note), `docs/operations/evidence/ITER-006/step3/verification-summary.md` (owner sign-off section), `docs/iterations/2026-12-28-iter006-data-source-completion-plan.md` (status prefix, §12), `docs/phase_execution_log.md` (Entry 032). |
+| Boundaries | Documentation-only; no tests rerun, no ingestion, no application code/tests/database/snapshots/Hermes skills modified; no Git commits or pushes; no production readiness or promotion claim. |

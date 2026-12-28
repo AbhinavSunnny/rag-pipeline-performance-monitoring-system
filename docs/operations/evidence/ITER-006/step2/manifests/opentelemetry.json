@@ -1,0 +1,2043 @@
+{
+  "artefacts": [
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/LICENSE",
+      "digest": "6f9997b6f85f473f853aeef19b5f16504dd228ba99cee70e5a19211df947a2b3",
+      "mime_type": "text/plain",
+      "name": "LICENSE",
+      "object_key": "tenant/tenant_iter006_dev/sources/src_5ac2413d3a534ee98454b04fbcf0210e/snap_2a91f723b31c4967901b24f29f6f1848/artefacts/LICENSE",
+      "size_bytes": 18719
+    }
+  ],
+  "commit_sha": "f1a074a1d8dc390c2abcac98ad671f38d0c73d88",
+  "created_at": "2026-12-28T15:00:48.589916Z",
+  "discovered_page_count": 430,
+  "licence": {
+    "attribution": "OpenTelemetry documentation repository open-telemetry/opentelemetry.io release 2026.09 at immutable commit f1a074a1d8dc390c2abcac98ad671f38d0c73d88; content/en/docs markdown documentation only (partials under _includes excluded, 200-page snapshot limit applied). OpenTelemetry documentation content licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/ \u2014 creator/rightsholder: OpenTelemetry Authors (OpenTelemetry project, CNCF). Copyright and licence notices retained from the pinned repository LICENSE. Modifications are indicated: pages are extracted, chunked and embedded for local-development retrieval/answering with citations. No endorsement by the OpenTelemetry project or CNCF is implied. Software/specification licence remains Apache-2.0. Excluded: unverified third-party material, logos and trademark assets. Local development/testing only; manual approval-bound synchronisation only.",
+    "reference": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/LICENSE",
+    "spdx": "CC-BY-4.0"
+  },
+  "manifest_digest": "d6cadb8b25676688ac4f22b206aa3a66be9a02de4fa85b2e4e2569a146118205",
+  "manifest_version": 1,
+  "notes": {
+    "discovery": "GitHub tree listing for open-telemetry/opentelemetry.io/content/en/docs at commit f1a074a1d8dc390c2abcac98ad671f38d0c73d88; content fetched from raw.githubusercontent.com at the same commit",
+    "scope": "opentelemetry.io content/en/docs markdown documentation at pinned commit (partials excluded; deterministic 200-page cap applied)",
+    "selected_page_count": 200,
+    "truncated": true
+  },
+  "pages": [
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/_index.md",
+      "digest": "8b143a1a463cb03602d723d5d132384913d0aa270e6a3fcfc8c2e4c53657980e",
+      "doc_type": "md",
+      "filename": "content__en__docs___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 758,
+      "title": "Documentation"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/_index.md",
+      "digest": "6a4d4d5396eaf5a8c28c7f1ffab0770a2635c64a2d1e40a5e426a4e2cba1fdff",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3525,
+      "title": "Collector"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/architecture.md",
+      "digest": "8e7c0a1357c9ab09e95b39384554fb26b282e7fca7674e9e91878c5f1337c9da",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__architecture.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 14503,
+      "title": "Architecture"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/benchmarks.md",
+      "digest": "fb2922e22c9e0cac125e538932c7f493769b03c1929cb1ce38379a5bbc58d8b0",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__benchmarks.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 7214,
+      "title": "Benchmarks"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/components/_index.md",
+      "digest": "c7aa6b5ffca0591ff2c8c84ec8202400a51469b526ac7bef0f25d60e43447698",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__components___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 737,
+      "title": "Components"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/components/connector.md",
+      "digest": "30fb9323a4b997dcfa78f051054df8f4ee21e4db01f1f769f29ead0e14b0bae6",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__components__connector.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 373,
+      "title": "Connectors"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/components/exporter.md",
+      "digest": "e4a704585ab53acc32df819ad67db8c2ae85d118211a645f4367a6c339a54395",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__components__exporter.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 418,
+      "title": "Exporters"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/components/extension.md",
+      "digest": "8a1fbaa95ba3b83916b9f56a1cac2b2450d3bb46f403e046b50e41400900edee",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__components__extension.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 753,
+      "title": "Extensions"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/components/processor.md",
+      "digest": "2a15df480c88682a37d78be2a4e81e7c526c50b30edfb9972cccdddee7ab2870",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__components__processor.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 391,
+      "title": "Processors"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/components/receiver.md",
+      "digest": "2551525b4ae6f9fb6903b86708699d4ed6fe16a80e9dba55fcc85cf01cf88762",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__components__receiver.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 411,
+      "title": "Receivers"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/configuration.md",
+      "digest": "95f0774353da765821a8b052cd4d95995c8b87d49e586746fe1fbf74359080cd",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__configuration.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 32286,
+      "title": "Configuration"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/deploy/_index.md",
+      "digest": "922aa640df0d16b84f0e7f7fddf878d1b4d00e5858852e6f4c61f190d7faf1a3",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__deploy___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 972,
+      "title": "Deploy the Collector"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/deploy/agent.md",
+      "digest": "081df503c8ec65560acfb2e41aa25a83b782e4064b0df4c892edba556354171e",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__deploy__agent.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3537,
+      "title": "Agent deployment pattern"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/deploy/choose.md",
+      "digest": "6d23e8923a96158f3722416b90050ff0086822ad96a4d75d0c9ec5a9e1f9709a",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__deploy__choose.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 323,
+      "title": "Choose a Collector deployment pattern"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/deploy/gateway.md",
+      "digest": "6188a19dd9ab5bfe191b6e52123b25a7014b5b07e7a1827500051800628b9e59",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__deploy__gateway.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 9653,
+      "title": "Gateway deployment pattern"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/deploy/other/_index.md",
+      "digest": "bff4a469a561cbbd0989ad82940e584325ede0b3f9d7f8c7f28318310fe3686f",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__deploy__other___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 173,
+      "title": "Other deployment patterns"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/deploy/other/agent-to-gateway/_index.md",
+      "digest": "f01f28e3c46328c4f34dcab14a93e2033274363208eb5f4ce49c633286511303",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__deploy__other__agent-to-gateway___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 15854,
+      "title": "Agent-to-gateway deployment pattern"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/deploy/other/no-collector.md",
+      "digest": "eb83564f3e526720721053f4e4aefea0d316f15b2fb0e723816251c4ca2952c1",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__deploy__other__no-collector.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1108,
+      "title": "No Collector"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/distributions.md",
+      "digest": "ee98459044658f241027a92b083501cb2bf8f446dc09c31f225a461f5ebba264",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__distributions.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1905,
+      "title": "Distributions"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/extend/_index.md",
+      "digest": "f958d81d67125c14d059a6125f2c3ed688bfc4d0ce85587499ae409051a7f10b",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__extend___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 577,
+      "title": "Extend the Collector"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/extend/build-from-source.md",
+      "digest": "0e93cb713204650e35ce77ab15482cea9e193df75d59cbefe50e4d65a872dd7b",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__extend__build-from-source.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 380,
+      "title": "Build from source"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/extend/custom-component/_index.md",
+      "digest": "17ccaa95013970472f1645e4d3dd86edc295109a3054ba21d1d49703c5343a35",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__extend__custom-component___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 633,
+      "title": "Build custom components"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/extend/custom-component/connector/index.md",
+      "digest": "2b5039babeef31a74f0caaba16bacc24ab6d41f555cdb98a23bcab8080c6a2d7",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__extend__custom-component__connector__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 27357,
+      "title": "Build a connector"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/extend/custom-component/extension/_index.md",
+      "digest": "09651ed065f3915787de329342e5695a6f81e44c9a6a4e53220e6fc8820d5243",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__extend__custom-component__extension___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 444,
+      "title": "Build an extension"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/extend/custom-component/extension/authenticator.md",
+      "digest": "3774fa82ceed5f4e7a9e57e6980fa26cc2373c4828ddc143ba51a404fd8d52fc",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__extend__custom-component__extension__authenticator.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 5479,
+      "title": "Build an authenticator extension"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/extend/custom-component/receiver.md",
+      "digest": "0937736029430ab0e53b22129011cda9a4bf86d94a6bf211604b827d4d56d066",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__extend__custom-component__receiver.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 87689,
+      "title": "Build a receiver"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/extend/ocb.md",
+      "digest": "3e2d96f27596a9389d7ed7845c33cfd45bd87c05d384daf400d6df09a64de9ab",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__extend__ocb.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 14864,
+      "title": "Build a custom Collector with OpenTelemetry Collector Builder"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/install/_index.md",
+      "digest": "33ef611bf373fdce50952494e49d424edb018d20ab94f10c11fc8b81ee6021a4",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__install___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 881,
+      "title": "Install the Collector"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/install/binary/_index.md",
+      "digest": "e71684b99f1160f5661397355ac52b36dc46ac70a819bc650411dca6ca0efdd4",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__install__binary___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 227,
+      "title": "Install from a Collector binary"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/install/binary/linux.md",
+      "digest": "73be5c334c28c292b9c8fbaff15bfd62e7ed15dbb493875074363024d4d4962d",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__install__binary__linux.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 4647,
+      "title": "Install the Collector on Linux"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/install/binary/macos.md",
+      "digest": "f7700f865d999e20e3cef373dd5d9fc199a3a1a3e4221985f25ab8cfec817df2",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__install__binary__macos.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1025,
+      "title": "Install the Collector on macOS"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/install/binary/windows.md",
+      "digest": "84eb27c0559848395290b76e922427c820c50dfe80402e0fe70d95164bc3893e",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__install__binary__windows.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1144,
+      "title": "Install the Collector on Windows"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/install/docker.md",
+      "digest": "c90b7c569f92b3c04a43117b31fdd11b61de66f99673e8a24cd830d75d92072c",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__install__docker.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 2388,
+      "title": "Install the Collector with Docker"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/install/kubernetes.md",
+      "digest": "1daa3c00dd924fec1633cab2c80cacc5659f2cf9a22e0695caeee37c72c07deb",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__install__kubernetes.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1045,
+      "title": "Install the Collector with Kubernetes"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/internal-telemetry.md",
+      "digest": "3996312288a4d580c06e545b1748c6f9c2220d535c1037bd96390196c7167cd9",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__internal-telemetry.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 40798,
+      "title": "Internal telemetry"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/management.md",
+      "digest": "3359bdbfbf951df442e66b2fa7562cae534039215de251b9c3a1fe297f0e427b",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__management.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 14863,
+      "title": "Management"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/quick-start.md",
+      "digest": "139b1ee7f92dcc5e5604de92e38cdb99c4d34e2a34c017311b0660387104c627",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__quick-start.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 5150,
+      "title": "Quick start"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/registry.md",
+      "digest": "ff9405ef6e1fe68fcd9b5929559fc644a5dea349a3726434f01822975bf552de",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__registry.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 220,
+      "title": "Registry"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/resiliency.md",
+      "digest": "a4059a61aefd81b9a5137d16c91e50db29d49778c8407ab0f066e358d51ba6ef",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__resiliency.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 10208,
+      "title": "Resiliency"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/scaling.md",
+      "digest": "c3579a48aa0737452c71d45d5db019da1f38bd3b11c165d1ff605d44f2b3171c",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__scaling.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 17062,
+      "title": "Scaling the Collector"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/transforming-telemetry.md",
+      "digest": "605cbca8c9e56855c8ae906758b626a49a8f8a8b6b12c4eba1b2764fdb5c23e8",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__transforming-telemetry.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 7122,
+      "title": "Transforming telemetry"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/collector/troubleshooting.md",
+      "digest": "deddb2d1b19d668c4ee8958d1ab919274176c82d0157073cc5f0f704af96714d",
+      "doc_type": "md",
+      "filename": "content__en__docs__collector__troubleshooting.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 11760,
+      "title": "Troubleshooting"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/compatibility/_index.md",
+      "digest": "3afcec7ff358bf6ddfae947109abf892f2b536365e0092b49a314c8ae7e52535",
+      "doc_type": "md",
+      "filename": "content__en__docs__compatibility___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 416,
+      "title": "Compatibility"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/compatibility/migration/_index.md",
+      "digest": "ecd0f4489f84cadeff3d61568b07f173a985d2bf71d4ada4461bacadcaaacae6",
+      "doc_type": "md",
+      "filename": "content__en__docs__compatibility__migration___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1318,
+      "title": "Migration"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/compatibility/migration/opencensus.md",
+      "digest": "42ee606ea92e130e987a9e0fbcf99a230446227fa4c60c8b0bd07b2a6cc20dd1",
+      "doc_type": "md",
+      "filename": "content__en__docs__compatibility__migration__opencensus.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 202,
+      "title": "Migrating from OpenCensus"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/compatibility/migration/opentracing.md",
+      "digest": "2ef17db4ab7b24515d64631a81b2308884c72d236c727812b47b3cff9e7add80",
+      "doc_type": "md",
+      "filename": "content__en__docs__compatibility__migration__opentracing.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 9513,
+      "title": "Migrating from OpenTracing"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/compatibility/prometheus/_index.md",
+      "digest": "3d6d00bf26135e822ab6627b7ebd8611d7cb5f32be2a2bb05ec667e8ab9f6f20",
+      "doc_type": "md",
+      "filename": "content__en__docs__compatibility__prometheus___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 332,
+      "title": "Prometheus"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/compatibility/prometheus/client-libraries.md",
+      "digest": "db56e3d7a69f3310593bc82a5533a11d3e61a26eb903cf38b5b4ca9a85c33d7f",
+      "doc_type": "md",
+      "filename": "content__en__docs__compatibility__prometheus__client-libraries.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 67145,
+      "title": "Prometheus client libraries vs. OpenTelemetry"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/compatibility/prometheus/otlp-metrics-export.md",
+      "digest": "5dd8b94838b460a7b6b57fcbb5a846275565ee47efe843d7155fe054ded7926a",
+      "doc_type": "md",
+      "filename": "content__en__docs__compatibility__prometheus__otlp-metrics-export.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3825,
+      "title": "OTLP metrics export to Prometheus"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/concepts/_index.md",
+      "digest": "471a8b17ca6d4a2e2723fadeebdd8f454762912fdec4ed8496e4e85d7395a27b",
+      "doc_type": "md",
+      "filename": "content__en__docs__concepts___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 280,
+      "title": "OpenTelemetry Concepts"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/concepts/components.md",
+      "digest": "414f2614ade460703fdeb17e3c3b57bdaf51432eea5e2ea7aa3d83cc9311fda7",
+      "doc_type": "md",
+      "filename": "content__en__docs__concepts__components.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 5829,
+      "title": "Components"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/concepts/context-propagation/index.md",
+      "digest": "10a7f9df9bfad616eca360a481732a61a12d3302d96aa79add3a8eb47838d23b",
+      "doc_type": "md",
+      "filename": "content__en__docs__concepts__context-propagation__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 8189,
+      "title": "Context propagation"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/concepts/distributions.md",
+      "digest": "03201825a7fa873f107834e36a34c180dfd95a2798ace2c14987740b707bcaac",
+      "doc_type": "md",
+      "filename": "content__en__docs__concepts__distributions.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 4468,
+      "title": "Distributions"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/concepts/glossary.md",
+      "digest": "d5649029204c659d6e45d6a8d59ea5db25f40056a3aa4cbc294375e915983cde",
+      "doc_type": "md",
+      "filename": "content__en__docs__concepts__glossary.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 13903,
+      "title": "Glossary"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/concepts/instrumentation-scope/index.md",
+      "digest": "8643c20a1046b83137637206140ef0215a4bff02d3cec8ce0064c4f9932c7048",
+      "doc_type": "md",
+      "filename": "content__en__docs__concepts__instrumentation-scope__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 2434,
+      "title": "Instrumentation scope"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/concepts/instrumentation/_index.md",
+      "digest": "54b298356a3355d25890d27b74978b95c4bdba01cd86e03bd7684087bbdb2ee1",
+      "doc_type": "md",
+      "filename": "content__en__docs__concepts__instrumentation___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 2610,
+      "title": "Instrumentation"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/concepts/instrumentation/code-based.md",
+      "digest": "73df1da94d246ce1a2a9dfc2a97bd10a73740a1135d4bfbe1acf7977fa26ac92",
+      "doc_type": "md",
+      "filename": "content__en__docs__concepts__instrumentation__code-based.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3283,
+      "title": "Code-based"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/concepts/instrumentation/libraries.md",
+      "digest": "23361a1961886cc3a1b78d3cb770971082f6f53452dc1836871935aac1058b07",
+      "doc_type": "md",
+      "filename": "content__en__docs__concepts__instrumentation__libraries.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 18932,
+      "title": "Libraries"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/concepts/instrumentation/zero-code/index.md",
+      "digest": "e82d5850541e6f3e5ff6e1072caf365f5089cca2576e5ee0538628de3ea0ccc3",
+      "doc_type": "md",
+      "filename": "content__en__docs__concepts__instrumentation__zero-code__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 2203,
+      "title": "Zero-code"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/concepts/observability-primer.md",
+      "digest": "dc03eacab8e562649cfc648081d23fe08fff34c4abae8d8418db45c587877f5e",
+      "doc_type": "md",
+      "filename": "content__en__docs__concepts__observability-primer.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 7669,
+      "title": "Observability primer"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/concepts/resources/index.md",
+      "digest": "ba13b69edc06149c4263a2abcba2a7fc86f4fb8e9a89e295c7db366d75b2e16d",
+      "doc_type": "md",
+      "filename": "content__en__docs__concepts__resources__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 2400,
+      "title": "Resources"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/concepts/sampling/index.md",
+      "digest": "ff53d7d99bd5146da33f7a7efddb07fcffd12bb8a70d073a96a7f570bf84d4e5",
+      "doc_type": "md",
+      "filename": "content__en__docs__concepts__sampling__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 9504,
+      "title": "Sampling"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/concepts/semantic-conventions.md",
+      "digest": "ebbe90a376fb8f0d172aeffe410a2dc151a3827b053482499d4f0d745aad0748",
+      "doc_type": "md",
+      "filename": "content__en__docs__concepts__semantic-conventions.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 873,
+      "title": "Semantic Conventions"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/concepts/signals/_index.md",
+      "digest": "bbe4edb682c77384331c7753c1e10d79f63a5c9aae9fa1c23c59a267ed2c2c3a",
+      "doc_type": "md",
+      "filename": "content__en__docs__concepts__signals___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1127,
+      "title": "Signals"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/concepts/signals/baggage.md",
+      "digest": "26dbd43c5506ede010819eec8666f329263ae3c76be46c6654b97e4b57019ce6",
+      "doc_type": "md",
+      "filename": "content__en__docs__concepts__signals__baggage.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3372,
+      "title": "Baggage"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/concepts/signals/logs.md",
+      "digest": "20950feea860a7ce64b1d51b7e96e95f1bafb354f6a8e35021eb0ca058c2427d",
+      "doc_type": "md",
+      "filename": "content__en__docs__concepts__signals__logs.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 12302,
+      "title": "Logs"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/concepts/signals/metrics.md",
+      "digest": "891112f4c81851850b2d732f68c3ba58adf7d5e0017df5233408324307e18951",
+      "doc_type": "md",
+      "filename": "content__en__docs__concepts__signals__metrics.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 9543,
+      "title": "Metrics"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/concepts/signals/profiles.md",
+      "digest": "7bf8500aa560f974639e1465f8a39ec28a39bc40e5857fd86908f040b3de9ef4",
+      "doc_type": "md",
+      "filename": "content__en__docs__concepts__signals__profiles.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 5844,
+      "title": "Profiles"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/concepts/signals/traces.md",
+      "digest": "e114163e1eecc33e146a502784c484ca482648a1f278c24ab4809262d2cc0061",
+      "doc_type": "md",
+      "filename": "content__en__docs__concepts__signals__traces.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 13086,
+      "title": "Traces"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/contributing/_index.md",
+      "digest": "7cb5d5ec407330e453488bacacb146a6b0c82003a82f119ddf941d88d7cd245d",
+      "doc_type": "md",
+      "filename": "content__en__docs__contributing___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 5935,
+      "title": "Contributing"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/contributing/acknowledgements.md",
+      "digest": "d2682ff55220e1f86cf0a472e1cee47ea3dc5e4c25e586a4bbf495fb244421cc",
+      "doc_type": "md",
+      "filename": "content__en__docs__contributing__acknowledgements.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1116,
+      "title": "Acknowledgements"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/contributing/announcements.md",
+      "digest": "4a41088fc0b5b81cc6fa0af642508218dac510fbaa6971f8d578425393c12b1f",
+      "doc_type": "md",
+      "filename": "content__en__docs__contributing__announcements.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 2734,
+      "title": "Announcements"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/contributing/blog.md",
+      "digest": "29ccced4367d246448b688c3d43287a1f9306352c73719f2330f317f2e7c65c5",
+      "doc_type": "md",
+      "filename": "content__en__docs__contributing__blog.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 7697,
+      "title": "Blog"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/contributing/development.md",
+      "digest": "59f7a665ef9db49ecb9b37e3ac09b2fb4278678c954a0d73f2c7723c43783dd0",
+      "doc_type": "md",
+      "filename": "content__en__docs__contributing__development.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 8518,
+      "title": "Development setup and commands to build, serve, and more"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/contributing/issues.md",
+      "digest": "a181a5990f5f38b5e5f6b5a46446774e58def4cc62ac692145a3bf265d55f607",
+      "doc_type": "md",
+      "filename": "content__en__docs__contributing__issues.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 4237,
+      "title": "Issues"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/contributing/localization.md",
+      "digest": "02d93c75aff14a9baf9728c716ea43f59b70587eaf33ec7e14fcac481ca3ecd3",
+      "doc_type": "md",
+      "filename": "content__en__docs__contributing__localization.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 29736,
+      "title": "Site localization"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/contributing/pr-checks.md",
+      "digest": "f8343d95852baf1c7ca3b842b763ca1b738de67b871ddb3edb5af6acb504ac09",
+      "doc_type": "md",
+      "filename": "content__en__docs__contributing__pr-checks.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 9972,
+      "title": "Pull request checks and tests"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/contributing/prerequisites.md",
+      "digest": "9808516811229dde459b4210fc03c84affed0d78a681b40bb8ec60aaa0bdac1f",
+      "doc_type": "md",
+      "filename": "content__en__docs__contributing__prerequisites.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1358,
+      "title": "Prerequisites"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/contributing/pull-requests.md",
+      "digest": "d90227aa076669fabc948f3f97c0bd2377795050dbb0decdef2c5dc684dd5bca",
+      "doc_type": "md",
+      "filename": "content__en__docs__contributing__pull-requests.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 18358,
+      "title": "Submitting content"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/contributing/sig-practices.md",
+      "digest": "a67d8151cb798817a76050083f614599e73ccc721eb423eefa3d18dacae51b8f",
+      "doc_type": "md",
+      "filename": "content__en__docs__contributing__sig-practices.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 12577,
+      "title": "SIG practices for approver and maintainers"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/contributing/style-guide.md",
+      "digest": "6bf59bd5b43f1cd457b943eb580dc32000d2de6c9ad45b1f8404a26e3bb06b76",
+      "doc_type": "md",
+      "filename": "content__en__docs__contributing__style-guide.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 7517,
+      "title": "Documentation style guide"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/_index.md",
+      "digest": "a9acfc9ed8f5bed0b356354d90dfd31caebbcb327d1152f53ebc3cb96ed39c4d",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 7173,
+      "title": "OpenTelemetry Demo Docs"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/architecture.md",
+      "digest": "1290f0daaed976e844fcc2ae1f222d6c70f27e9c00684bec19602078d51e4c9b",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__architecture.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 7893,
+      "title": "Demo Architecture"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/collector-data-flow-dashboard/index.md",
+      "digest": "1e064a91bb6f4d1faf5b0251d68585b5cbf3ab856e3fbed1135baed063ff9eb5",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__collector-data-flow-dashboard__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 4194,
+      "title": "Collector Data Flow Dashboard"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/development.md",
+      "digest": "c87c339fc9ab3da86286ccaef3c01c5e6b5256bf9403f6d2c06712d52e0e8997",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__development.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1377,
+      "title": "Development"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/docker-deployment.md",
+      "digest": "5abac2853a1755362c02c27ffd343e48bc32b28bf478f3bfe73909621f98edaa",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__docker-deployment.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 10327,
+      "title": "Docker deployment"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/feature-flags/_index.md",
+      "digest": "979976f9b4489de3e06f218918cfc6300d670be2cb87b4f8cc2bbe3199847819",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__feature-flags___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 6019,
+      "title": "Feature Flags"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/feature-flags/recommendation-cache/index.md",
+      "digest": "0844858db3a86b04189453fdbd177b6fe4ee9ad1c42ec0a1f0f504f495f86832",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__feature-flags__recommendation-cache__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3609,
+      "title": "Using Metrics and Traces to diagnose a memory leak"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/forking.md",
+      "digest": "45f06ed9f380011b4aba9ae770211df860a33927ec849755f2e5b7ed2c5879fd",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__forking.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1518,
+      "title": "Forking the demo repository"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/kubernetes-deployment.md",
+      "digest": "a79f8c4dc7b84fb0d5062553cc218e2c7b77c238e981c24248ed5dda9a94f281",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__kubernetes-deployment.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 6832,
+      "title": "Kubernetes deployment"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/requirements/_index.md",
+      "digest": "92d5eab81b8a96002ad0e3d10fe0f19622a0f976adf8ca3b4b23f7956147168a",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__requirements___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 934,
+      "title": "Demo Requirements"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/requirements/application.md",
+      "digest": "a6627356fbf20bb722f26488e6449ce74d46e00876aff5bb8f63ba06f18ff378",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__requirements__application.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1144,
+      "title": "Application Requirements"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/requirements/architecture.md",
+      "digest": "b9f8bf6535fa5de6ce6e9d86ed6190cae8278e3a95d8c9814008b92ab5ed09bd",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__requirements__architecture.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3047,
+      "title": "Architecture Requirements"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/requirements/opentelemetry.md",
+      "digest": "ca3d3f7a0ec0f9e4a8b38f396d06fece469360a1c2ef19e51cbc89e325445ef1",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__requirements__opentelemetry.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 991,
+      "title": "OpenTelemetry Requirements"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/requirements/system.md",
+      "digest": "8d88bbcdd5c3e5fa099cc0d2277abf13db3d50f0c94ec4e9ab493e3fdadab377",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__requirements__system.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 481,
+      "title": "System Requirements"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/sample-configurations/_index.md",
+      "digest": "b3daea4467a7bd4fce624ce88f170b084f4bc0a2176d9bd0a191d0116addaec6",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__sample-configurations___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 297,
+      "title": "Sample Configurations"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/sample-configurations/tail-sampling-service-criticality.md",
+      "digest": "3fc00496181df8143ab678f3aabd585d11917adc2801729ae139a65e6cc6e177",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__sample-configurations__tail-sampling-service-criticality.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 4941,
+      "title": "Tail-Based Sampling with service.criticality"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/screenshots/index.md",
+      "digest": "921de5c8a98c1982326960c73722d8a2ff6986fdcd1ba8ab679d1b088acdba99",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__screenshots__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1515,
+      "title": "Demo Screenshots"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/self-observability-dashboard/index.md",
+      "digest": "a0e1b7274edea0151d6b5f64b20453839305304a774b5c8f63eed77b0a208b67",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__self-observability-dashboard__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1043,
+      "title": "Self-Observability Dashboard"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/_index.md",
+      "digest": "6bb787f8794155b4965dfc73df3158bd962a934d619c6e223cba2e3e6755709a",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__services___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 4699,
+      "title": "Services"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/accounting.md",
+      "digest": "a8485aff1acf72d3f376828a48e101110436f2efc7912c15f9987b5589dbde9e",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__services__accounting.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1219,
+      "title": "Accounting Service"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/ad.md",
+      "digest": "7febb3de17e75da684d80045b051c99b31907e1173145242f62a25452a2a2986",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__services__ad.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 6796,
+      "title": "Ad Service"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/agent.md",
+      "digest": "aea1d490048ae3dcd724b22562171ab8b9e3865d3151ee39738fc2c803b3cac0",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__services__agent.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 4996,
+      "title": "Agent Service"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/cart/index.md",
+      "digest": "5435d522b9e3975cd2a8b6a9f5f255409655c71a8b45a85ab7f2d6f4ca209ae4",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__services__cart__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 5935,
+      "title": "Cart Service"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/chatbot.md",
+      "digest": "6cbdf3eacfa129f265b14bacdf5ab8e13dc8578773dd67a8d288710be55d878d",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__services__chatbot.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3765,
+      "title": "Chatbot Service"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/checkout.md",
+      "digest": "d981f325df8602c0ef9ff9dc2d0bcfbbaef7740f4153e0fae0a1922df47c5e66",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__services__checkout.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 7389,
+      "title": "Checkout Service"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/currency.md",
+      "digest": "d98e9c8c00cd7fdd8fde48d82ae6558a424271fa75e51d922f342674ca569802",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__services__currency.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 7695,
+      "title": "Currency Service"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/email.md",
+      "digest": "ac79fc8def69d2b72659c67707e1daeca5f0e4ddc0f4f1dc40e9ab5e40872d39",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__services__email.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 4174,
+      "title": "Email Service"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/flagd-ui.md",
+      "digest": "a13ef88e35d3bc3ff48b58e602eb39962f073660142e26c1d9e26295d882b49f",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__services__flagd-ui.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1352,
+      "title": "Flagd-UI Service"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/fraud-detection.md",
+      "digest": "86c7026dc50ca43f4406ce58370e73532d0427799a5dc9eba0d69e048fae752a",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__services__fraud-detection.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 844,
+      "title": "Fraud Detection Service"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/frontend-proxy.md",
+      "digest": "4019e6cdc1d5bb6fcf20766eb69a13caa41b373cb438f2dea3a575ba761effce",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__services__frontend-proxy.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 2328,
+      "title": "Frontend Proxy (Envoy)"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/frontend.md",
+      "digest": "094b5fea66f1feff30a99ca864985526fce73b21a79c436a9f3835f441fbb822",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__services__frontend.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 7585,
+      "title": "Frontend"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/image-provider.md",
+      "digest": "83a814cec3e6885b806f3d00f7efedf17a2e268e0e6c5c00c8782d84726ec82f",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__services__image-provider.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 483,
+      "title": "Image Provider Service"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/kafka.md",
+      "digest": "af62b782cfe7bed7f7c35f6e3fce54d76788592cf2932182a5fcdf5cb5585d11",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__services__kafka.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1606,
+      "title": "Kafka"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/load-generator.md",
+      "digest": "71150dcaf1d791ef19ad34b24cbd18e0f9d89d8115b01d7d913eaa0d387df344",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__services__load-generator.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 4333,
+      "title": "Load Generator"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/mcp.md",
+      "digest": "93030fc564b947eb199357444c077710039cf4da8c356a53fc5795a0c5a65d45",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__services__mcp.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3707,
+      "title": "MCP Service"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/payment.md",
+      "digest": "eeeeca4c8c9b1bde58e9af9eb0cd45a4e1716b12d1b214f8937ad209ec985d37",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__services__payment.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3130,
+      "title": "Payment Service"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/product-catalog.md",
+      "digest": "18ebf4b7acc0eca8ddf1a865ac0fa752cc411a75f06e4d34803514007ac11f3a",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__services__product-catalog.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 6682,
+      "title": "Product Catalog Service"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/quote.md",
+      "digest": "274a735298ef6c289169820c79921dc26e3eff247398234efaaaea179eca0593",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__services__quote.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3673,
+      "title": "Quote Service"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/react-native-app.md",
+      "digest": "7c90ba3e4909bc0ab64cf7dcd50368d49b5053bb73fef775ceefe48bfa499de2",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__services__react-native-app.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 4889,
+      "title": "React Native App"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/recommendation.md",
+      "digest": "23fa35f1eb6071ecd2f2e32801850d91dd4a6c2284a54bdac48149e26d4716e7",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__services__recommendation.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 4361,
+      "title": "Recommendation Service"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/services/shipping.md",
+      "digest": "2484146daeb05d05c1978a5ab9e1537c1704be3e0ad9f301155297086693fd7c",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__services__shipping.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 6971,
+      "title": "Shipping Service"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/telemetry-features/_index.md",
+      "digest": "84771e4c763b4be6033fd964bbba0cd275d38d5a17e64c4a9736193623ea840f",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__telemetry-features___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3108,
+      "title": "Telemetry Features"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/telemetry-features/log-coverage.md",
+      "digest": "bbf3553e025117c049cc87cb4ab2599a2831fefdb1d10cd451fbbdf577d41ada",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__telemetry-features__log-coverage.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1280,
+      "title": "Log Coverage by Service"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/telemetry-features/manual-span-attributes.md",
+      "digest": "23c9cc88d4f0ad2bdf5a8c0e50d433addb4da3cb35861836d4a3d9d04e68f62c",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__telemetry-features__manual-span-attributes.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 8276,
+      "title": "Manual Span Attributes"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/telemetry-features/metric-coverage.md",
+      "digest": "5f444eda232f0848f69538da9d3245475bf434716d284eecca9f35c87d5724c4",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__telemetry-features__metric-coverage.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3857,
+      "title": "Metric Coverage by Service"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/telemetry-features/trace-coverage.md",
+      "digest": "d0e001d60a0085cb90f69dfe0f75114a91e557d6c8a64c7f5f2306e8c2baf4b7",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__telemetry-features__trace-coverage.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3961,
+      "title": "Trace Coverage by Service"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/demo/tests.md",
+      "digest": "5b6777e52be5265a4e10955f1f42d3d43e65a553148e321105805d0f391f040e",
+      "doc_type": "md",
+      "filename": "content__en__docs__demo__tests.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1369,
+      "title": "Tests"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/getting-started/_index.md",
+      "digest": "1df6127484cb10749cc8b3b5ece22a64b30cfb00531ac02ee5b10823a244128d",
+      "doc_type": "md",
+      "filename": "content__en__docs__getting-started___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 822,
+      "title": "Getting Started"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/getting-started/dev.md",
+      "digest": "93fbbe14774eb539f58d5c84db6e6f1abbe12e273255b190436e30802ca39c88",
+      "doc_type": "md",
+      "filename": "content__en__docs__getting-started__dev.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1569,
+      "title": "Getting started for Developers"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/getting-started/ops.md",
+      "digest": "bc827e75d9b852c92afc69311ccaf9e825f99349969eea84702c57a0b46053d5",
+      "doc_type": "md",
+      "filename": "content__en__docs__getting-started__ops.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 988,
+      "title": "Getting started for Ops"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/getting-started/reference-application-specification.md",
+      "digest": "fc6cd9d3c0566bd22e835c671a1731cc121519790b3bbcf456959e3bb90c4db3",
+      "doc_type": "md",
+      "filename": "content__en__docs__getting-started__reference-application-specification.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 6913,
+      "title": "Specification for the reference application"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/guidance/_index.md",
+      "digest": "67bb8405097ec356025ff883d2af24af01dc347fc339edfb703d7c3207b20d28",
+      "doc_type": "md",
+      "filename": "content__en__docs__guidance___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3121,
+      "title": "Blueprints and reference implementations"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/guidance/blueprints/_index.md",
+      "digest": "11610fb8ee6f42670cdff0d719a978606aa8488459f91a6d607a5217265e68b6",
+      "doc_type": "md",
+      "filename": "content__en__docs__guidance__blueprints___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 664,
+      "title": "Blueprints"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/guidance/blueprints/instrumenting-applications-and-processes-on-nonk8s-environments.md",
+      "digest": "68c736197626912a1bb053f95db118a7d6c015840bcba532a1a9546b047d21ee",
+      "doc_type": "md",
+      "filename": "content__en__docs__guidance__blueprints__instrumenting-applications-and-processes-on-nonk8s-environments.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 27650,
+      "title": "Infrastructure and Processes in Non-K8s Environments"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/guidance/blueprints/managed-telemetry-platforms-for-k8s-workloads.md",
+      "digest": "0be3292854a469a08f104f6387e9b7480c29aeee97ec265f47075c4e3dc7323a",
+      "doc_type": "md",
+      "filename": "content__en__docs__guidance__blueprints__managed-telemetry-platforms-for-k8s-workloads.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 64961,
+      "title": "Managed Telemetry Platforms for Kubernetes Workloads"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/guidance/reference-implementations/_index.md",
+      "digest": "9420582aae2566a2db33ec4ea81f08a8d1daf36bef3f8eb54b115da82246a9f0",
+      "doc_type": "md",
+      "filename": "content__en__docs__guidance__reference-implementations___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 829,
+      "title": "Reference implementations"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/guidance/reference-implementations/adobe/index.md",
+      "digest": "32d1737eb0620afe8590867149bf4f2b1942ef1e5f93e065a9919d53bd570d56",
+      "doc_type": "md",
+      "filename": "content__en__docs__guidance__reference-implementations__adobe__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 10713,
+      "title": "Adobe: An OpenTelemetry pipeline designed for simplicity at scale"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/guidance/reference-implementations/mastodon/index.md",
+      "digest": "a2474c7c8684d8ea790e6d16d35ebe4794e575bde73d19ffd96c14a7ffbc6558",
+      "doc_type": "md",
+      "filename": "content__en__docs__guidance__reference-implementations__mastodon__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 20100,
+      "title": "Mastodon: Running OpenTelemetry Collectors in production with a small team"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/guidance/reference-implementations/skyscanner/index.md",
+      "digest": "24250b40d71718f991f390a5f233ec20482813cc17e5a6c1630e2d37bad91657",
+      "doc_type": "md",
+      "filename": "content__en__docs__guidance__reference-implementations__skyscanner__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 50043,
+      "title": "Skyscanner: Managing OpenTelemetry Collectors across 24 production clusters"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/_index.md",
+      "digest": "f0f1f139730b97dba3d1035fec5ed13598269edf7ac6c4a27e27181148db7084",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1989,
+      "title": "Language APIs & SDKs"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/cpp/_index.md",
+      "digest": "6019e9fef5247f9a918edc164bfe8947f6be7a94fe0446fd4709baf5e01ac8f6",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__cpp___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 446,
+      "title": "C++"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/cpp/api.md",
+      "digest": "5fc4fec8cb134a7652748ee3efb67021fb86ded689f54518724f1da9ffd76413",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__cpp__api.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 167,
+      "title": "API reference"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/cpp/examples.md",
+      "digest": "37e08e41a0ea2021ccda53b72c1d1282ef6e7371d0c9fe9bf7b74b1a9ee7a19d",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__cpp__examples.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 166,
+      "title": "Examples"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/cpp/exporters.md",
+      "digest": "a7a91d3d9c9fc51d167dad1d7d70094890d30b611c08b623cce3530f923c93e2",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__cpp__exporters.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 16110,
+      "title": "Exporters"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/cpp/getting-started.md",
+      "digest": "255ab29d2d752dbf5d88c6794c9cbdb029eb3c55c3f286cf0d2f1f42bfbd5bf6",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__cpp__getting-started.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 11009,
+      "title": "Getting Started by Example"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/cpp/instrumentation.md",
+      "digest": "baeb64968a31ef6475ff874660e210c754dcf7974ef1ab18ad4c0259555b8298",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__cpp__instrumentation.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 12045,
+      "title": "Instrumentation"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/cpp/library.md",
+      "digest": "cabdfed31e1fd99eb1f79a26d9ace2567282b5180a5f27d160a5d50e4327d1c0",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__cpp__library.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 2164,
+      "title": "Using instrumentation libraries"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/cpp/registry.md",
+      "digest": "643d1121e9427ef5383cb3f6bc2d148d01c199d00eaf0e1bcb8347fddc59a1a3",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__cpp__registry.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 208,
+      "title": "Registry"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/_index.md",
+      "digest": "1c54d753040ba50216a99561d1c490971cd825d07a6e3293704bdabcadefe6c6",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1310,
+      "title": ".NET"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/examples.md",
+      "digest": "175bd23686d569b3af59d348782adf37f7cf9070d05a6720a2fda31340e7c5c4",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__examples.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 169,
+      "title": "Examples"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/exporters.md",
+      "digest": "c43a4b485eb5f372db936d1b92ffee39d1be3636d9fa18e8a8ccd9093052d3ef",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__exporters.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 13335,
+      "title": "Exporters"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/getting-started.md",
+      "digest": "b48b86698236e260ac2dcd97c8102c629153f710b033ee8c86489eabd2c22ef8",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__getting-started.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 7955,
+      "title": "Getting Started"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/instrumentation.md",
+      "digest": "6b14f8806529b0a5c3b5c0186497e4855e0d5c15e6dc604bc280c15ba7a911d7",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__instrumentation.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 19383,
+      "title": "Instrumentation"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/libraries.md",
+      "digest": "45a6376b64ad31288384233be317bca170a7705a8a5c3624fbbd15e9f6a6b00b",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__libraries.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 4106,
+      "title": "Using instrumentation libraries"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/logs/_index.md",
+      "digest": "b244e50ec8170f33d1b6b7b7140039c36b5abf4f08affa2d39dfd2d76805abb4",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__logs___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 364,
+      "title": "OpenTelemetry .NET logs"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/logs/best-practices.md",
+      "digest": "228c4d1f5e0c2b2e87f72c29d51071d1230f273229a213bf7c30d44815eba537",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__logs__best-practices.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 12810,
+      "title": "Best practices"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/logs/complex-objects.md",
+      "digest": "9904a93ed700d165f01257e2c620e9565bba0178513d704f5756232dbb532467",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__logs__complex-objects.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 6765,
+      "title": "Logging complex objects"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/logs/correlation.md",
+      "digest": "01b5fe8799a00f78c405e864a2d483c78efada682cca280c2932a2ca79fe0a78",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__logs__correlation.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 4690,
+      "title": "Log correlation"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/logs/dedicated-pipeline.md",
+      "digest": "2ded2564709be30532ab126565f27bc8cb3abf27299add9a8cdc8c04f9e6a5a7",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__logs__dedicated-pipeline.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 7472,
+      "title": "Setting up a dedicated logging pipeline"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/logs/getting-started-aspnetcore.md",
+      "digest": "f82bb9cffefdad005fc1e8e709c5bf3fa7d675b2152f6c0112c4e89b4deb79eb",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__logs__getting-started-aspnetcore.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 6564,
+      "title": "Getting started with logs - ASP.NET Core"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/logs/getting-started-console.md",
+      "digest": "b9298dd54b7333f4e771cc07b3c787ddfa3223a12d0a0d3de2c87bc0b4c30ede",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__logs__getting-started-console.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 6035,
+      "title": "Getting started with logs - Console"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/logs/redaction.md",
+      "digest": "cf4c6d38a9f069dc24c72a127983e5a4d63d6b4a8640fed42c0d6c7c69f95600",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__logs__redaction.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 6343,
+      "title": "Log redaction"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/logs/routing.md",
+      "digest": "9f47d5823aa15420c58537ba7708c367e9217cc128841b1a4e3aacdaa7e6d120",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__logs__routing.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 7408,
+      "title": "Routing logs to different destinations"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/metrics-api.md",
+      "digest": "cc4efb2d434e43259e2a1ec6cd6edb4d00b1feba8bef58e285ee76513aa87e4a",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__metrics-api.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 199,
+      "title": "Metrics API reference"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/metrics/_index.md",
+      "digest": "6316aa15436d1e73d39f22db32afed997fd95bb357c33fda0525aacf9a74b7bd",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__metrics___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 352,
+      "title": "OpenTelemetry .NET metrics"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/metrics/best-practices.md",
+      "digest": "e4d67fa45c0d68b1f687718ec383ab7e44593b15c558cb430fcd48c64e9c8439",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__metrics__best-practices.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 21590,
+      "title": "Best practices"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/metrics/exemplars.md",
+      "digest": "d79349956803f0f8ca5aa7fd4d06e85a35bcf1379ac4ab6bbcbef48a82272bb8",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__metrics__exemplars.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 7732,
+      "title": "Using exemplars"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/metrics/getting-started-aspnetcore.md",
+      "digest": "f77881bca436115ae32c8150f6f617ca56c83f4b97ea12be736d1375fb37ad30",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__metrics__getting-started-aspnetcore.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 4136,
+      "title": "Getting started with metrics - ASP.NET Core"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/metrics/getting-started-console.md",
+      "digest": "ea76dde80b648a6fd3051d8e6eae663cc5e408049ea8bfcbeee67329da1cd505",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__metrics__getting-started-console.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 5305,
+      "title": "Getting started with metrics - Console"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/metrics/getting-started-prometheus-grafana.md",
+      "digest": "9bfeca99e1c050199ff816d4fcaf1b70dbd33494e52533df898f7a07e3c4015a",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__metrics__getting-started-prometheus-grafana.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 5892,
+      "title": "Export to Prometheus and Grafana"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/metrics/instruments.md",
+      "digest": "b4d9ff990869d1a901ddbeeaa84677dfb90ddf0bdc8bbb76d64b60b808d03e6e",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__metrics__instruments.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 5779,
+      "title": "Metric instruments"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/netframework.md",
+      "digest": "66b1db2ed0020336f32a243ab498f4363d96959da1e1d698b265d906cdec7145",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__netframework.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 5081,
+      "title": ".NET Framework instrumentation configuration"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/registry.md",
+      "digest": "35e530656985187d6cec3b7625693534733fa67c60a4a2694ca23c67712e6d50",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__registry.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 212,
+      "title": "Registry"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/resources.md",
+      "digest": "f2bb2d3e08ee39124b03a5e9c0ee29f99e2a3417958b293dca516c4b3bd5e13b",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__resources.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 6117,
+      "title": "Resources in OpenTelemetry .NET"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/sampling.md",
+      "digest": "af632c6003450a93056085698d44f0afb832b056c238621c53529ba944731976",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__sampling.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 2965,
+      "title": "Sampling"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/shim.md",
+      "digest": "c1509e77326f8b2e1943b1c3ee421db6f6897035939f41b4fad44c008d505d18",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__shim.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 11642,
+      "title": "OpenTelemetry Tracing Shim"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/traces-api.md",
+      "digest": "3328bbde24199e18d7b79a7ff577b4e11dc9e4617aa969bc97eef7680cf0e276",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__traces-api.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 191,
+      "title": "Tracing API reference"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/traces/_index.md",
+      "digest": "97598f22e8481b429f740d244fbd690b83a06d6e007b74a9eec2c4627f8f82f7",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__traces___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 445,
+      "title": "OpenTelemetry .NET traces"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/traces/best-practices.md",
+      "digest": "8c1eb7d37cd101fe4230906d263784ef5143d26b5a41d87c018d9c482fa6cfb8",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__traces__best-practices.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 7508,
+      "title": "Best practices"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/traces/getting-started-aspnetcore.md",
+      "digest": "6703dea0d05e918c907a6a78c010e39e1a075375967cadef0972d673cb1a46e2",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__traces__getting-started-aspnetcore.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 4694,
+      "title": "Getting started with traces - ASP.NET Core"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/traces/getting-started-console.md",
+      "digest": "23eab18c43023f9a2350da4a3f38dc7de364ea9810eebfc9dc6177d89fbdaba5",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__traces__getting-started-console.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 5469,
+      "title": "Getting started with traces - Console"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/traces/jaeger.md",
+      "digest": "a771869e63a065f0b479058784821046f73b2e9c6974f1085babd89837d8bdaa",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__traces__jaeger.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 6043,
+      "title": "Export to Jaeger"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/traces/links-based-sampler.md",
+      "digest": "35ae9cbd0a8b83f20739d1fe82324761d3f01b7648d69671ffaaaa1c4e71167b",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__traces__links-based-sampler.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 9236,
+      "title": "Links-based sampling"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/traces/links-creation.md",
+      "digest": "94bb9f628a9547dc8e1cd191b025fded2e864878fb23f8051e00bb4c861504e7",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__traces__links-creation.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 6148,
+      "title": "Creating links between traces"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/traces/reporting-exceptions.md",
+      "digest": "4a99a690cbe532329e640320989348fe7b329862088d734f4e0cdd91775a28b7",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__traces__reporting-exceptions.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 5683,
+      "title": "Reporting exceptions"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/traces/stratified-sampling.md",
+      "digest": "dd145ffc60a1a6bf8681d1ecd1fbea85d8f163a6857fd585e483b8ced5355e69",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__traces__stratified-sampling.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 4631,
+      "title": "Stratified sampling"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/traces/tail-based-sampling.md",
+      "digest": "6a760e11e3d3f551145e438d196c3f652c5a5586df0a66c5a5d585094aa1d33d",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__traces__tail-based-sampling.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 7503,
+      "title": "Tail-based sampling"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/dotnet/troubleshooting.md",
+      "digest": "aff58a33737e7938d3b3ee4d431150b8fc284e2b5e8d633ead30555773623958",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__dotnet__troubleshooting.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 5788,
+      "title": "Troubleshooting"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/erlang/_index.md",
+      "digest": "cfd2e4983c2367047ba4c373566e891be4e57800e6fb28c895fd4aba4107daa2",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__erlang___index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1363,
+      "title": "Erlang/Elixir"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/erlang/api.md",
+      "digest": "2fa054ef773b72107995ec5c805d77d42d5a8ebf793acb5e066172fc93b8f596",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__erlang__api.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 171,
+      "title": "API reference"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/erlang/examples.md",
+      "digest": "a591893343a02152836e4206a15ca8bf62c9f5adef7dc6eb98995b88be0cdd98",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__erlang__examples.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 177,
+      "title": "Examples"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/erlang/exporters.md",
+      "digest": "7aa3294bbd1180777f9fc090bb2d09261a574bcbce81bec9ade09bd634dfad20",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__erlang__exporters.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 5739,
+      "title": "Exporters"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/erlang/getting-started.md",
+      "digest": "94cfef3362e017c6c78d5884a4094ac508a378b7c15e731e002fa4cd1f4f8185",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__erlang__getting-started.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 22841,
+      "title": "Getting Started"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/erlang/instrumentation.md",
+      "digest": "5f50a7a4592722b776eed9fb24c91d8a0b5c8ff117aea53a1c1e874e0450c897",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__erlang__instrumentation.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 19416,
+      "title": "Instrumentation"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/erlang/libraries.md",
+      "digest": "8c1a036b5369585b698db357c4dffeae3db261b3ccc041a5635484217774a791",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__erlang__libraries.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1761,
+      "title": "Using instrumentation libraries"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/erlang/propagation.md",
+      "digest": "986e0183c46343366a567179ad689bfb6c88947f760b3c8e949865f76af80570",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__erlang__propagation.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3087,
+      "title": "Propagation"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/erlang/registry.md",
+      "digest": "8c94e505d44f9c10c891121e19e5c657acaf132d1cbbf9cb3264a63c0fe86e31",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__erlang__registry.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 221,
+      "title": "Registry"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/erlang/resources.md",
+      "digest": "dca55897e93fc4364f12372f9b8f89c0f561b969743b686e932f8e34d16280fb",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__erlang__resources.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3078,
+      "title": "Resources"
+    },
+    {
+      "canonical_url": "https://github.com/open-telemetry/opentelemetry.io/blob/f1a074a1d8dc390c2abcac98ad671f38d0c73d88/content/en/docs/languages/erlang/sampling.md",
+      "digest": "18fa7aeefccbadcc5b6df41054cbc6da0df02265a18ad5dbe76c3de8782beafe",
+      "doc_type": "md",
+      "filename": "content__en__docs__languages__erlang__sampling.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 6792,
+      "title": "Sampling"
+    }
+  ],
+  "selected_page_count": 200,
+  "snapshot_date": "2026-12-28",
+  "snapshot_id": "snap_2a91f723b31c4967901b24f29f6f1848",
+  "snapshot_limits": {
+    "max_page_bytes": 1048576,
+    "max_pages": 200,
+    "max_total_bytes": 5242880
+  },
+  "source_id": "src_5ac2413d3a534ee98454b04fbcf0210e",
+  "source_name": "OpenTelemetry",
+  "source_version_id": "srcv_4903c1ee55f24576a81a9be28789dab6",
+  "truncated": true,
+  "version_label": "2026.09"
+}

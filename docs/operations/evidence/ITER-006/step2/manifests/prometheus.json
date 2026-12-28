@@ -1,0 +1,751 @@
+{
+  "artefacts": [
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/LICENSE",
+      "digest": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "mime_type": "text/plain",
+      "name": "LICENSE",
+      "object_key": "tenant/tenant_iter006_dev/sources/src_d41e3c7835b04726b032856d9eb5efc0/snap_7ebf7744a11f435cbf9a0b00a9413faf/artefacts/LICENSE",
+      "size_bytes": 11357
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/NOTICE",
+      "digest": "6fa92bb37cbf5fb7b09e08c5f60e652ed52df750b3cdcf4d64cdde51fb788633",
+      "mime_type": "text/plain",
+      "name": "NOTICE",
+      "object_key": "tenant/tenant_iter006_dev/sources/src_d41e3c7835b04726b032856d9eb5efc0/snap_7ebf7744a11f435cbf9a0b00a9413faf/artefacts/NOTICE",
+      "size_bytes": 388
+    }
+  ],
+  "commit_sha": "2397028e2a89442aa38efd02d61b3c7cdff32b96",
+  "created_at": "2026-12-28T14:57:49.795083Z",
+  "discovered_page_count": 70,
+  "licence": {
+    "attribution": "Scope: local documentation content under docs/ of repository prometheus/docs at immutable commit 2397028e2a89442aa38efd02d61b3c7cdff32b96 only. Apache-2.0 per dedicated docs-repository LICENSE, README and NOTICE at the pin. Prometheus documentation: content and static site generator. Copyright 2014-2025 The Prometheus Authors (preserved; the upstream site footer states 2014-2026 \u2014 the known discrepancy is preserved for review). This product includes software developed at SoundCloud Ltd. (http://soundcloud.com/). Uses code from npm packages per the repository NOTICE and package.json/package-lock.json at the pinned commit. LICENSE and NOTICE preserved as snapshot artefacts; modified/derived material (extraction, chunking, embeddings) is indicated. Excluded: prometheus/prometheus external docs, prometheus/alertmanager external docs, prometheus/governance content, blog/ and public/ assets, and any claim of a complete prometheus.io site snapshot. No endorsement or trademark permission is implied. Local development/testing only; manual approval-bound synchronisation only.",
+    "reference": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/LICENSE",
+    "spdx": "Apache-2.0"
+  },
+  "manifest_digest": "bc02a4f8592ffec85e0354dd33c6b65b3cdd07b88351b8d11375e1d6dc8ba7fe",
+  "manifest_version": 1,
+  "notes": {
+    "discovery": "GitHub tree listing for prometheus/docs/docs at commit 2397028e2a89442aa38efd02d61b3c7cdff32b96; content fetched from raw.githubusercontent.com at the same commit",
+    "scope": "prometheus/docs local docs/ markdown content at pinned commit only",
+    "selected_page_count": 70,
+    "truncated": false
+  },
+  "pages": [
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/alerting/index.md",
+      "digest": "c77a6ec2e85875d0b0fc82a01bf27d07b5a8492b37845bcee1f3a0993fd290ef",
+      "doc_type": "md",
+      "filename": "docs__alerting__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 56,
+      "title": "Alertmanager"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/concepts/data_model.md",
+      "digest": "03d8b2c8441c12daadad073fbc5ed527d3e36030d39fa62dfa17368ff701d6d2",
+      "doc_type": "md",
+      "filename": "docs__concepts__data_model.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3643,
+      "title": "Data model"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/concepts/index.md",
+      "digest": "0156340927b366f5af4c2d68364c94ec27ff80fc8baae9f19c31ec6cbe350c82",
+      "doc_type": "md",
+      "filename": "docs__concepts__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 53,
+      "title": "Concepts"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/concepts/jobs_instances.md",
+      "digest": "8317c1f394807ee813e19e7df8754b6b6eef9b866bf5521267a1f74475408317",
+      "doc_type": "md",
+      "filename": "docs__concepts__jobs_instances.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 2639,
+      "title": "Jobs and instances"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/concepts/metric_types.md",
+      "digest": "16989357da267c36128e862a540317edf36306da347687bd6ff849873acde57d",
+      "doc_type": "md",
+      "filename": "docs__concepts__metric_types.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 9561,
+      "title": "Metric types"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/guides/basic-auth.md",
+      "digest": "36628921500792e3fd68dd4d6727d311adffd69d412d8def25a92944cdda7e2c",
+      "doc_type": "md",
+      "filename": "docs__guides__basic-auth.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3757,
+      "title": "Securing Prometheus API and UI endpoints using basic auth"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/guides/cadvisor.md",
+      "digest": "74c87e67d50dcddd23d10f2478238bf40006a2bb01859c4f914263f7f790cf57",
+      "doc_type": "md",
+      "filename": "docs__guides__cadvisor.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 8771,
+      "title": "Monitoring Docker container metrics using cAdvisor"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/guides/contributing.md",
+      "digest": "0a772f99161a91c668d0b89b889a1bf566d322324b54638c2abd27888a025fa2",
+      "doc_type": "md",
+      "filename": "docs__guides__contributing.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 16693,
+      "title": "Contributing"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/guides/dockerswarm.md",
+      "digest": "1e884bef313b662ebdb732a3f27572241b883fcb57c989594b94b71cd51b87dd",
+      "doc_type": "md",
+      "filename": "docs__guides__dockerswarm.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 7270,
+      "title": "Docker Swarm"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/guides/file-sd.md",
+      "digest": "9076db4bfab19294a3797f69dfdfbdc3c722db717f8c4bceee15bc63f2e1df9a",
+      "doc_type": "md",
+      "filename": "docs__guides__file-sd.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 5009,
+      "title": "Use file-based service discovery to discover scrape targets"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/guides/go-application.md",
+      "digest": "e975bbf3ce8ae63384c73119cc750c9ecb1f3033332af7bd79b4cd329c2d7832",
+      "doc_type": "md",
+      "filename": "docs__guides__go-application.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 5043,
+      "title": "Instrumenting a Go application for Prometheus"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/guides/index.md",
+      "digest": "e7315c29f51c00293f6c585da8b521144129542875cfe94649534f1c46834410",
+      "doc_type": "md",
+      "filename": "docs__guides__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 49,
+      "title": "Guides"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/guides/multi-target-exporter.md",
+      "digest": "3288d53b1e3f8db48fc3eec95da08125fdcaa63e1339d89ea5a79c2a829c0b37",
+      "doc_type": "md",
+      "filename": "docs__guides__multi-target-exporter.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 26879,
+      "title": "Understanding and using the multi-target exporter pattern"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/guides/node-exporter.md",
+      "digest": "04f200883e479863da42e33b540def75e2a4cbdcad497a724ce371e489c18bed",
+      "doc_type": "md",
+      "filename": "docs__guides__node-exporter.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 5643,
+      "title": "Monitoring Linux host metrics with the Node Exporter"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/guides/open_metrics_2_0_migration.md",
+      "digest": "a8f24aeec4b649b1d60dfb2c4fbe3b956c303a12516c707d3432dbd3d1dc33f8",
+      "doc_type": "md",
+      "filename": "docs__guides__open_metrics_2_0_migration.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 36957,
+      "title": "OpenMetrics 2.0 Migration Guide for Client Libraries"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/guides/opentelemetry.md",
+      "digest": "76ad7423fdfdc26143929fef63c4bad165b07755ec123000dd594ebf5895b99d",
+      "doc_type": "md",
+      "filename": "docs__guides__opentelemetry.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 12412,
+      "title": "Using Prometheus as your OpenTelemetry backend"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/guides/query-log.md",
+      "digest": "50e58c2208a1629753d9e99fdc1e8f35588361dfcda1b87f03b44cc4de22f178",
+      "doc_type": "md",
+      "filename": "docs__guides__query-log.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 4647,
+      "title": "Using the Prometheus query log"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/guides/tls-encryption.md",
+      "digest": "0d92f4c4ad1f5f251044c47e712d8ec40e105c3b5a9196f5cd9bbb3d9178af0d",
+      "doc_type": "md",
+      "filename": "docs__guides__tls-encryption.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3099,
+      "title": "Securing Prometheus API and UI endpoints using TLS encryption"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/guides/utf8.md",
+      "digest": "8601fc0b8c6a4bfb9a4f7b16cd616f2a90bd2708c09392458943f5f2a594f48c",
+      "doc_type": "md",
+      "filename": "docs__guides__utf8.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 5142,
+      "title": "UTF-8 in Prometheus"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/instrumenting/clientlibs.md",
+      "digest": "da75b351d333bb35efc230bb0442215493927197d5691d2a560936d45f437f0c",
+      "doc_type": "md",
+      "filename": "docs__instrumenting__clientlibs.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 2761,
+      "title": "Client libraries"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/instrumenting/content_negotiation.md",
+      "digest": "8453e1184b1d6096989474d2aa0254842cd405e0aeb4c414bd7555e2bc2561ef",
+      "doc_type": "md",
+      "filename": "docs__instrumenting__content_negotiation.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 4990,
+      "title": "Scrape protocol content negotiation"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/instrumenting/escaping_schemes.md",
+      "digest": "d8aef989537f2feb044ed73ee8104e162e97bb8b4f6acd967ffe9b03fbbfa2e3",
+      "doc_type": "md",
+      "filename": "docs__instrumenting__escaping_schemes.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 2993,
+      "title": "UTF-8 metric and label name escaping schemes"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/instrumenting/exporters.md",
+      "digest": "0a8a770f160f8d84a48ff41641fc99cd20c949b4d84ef9f001c410d554b6e211",
+      "doc_type": "md",
+      "filename": "docs__instrumenting__exporters.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 25002,
+      "title": "Exporters and integrations"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/instrumenting/exposition_formats.md",
+      "digest": "bb5c517500bf79fece5dc59cf69bf17a72a450f21af9b4ef5a2a9a31401fa1ff",
+      "doc_type": "md",
+      "filename": "docs__instrumenting__exposition_formats.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 22131,
+      "title": "Exposition formats"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/instrumenting/index.md",
+      "digest": "6518d49575d2b79c42b870012d68f3dc4ca054ba8bc1cc79b868fcbb84b76e40",
+      "doc_type": "md",
+      "filename": "docs__instrumenting__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 57,
+      "title": "Instrumenting"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/instrumenting/pushing.md",
+      "digest": "eae852658ad119542aa4a84fc40f4c74bb34ac6a0277fdf448cb9a2493737276",
+      "doc_type": "md",
+      "filename": "docs__instrumenting__pushing.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1411,
+      "title": "Pushing metrics"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/instrumenting/writing_clientlibs.md",
+      "digest": "1bf416fe2d4fa5cdc41e31fda4f54ad271a13df510d6cb1a67a46360087483b8",
+      "doc_type": "md",
+      "filename": "docs__instrumenting__writing_clientlibs.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 17453,
+      "title": "Writing client libraries"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/instrumenting/writing_exporters.md",
+      "digest": "fb7d209df39585a28097d799fdcdce6cf0990e18def31174d97dae62d2f28843",
+      "doc_type": "md",
+      "filename": "docs__instrumenting__writing_exporters.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 24558,
+      "title": "Writing exporters"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/introduction/comparison.md",
+      "digest": "948ba7797af058a0f7d054209acce98929ecbb4f9911ad01fdfe0a5c56428de9",
+      "doc_type": "md",
+      "filename": "docs__introduction__comparison.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 14820,
+      "title": "Comparison to alternatives"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/introduction/design-doc.md",
+      "digest": "2426469159210e925e8fceae284867ac3e12bbdc565e8abaa0d8aca551532089",
+      "doc_type": "md",
+      "filename": "docs__introduction__design-doc.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1678,
+      "title": "Design documents"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/introduction/faq.md",
+      "digest": "9363640cdca54775d496cf82018c37f1d8f8977e96dbe0b98321b43d2f508aa8",
+      "doc_type": "md",
+      "filename": "docs__introduction__faq.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 9589,
+      "title": "Frequently asked questions"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/introduction/first_steps.md",
+      "digest": "62da63f826f90df0080f61f9285ba38fedc6e35927cf836803710bc212b7ef61",
+      "doc_type": "md",
+      "filename": "docs__introduction__first_steps.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 9360,
+      "title": "First steps with Prometheus"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/introduction/glossary.md",
+      "digest": "6d3c0d95c29563106b09500e40381171e3bf60e693a5e8d07f5a7f5744b2ec7f",
+      "doc_type": "md",
+      "filename": "docs__introduction__glossary.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 4892,
+      "title": "Glossary"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/introduction/index.md",
+      "digest": "256c1e342d71ab72c2a719de26813708de54b191b776ad0caab40a9c2207e196",
+      "doc_type": "md",
+      "filename": "docs__introduction__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 69,
+      "title": "Introduction"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/introduction/media.md",
+      "digest": "7750184d841e02bdaba58e8dd567baff395c8de6ddda63879adac9f736872cb0",
+      "doc_type": "md",
+      "filename": "docs__introduction__media.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3862,
+      "title": "Media"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/introduction/overview.md",
+      "digest": "3a81c52cf33aaa4a2a92fe6c436a260dd29c1261700ea9e7d0fb68614c0be648",
+      "doc_type": "md",
+      "filename": "docs__introduction__overview.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 4946,
+      "title": "Overview"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/introduction/release-cycle.md",
+      "digest": "ebb0ae43763b9ec364a191480c3ecc043df77af2e20c3688792964a1e6297610",
+      "doc_type": "md",
+      "filename": "docs__introduction__release-cycle.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1566,
+      "title": "Long-term support"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/introduction/roadmap.md",
+      "digest": "dab35d451abb75e7e826a490ffaaad5dd7458e54c42a5b043afd1a5712c69489",
+      "doc_type": "md",
+      "filename": "docs__introduction__roadmap.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1612,
+      "title": "Roadmap"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/operating/index.md",
+      "digest": "10bdf05b9ab509772b854a2ee5b695ffd388fbcbaee6ef064a8231d1d3b72d3b",
+      "doc_type": "md",
+      "filename": "docs__operating__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 57,
+      "title": "Operating"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/operating/integrations.md",
+      "digest": "7ffce4445c09cbd53c38525b5d781bea0b1e35fc24e1ecf5dff1ed7430e0b863",
+      "doc_type": "md",
+      "filename": "docs__operating__integrations.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 11149,
+      "title": "Integrations"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/operating/security.md",
+      "digest": "82e921dbea15a9cc63359d618aaf8cb4ba321c14784f8dfd71df45859def9c4e",
+      "doc_type": "md",
+      "filename": "docs__operating__security.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 16133,
+      "title": "Security model"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/practices/alerting.md",
+      "digest": "2df77104b4764de91fb3792ee81db29e54dd50db301b669eca4d0591da409786",
+      "doc_type": "md",
+      "filename": "docs__practices__alerting.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3419,
+      "title": "Alerting"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/practices/consoles.md",
+      "digest": "9f2fb71086d3a97cc087b872f56c6f10242d930725d633743dd009c5b171c6e1",
+      "doc_type": "md",
+      "filename": "docs__practices__consoles.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 2664,
+      "title": "Consoles and dashboards"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/practices/histograms.md",
+      "digest": "ebe64305d7d6156ca6b7021604c84eb5eab1868f35510089670ffe6fe387dcd2",
+      "doc_type": "md",
+      "filename": "docs__practices__histograms.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 32251,
+      "title": "Histograms and summaries"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/practices/index.md",
+      "digest": "eba3d5908a7f4dce9f2285d812821b50ba3b0d80035bcb31913f1cbb6f85d437",
+      "doc_type": "md",
+      "filename": "docs__practices__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 62,
+      "title": "Best practices"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/practices/instrumentation.md",
+      "digest": "8f7f26690b5b1d590729183acbbae519786a958986bd76c2ba236ca9d4a35dfb",
+      "doc_type": "md",
+      "filename": "docs__practices__instrumentation.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 12028,
+      "title": "Instrumentation"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/practices/naming.md",
+      "digest": "685f22e7d9af8b5845c0cbcdfc675074a9221d2ef9c99193c4d629d415d7f1f1",
+      "doc_type": "md",
+      "filename": "docs__practices__naming.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 7658,
+      "title": "Metric and label naming"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/practices/pushing.md",
+      "digest": "0eec9dd6f0c0f86a3486076b32490395de761f4c14b697a19046a9171f94a0ee",
+      "doc_type": "md",
+      "filename": "docs__practices__pushing.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3067,
+      "title": "When to use the Pushgateway"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/practices/remote_write.md",
+      "digest": "9c34492c0f726928abf3560a000bf6857fff3786e1b6eb0d5077a41a0bcecc44",
+      "doc_type": "md",
+      "filename": "docs__practices__remote_write.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 5145,
+      "title": "Remote write tuning"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/practices/rules.md",
+      "digest": "a386474678af95403daeb946be81e680f99ab27c450803138d28cac6705c3b84",
+      "doc_type": "md",
+      "filename": "docs__practices__rules.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 4926,
+      "title": "Recording rules"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/practices/the_zen.md",
+      "digest": "3c7306183234ff0c1e4dfa5db180f4c90deff75bbe82f9aa8db01e789f5e8300",
+      "doc_type": "md",
+      "filename": "docs__practices__the_zen.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 9860,
+      "title": "The Zen of Prometheus"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/prometheus/index.md",
+      "digest": "3b10ae41a16a088e11a53401f0c26f53e6b6850f53746055a2d36b8f2bc23c9c",
+      "doc_type": "md",
+      "filename": "docs__prometheus__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 63,
+      "title": "Prometheus Server"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/specs/index.md",
+      "digest": "4bd39740e9f5d0948bad0a39bcf2b6f4d64aa98992a9a960b03cd690c74702e8",
+      "doc_type": "md",
+      "filename": "docs__specs__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 71,
+      "title": "Specifications"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/specs/native_histograms.md",
+      "digest": "3e8d93e7bf303a3ccb9a7c85d009e65123e330204b925571928e2b4af9e0ff4d",
+      "doc_type": "md",
+      "filename": "docs__specs__native_histograms.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 147515,
+      "title": "Native Histograms"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/specs/om/index.md",
+      "digest": "bbdf503a1e435563f1dbafc174cf5fd97ef8242d1811c207f6168929624f6ffb",
+      "doc_type": "md",
+      "filename": "docs__specs__om__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 42,
+      "title": "OpenMetrics"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/specs/om/open_metrics_spec.md",
+      "digest": "02fd67808fe61a507638050252e58c73c1b86dbb6936413e22dfc5c3f0eac007",
+      "doc_type": "md",
+      "filename": "docs__specs__om__open_metrics_spec.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 73754,
+      "title": "OpenMetrics 1.0"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/specs/om/open_metrics_spec_2_0.md",
+      "digest": "bf2f3fea625a833293c00b4994cfc8547fb4543a0dd8f595d8124d6d0301b1fe",
+      "doc_type": "md",
+      "filename": "docs__specs__om__open_metrics_spec_2_0.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 99443,
+      "title": "OpenMetrics 2.0 [EXPERIMENTAL]"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/specs/prw/index.md",
+      "digest": "3a8466b9e2a56f9c4e6be3897ae5fdc96a77050da084a897af9778f35e147fa8",
+      "doc_type": "md",
+      "filename": "docs__specs__prw__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 43,
+      "title": "Remote Write"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/specs/prw/remote_write_spec.md",
+      "digest": "9e50960abf9f566bf94da50a4b2e8cb8a82cc7c978052fbd607d8a1fa7bbf389",
+      "doc_type": "md",
+      "filename": "docs__specs__prw__remote_write_spec.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 15730,
+      "title": "Prometheus Remote-Write 1.0 specification"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/specs/prw/remote_write_spec_2_0.md",
+      "digest": "1ee7e4e2076abe400d8bc3928e9b16299f5bc12593e1bcda5d538ccbc93c75e1",
+      "doc_type": "md",
+      "filename": "docs__specs__prw__remote_write_spec_2_0.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 48720,
+      "title": "Prometheus Remote-Write 2.0 specification [EXPERIMENTAL]"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/tutorials/alerting_based_on_metrics.md",
+      "digest": "9f9e88ccb1123146ba3c2293a701bc5a1591ec3bd9811dfc7c31a7bbf963acf2",
+      "doc_type": "md",
+      "filename": "docs__tutorials__alerting_based_on_metrics.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3904,
+      "title": "Alerting based on metrics"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/tutorials/index.md",
+      "digest": "f251801b96ea146342646e7f15a9dc331709489961c079bb90f50aa85ddc2fd8",
+      "doc_type": "md",
+      "filename": "docs__tutorials__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 54,
+      "title": "Tutorials"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/tutorials/instrumenting_http_server_in_go.md",
+      "digest": "ea1de92ba339802ec3e3b3ef94fa4a99e6eb6530495db55738e588e3b7f4acdd",
+      "doc_type": "md",
+      "filename": "docs__tutorials__instrumenting_http_server_in_go.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 4901,
+      "title": "Instrumenting HTTP server written in Go"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/tutorials/understanding_metric_types.md",
+      "digest": "33daf2074be77a25ec3c87c7876849f3a1d76bb48df6d6e97321dcf99ccf358b",
+      "doc_type": "md",
+      "filename": "docs__tutorials__understanding_metric_types.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 4399,
+      "title": "Understanding metric types"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/tutorials/visualizing_metrics_using_grafana.md",
+      "digest": "519cb178ae8a795da6d19af23880eb9db902fbe234e5b3707437d87e3f5a80d0",
+      "doc_type": "md",
+      "filename": "docs__tutorials__visualizing_metrics_using_grafana.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 2479,
+      "title": "Visualizing metrics using Grafana"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/visualization/browser.md",
+      "digest": "11e2229aef91fa5d01f90575809399e0ec4e8ea7581b1e80b4757eb96b79f7b1",
+      "doc_type": "md",
+      "filename": "docs__visualization__browser.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 389,
+      "title": "Expression browser"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/visualization/consoles.md",
+      "digest": "efdaf5efd0b71d407099d937a83ac522c3a5998369e1c5b622a8a86b7bf283e2",
+      "doc_type": "md",
+      "filename": "docs__visualization__consoles.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 8092,
+      "title": "Console templates"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/visualization/grafana.md",
+      "digest": "71623b5f5d14dccba3dd1668f9aa5eacce4b67ebca72421ec7e20eb614e0d50a",
+      "doc_type": "md",
+      "filename": "docs__visualization__grafana.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 3413,
+      "title": "Grafana support for Prometheus"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/visualization/index.md",
+      "digest": "d27a6e0adfa71fec50243cfc94dc084bca7bbbd7464714dde6caa8645eb35017",
+      "doc_type": "md",
+      "filename": "docs__visualization__index.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 63,
+      "title": "Visualization"
+    },
+    {
+      "canonical_url": "https://github.com/prometheus/docs/blob/2397028e2a89442aa38efd02d61b3c7cdff32b96/docs/visualization/perses.md",
+      "digest": "ca1354fcd9e6f4c75a6b9b6dff445e4d0a4311643c6f60db8d1791cf9ae11c0a",
+      "doc_type": "md",
+      "filename": "docs__visualization__perses.md",
+      "http_status": 200,
+      "mime_type": "text/plain",
+      "size_bytes": 1595,
+      "title": "Perses support for Prometheus"
+    }
+  ],
+  "selected_page_count": 70,
+  "snapshot_date": "2026-12-28",
+  "snapshot_id": "snap_7ebf7744a11f435cbf9a0b00a9413faf",
+  "snapshot_limits": {
+    "max_page_bytes": 1048576,
+    "max_pages": 200,
+    "max_total_bytes": 5242880
+  },
+  "source_id": "src_d41e3c7835b04726b032856d9eb5efc0",
+  "source_name": "Prometheus",
+  "source_version_id": "srcv_52e27cf62c9b49d3b51ad24a34acb65c",
+  "truncated": false,
+  "version_label": "commit-2397028e2a89"
+}

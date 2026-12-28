@@ -1,0 +1,286 @@
+{
+  "actor": "actor_iter006_owner",
+  "api_url": "http://127.0.0.1:8010",
+  "ask_abstention": {
+    "abstained_visible": true,
+    "citations": 0,
+    "excerpt_contains_reason": true,
+    "question": "What is the capital city of France?",
+    "reason_code": "insufficient_evidence",
+    "status": "abstained"
+  },
+  "ask_answer": {
+    "answer_text_excerpt": "The synthetic inventory batch code for this controlled test document is ZX-4471. Step 3 Validation Guide",
+    "citations": [
+      {
+        "canonical_url": null,
+        "chunk_id": "chunk_0592f0e28bab4cb2b006a7af23839f44",
+        "citation_id": "cit_c31c414bfc844f0d8f47fb6bca80c4c3",
+        "doc_id": "doc_4e67fb890ce34a4681d52aecae0ea244",
+        "doc_version_id": "docv_3267d441a5bf4a52bc86519ca96ec83b",
+        "licence_spdx": null,
+        "resolved": true,
+        "resolved_doc_id": "doc_4e67fb890ce34a4681d52aecae0ea244",
+        "source_id": null,
+        "source_version_label": "v1",
+        "validation_status": "valid"
+      },
+      {
+        "canonical_url": null,
+        "chunk_id": "chunk_2dae28b88bff492793a0866c4ca982bc",
+        "citation_id": "cit_f9066491294e4367a720926305e9b34a",
+        "doc_id": "doc_0d01e9b368c440adbcdb493be85da6d9",
+        "doc_version_id": "docv_01700679ec8845888af32b90ef13aa26",
+        "licence_spdx": null,
+        "resolved": true,
+        "resolved_doc_id": "doc_0d01e9b368c440adbcdb493be85da6d9",
+        "source_id": null,
+        "source_version_label": "v1",
+        "validation_status": "valid"
+      }
+    ],
+    "contains_expected_fragment": true,
+    "groundedness_score": 1.0,
+    "question": "What is the synthetic inventory batch code in the Step 3 validation policy?",
+    "status": "answered",
+    "ui_displays_citations": true,
+    "ui_expander_shows_document": true,
+    "upload_citation_doc_id": "doc_0d01e9b368c440adbcdb493be85da6d9"
+  },
+  "ask_empty_state": {
+    "note": "The Ask & Answer view renders the question form without a separate empty-state block when authorised knowledge bases exist (as implemented)."
+  },
+  "document_detail": {
+    "doc_id": "doc_0d01e9b368c440adbcdb493be85da6d9",
+    "shows_chunks": true,
+    "shows_indexed_state": true,
+    "shows_versions_and_lifecycle": true,
+    "text_excerpt": "Skip to main content\nkeyboard_double_arrow_left\nSession\n\nActor: actor_iter006_owner\n\nTenant: tenant_iter006_dev\n\nRoles: tenant_admin\n\nSession active for 3593s.\n\nSign out\n\nView\n\nOverview\n\nKnowledge Bases\n\nDocuments & Upload\n\nDocument detail\n\nAsk & Answer\n\nSuggestions\n\nSources\n\nEvaluations\n\nQuality review\n\nApprovals\n\nAudit\n\nAlerts\n\nIncidents\n\nDetection\n\nOperations\n\nConfig & Governance\n\nReleases & Rollbacks\n\nDeploy\nRAG Pipeline Performance Monitoring\nkeyboard_arrow_right\n\nImplemented UI states and documented gaps\n\nDocument detail\n\nDocument id\n\nVersions and lifecycle\n{\n\"document\":{\n\"doc_id\":\"doc_0"
+  },
+  "document_detail_empty_state": {
+    "state_text": "Document has no chunks yet.",
+    "visible": true
+  },
+  "document_detail_error_state": {
+    "api_code": "not_found",
+    "api_status": 404,
+    "observed": true,
+    "state_text": "Document dependency degraded. (not_found)",
+    "unknown_doc_id": "doc_missing_validation_id"
+  },
+  "evaluations_view": {
+    "eval_run_id": "eval_32dc6fef88444a1d85a04941c6280859",
+    "opened": true,
+    "shows_gate_result": true,
+    "shows_scores": true,
+    "text_excerpt": "Skip to main content\nSession\n\nActor: actor_iter006_owner\n\nTenant: tenant_iter006_dev\n\nRoles: tenant_admin\n\nSession active for 3585s.\n\nSign out\n\nView\n\nOverview\n\nKnowledge Bases\n\nDocuments & Upload\n\nDocument detail\n\nAsk & Answer\n\nSuggestions\n\nSources\n\nEvaluations\n\nQuality review\n\nApprovals\n\nAudit\n\nAlerts\n\nIncidents\n\nDetection\n\nOperations\n\nConfig & Governance\n\nReleases & Rollbacks\n\nDeploy\nRAG Pipeline Performance Monitoring\nkeyboard_arrow_right\n\nImplemented UI states and documented gaps\n\nEvaluation"
+  },
+  "generated_at": "2026-12-28T15:43:45.999594Z",
+  "health": {
+    "api_health": {
+      "status": "ok"
+    },
+    "api_ready": {
+      "status": "ready"
+    },
+    "ui_health": "ok"
+  },
+  "kb": "kb_external_docs_test",
+  "knowledge_bases": {
+    "kb_name_visible": true,
+    "kb_visible": true,
+    "text_excerpt": "Skip to main content\nkeyboard_double_arrow_left\nSession\n\nActor: actor_iter006_owner\n\nTenant: tenant_iter006_dev\n\nRoles: tenant_admin\n\nSession active for 3599s.\n\nSign out\n\nView\n\nOverview\n\nKnowledge Bases\n\nDocuments & Upload\n\nDocument detail\n\nAsk & Answer\n\nSuggestions\n\nSources\n\nEvaluations\n\nQuality review\n\nApprovals\n\nAudit\n\nAlerts\n\nIncidents\n\nDetection\n\nOperations\n\nConfig & Governance\n\nReleases & Ro"
+  },
+  "live_ui_upload_probe": {
+    "chunks": 1,
+    "doc_id": "doc_ce1ee41d231f45289e68b39f62a7855e",
+    "filename": "step3-upload-probe2.txt",
+    "lifecycle_state": "indexed",
+    "parser_name": "stdlib_text",
+    "path": "Streamlit UI upload -> API -> Valkey ingestion queue -> Celery solo worker -> indexed",
+    "resumed_existing_document": false,
+    "title": "Step3 Validation Upload Probe2 2026-12-28",
+    "uploaded_via_ui_this_run": true
+  },
+  "negative_upload": {
+    "filename": "step3-payload.exe",
+    "quarantine_id": "quar_bce266dfafab43bea205ebf7031eae26",
+    "quarantine_state": "open",
+    "reason_code": "unsupported_format"
+  },
+  "oidc_login": {
+    "actor": "actor_iter006_owner",
+    "cookies": [
+      "_streamlit_xsrf"
+    ],
+    "no_rag_cookie_names": true,
+    "no_token_in_storage": true,
+    "roles": "tenant_admin",
+    "session_timer_visible": true,
+    "tenant": "tenant_iter006_dev"
+  },
+  "overview": {
+    "heading": "Overview",
+    "shows_health": true,
+    "shows_identity": true,
+    "shows_ready": true,
+    "text_excerpt": "Skip to main content\nSession\n\nActor: actor_iter006_owner\n\nTenant: tenant_iter006_dev\n\nRoles: tenant_admin\n\nSession active for 3599s.\n\nSign out\n\nView\n\nOverview\n\nKnowledge Bases\n\nDocuments & Upload\n\nDocument detail\n\nAsk & Answer\n\nSuggestions\n\nSources\n\nEvaluations\n\nQuality review\n\nApprovals\n\nAudit\n\nAlerts\n\nIncidents\n\nDetection\n\nOperations\n\nConfig & Governance\n\nReleases & Rollbacks\n\nDeploy\nRAG Pipeline Performance Monitoring\nkeyboard_arrow_right\n\nImplemented UI states and documented gaps\n\nSigned in with OIDC.\n\nOverview\n\nAPI health, readiness and session summary are visible.\n\n{\n\"health\":{\n\"status\":"
+  },
+  "owner_capabilities": [
+    "approve.source_registry_change",
+    "ask_question",
+    "manage_document",
+    "manage_kb",
+    "manage_quarantine",
+    "manage_sources",
+    "run_evaluation",
+    "sync_source",
+    "upload_document",
+    "view_audit",
+    "view_operations"
+  ],
+  "run_tag": "2026-12-28",
+  "sources_api_crosscheck": [
+    {
+      "enabled": false,
+      "licence_spdx": null,
+      "name": "Docker",
+      "status": "pending_verification"
+    },
+    {
+      "enabled": false,
+      "licence_spdx": null,
+      "name": "FastAPI",
+      "status": "pending_verification"
+    },
+    {
+      "enabled": true,
+      "licence_spdx": "CC-BY-4.0",
+      "name": "OpenTelemetry",
+      "status": "indexed"
+    },
+    {
+      "enabled": true,
+      "licence_spdx": "PostgreSQL",
+      "name": "PostgreSQL",
+      "status": "indexed"
+    },
+    {
+      "enabled": true,
+      "licence_spdx": "Apache-2.0",
+      "name": "Prometheus",
+      "status": "indexed"
+    }
+  ],
+  "sources_view": {
+    "docker_visible": true,
+    "fastapi_visible": true,
+    "indexed_status_visible": false,
+    "opentelemetry_visible": true,
+    "pending_verification_visible": false,
+    "postgresql_visible": true,
+    "prometheus_visible": true
+  },
+  "tenant": "tenant_iter006_dev",
+  "ui_url": "http://127.0.0.1:8510",
+  "uploads": {
+    "csv": {
+      "chunks": 1,
+      "doc_id": "doc_796f058008bf4e2f87f2b59a3813f2e0",
+      "expected_parser": "stdlib_csv",
+      "extraction_status": "extracted",
+      "filename": "step3-validation.csv",
+      "lifecycle_state": "indexed",
+      "mime": "text/csv",
+      "parser_matched": true,
+      "parser_name": "stdlib_csv",
+      "resumed_existing_document": true,
+      "title": "Step3 Validation CSV 2026-12-28",
+      "uploaded_via_ui_this_run": false
+    },
+    "docx": {
+      "chunks": 1,
+      "doc_id": "doc_109c97642150481ca222c300de9d17e4",
+      "expected_parser": "python_docx",
+      "extraction_status": "extracted",
+      "filename": "step3-validation.docx",
+      "lifecycle_state": "indexed",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "parser_matched": true,
+      "parser_name": "python_docx",
+      "resumed_existing_document": true,
+      "title": "Step3 Validation DOCX 2026-12-28",
+      "uploaded_via_ui_this_run": false
+    },
+    "html": {
+      "chunks": 2,
+      "doc_id": "doc_4e67fb890ce34a4681d52aecae0ea244",
+      "expected_parser": "trafilatura_lxml",
+      "extraction_status": "extracted",
+      "filename": "step3-validation.html",
+      "lifecycle_state": "indexed",
+      "mime": "text/html",
+      "parser_matched": true,
+      "parser_name": "trafilatura_lxml",
+      "resumed_existing_document": true,
+      "title": "Step3 Validation HTML 2026-12-28",
+      "uploaded_via_ui_this_run": false
+    },
+    "json": {
+      "chunks": 1,
+      "doc_id": "doc_da29a530fad54939bdfd00da8bfc03fc",
+      "expected_parser": "stdlib_json",
+      "extraction_status": "extracted",
+      "filename": "step3-validation.json",
+      "lifecycle_state": "indexed",
+      "mime": "application/json",
+      "parser_matched": true,
+      "parser_name": "stdlib_json",
+      "resumed_existing_document": true,
+      "title": "Step3 Validation JSON 2026-12-28",
+      "uploaded_via_ui_this_run": false
+    },
+    "md": {
+      "chunks": 1,
+      "doc_id": "doc_6f235e4a6eb84ba0bc92fd9440263c40",
+      "expected_parser": "markdown_it",
+      "extraction_status": "extracted",
+      "filename": "step3-validation.md",
+      "lifecycle_state": "indexed",
+      "mime": "text/markdown",
+      "parser_matched": true,
+      "parser_name": "markdown_it",
+      "resumed_existing_document": true,
+      "title": "Step3 Validation MD 2026-12-28",
+      "uploaded_via_ui_this_run": false
+    },
+    "pdf": {
+      "chunks": 1,
+      "doc_id": "doc_89e287510cf548568aa8f21df64300e3",
+      "expected_parser": "pypdf",
+      "extraction_status": "extracted",
+      "filename": "step3-validation.pdf",
+      "lifecycle_state": "indexed",
+      "mime": "application/pdf",
+      "parser_matched": true,
+      "parser_name": "pypdf",
+      "resumed_existing_document": true,
+      "title": "Step3 Validation PDF 2026-12-28",
+      "uploaded_via_ui_this_run": false
+    },
+    "txt": {
+      "chunks": 1,
+      "doc_id": "doc_0d01e9b368c440adbcdb493be85da6d9",
+      "expected_parser": "stdlib_text",
+      "extraction_status": "extracted",
+      "filename": "step3-validation.txt",
+      "lifecycle_state": "indexed",
+      "mime": "text/plain",
+      "parser_matched": true,
+      "parser_name": "stdlib_text",
+      "resumed_existing_document": true,
+      "title": "Step3 Validation TXT 2026-12-28",
+      "uploaded_via_ui_this_run": false
+    }
+  }
+}

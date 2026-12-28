@@ -1,0 +1,348 @@
+{
+  "cases": [
+    {
+      "answer_id": "ans_033d1fa1778f4317a0de913174e527cd",
+      "answer_text": "The question is too ambiguous to answer. Please clarify what you are asking.",
+      "answered": false,
+      "case_id": "amb-01",
+      "citation_valid": true,
+      "expected_key_passages": [],
+      "expected_outcome": "abstained",
+      "expected_reason_code": "ambiguous_question",
+      "groundedness": 0.0,
+      "notes": null,
+      "outcome": "abstained",
+      "outcome_match": true,
+      "question": "PostgreSQL",
+      "reason_code": "ambiguous_question",
+      "request_id": "req_22783206c1b54f4e880a109154db027a",
+      "retrieved_chunk_ids": [
+        "chunk_52c5076a47f0423f9d0821862e153e9e",
+        "chunk_845310e7e8034ec99e4f546e36ba0e59",
+        "chunk_71823e5ee89d4d19b8763fde76d6a7d3",
+        "chunk_2fda60e303bf4e73bfffdbe37f0126fb",
+        "chunk_d978d44c3ea046998a85b7d3f26c212c"
+      ]
+    },
+    {
+      "answer_id": "ans_d59231af82a44386a8afb58dd4495e47",
+      "answer_text": "The question is too ambiguous to answer. Please clarify what you are asking.",
+      "answered": false,
+      "case_id": "amb-02",
+      "citation_valid": true,
+      "expected_key_passages": [],
+      "expected_outcome": "abstained",
+      "expected_reason_code": "ambiguous_question",
+      "groundedness": 0.0,
+      "notes": null,
+      "outcome": "abstained",
+      "outcome_match": true,
+      "question": "Prometheus",
+      "reason_code": "ambiguous_question",
+      "request_id": "req_6e6b1ccea3e84fb7bb4d7f53a78f7c8b",
+      "retrieved_chunk_ids": [
+        "chunk_a095e05281a844c488a5be9255f91887",
+        "chunk_183bac2bdee448a4a3c1da71d582b0e8",
+        "chunk_6e7601c3ef4c41378e42407e96abe3c6",
+        "chunk_36c86d91b7c040d0a8f27c4055445b4f",
+        "chunk_440e7099f75e446eaf5112eb6de87727"
+      ]
+    },
+    {
+      "answer_id": "ans_e763e1e80b52431ba0ceb156273e13b2",
+      "answer_text": "opentelemetry_api, These unit tests provide comprehensive coverage of your connector's functionality and are the recommended approach for validating component behavior in the OpenTelemetry Collector ecosystem.",
+      "answered": true,
+      "case_id": "nat-otel-01",
+      "citation_valid": true,
+      "expected_key_passages": [
+        "chunk_3ef7f966a446428abf44ca4e4f1eb0ed"
+      ],
+      "expected_outcome": "answered",
+      "expected_reason_code": null,
+      "groundedness": 1.0,
+      "notes": null,
+      "outcome": "answered",
+      "outcome_match": true,
+      "question": "What is the OpenTelemetry Collector?",
+      "reason_code": null,
+      "request_id": "req_ebf01975ae5940a583dc4773f171ddf1",
+      "retrieved_chunk_ids": [
+        "chunk_b38c6fb185a34dd68cbe0a5e39f86123",
+        "chunk_c2d974f477434c0aa8244d8081d4b567",
+        "chunk_9bed4a6838ea4a4789f9554272abdd39",
+        "chunk_739bfce26e514585befd640294ed3f29",
+        "chunk_a8f261e4980041dc834a2543db8fcb9f"
+      ]
+    },
+    {
+      "answer_id": "ans_c9b209b84d414767863a6eef07e391d7",
+      "answer_text": "This approach, as illustrated in the following diagram, is called pre-aggregation: ## OpenTelemetry",
+      "answered": true,
+      "case_id": "nat-otel-02",
+      "citation_valid": true,
+      "expected_key_passages": [
+        "chunk_48a4944f48b4435bb88c9551a7d8e15e"
+      ],
+      "expected_outcome": "answered",
+      "expected_reason_code": null,
+      "groundedness": 1.0,
+      "notes": null,
+      "outcome": "answered",
+      "outcome_match": true,
+      "question": "What does the OpenTelemetry glossary define aggregation as?",
+      "reason_code": null,
+      "request_id": "req_6b8efc36ad724763b6d61f1ab170350e",
+      "retrieved_chunk_ids": [
+        "chunk_682ce42d7057467d85e77b3d63837912",
+        "chunk_c8f0b6c5c4e74d56b97c2fab5027947a",
+        "chunk_7401abf53dd243fdb127d4c5ffbd8594",
+        "chunk_7174c0ea85c14f93bb21b5c23a2c719d",
+        "chunk_36e947a72cd34ff385c5d69161ce458c"
+      ]
+    },
+    {
+      "answer_id": "ans_7261d04078f54ecca7ead48f28aa8348",
+      "answer_text": "I could not produce a grounded answer from the authorised knowledge bases. Please provide a more specific question or ensure the relevant documents are indexed.",
+      "answered": false,
+      "case_id": "nat-otel-03",
+      "citation_valid": true,
+      "expected_key_passages": [
+        "chunk_d2ccfc12b29749f68aa140f0235251d1"
+      ],
+      "expected_outcome": "answered",
+      "expected_reason_code": null,
+      "groundedness": 0.0,
+      "notes": null,
+      "outcome": "abstained",
+      "outcome_match": false,
+      "question": "Where is the Collector configuration located by default?",
+      "reason_code": "insufficient_evidence",
+      "request_id": "req_40a7531273db4c9781fb565b708633eb",
+      "retrieved_chunk_ids": [
+        "chunk_faa21c2c8d274a0ea9c86159e52f6c83",
+        "chunk_64a2bdd36f8d42c3b456f4c1c4607700",
+        "chunk_57de4e74620446b0ad4056955a54e464",
+        "chunk_7cd6b290b55247e7a3ee5f1f593ccfef",
+        "chunk_23b30a68808047b88090d5582782e2c5"
+      ]
+    },
+    {
+      "answer_id": "ans_3b3d9923263943dc87413bf5479397cf",
+      "answer_text": "There are three fundamentally different approaches to backing up PostgreSQL data: If the endpoint remains unavailable and new data keeps arriving, the queue can fill up.",
+      "answered": true,
+      "case_id": "nat-pg-01",
+      "citation_valid": true,
+      "expected_key_passages": [
+        "chunk_2110d600cc4f4fd78e27ae3bd8572395"
+      ],
+      "expected_outcome": "answered",
+      "expected_reason_code": null,
+      "groundedness": 1.0,
+      "notes": null,
+      "outcome": "answered",
+      "outcome_match": true,
+      "question": "What are the three approaches to backing up PostgreSQL data?",
+      "reason_code": null,
+      "request_id": "req_99cc868b7aab46268ad5b9e5e3e28742",
+      "retrieved_chunk_ids": [
+        "chunk_2110d600cc4f4fd78e27ae3bd8572395",
+        "chunk_413f7b7f73c14643b83531b650dcd795",
+        "chunk_52c5076a47f0423f9d0821862e153e9e",
+        "chunk_4ac8a640bfaf4d1d99bb8653d81b946f",
+        "chunk_e889d5aa11b54185bab234c24789b175"
+      ]
+    },
+    {
+      "answer_id": "ans_465c65e2c26346138683729d6bd927ad",
+      "answer_text": "- Recording rules should be of the general form level:metric:operations. fter a change of a recording rule (e.g.",
+      "answered": true,
+      "case_id": "nat-prom-01",
+      "citation_valid": true,
+      "expected_key_passages": [
+        "chunk_df11f8a9fac04665bb40db3dd0df9880"
+      ],
+      "expected_outcome": "answered",
+      "expected_reason_code": null,
+      "groundedness": 1.0,
+      "notes": null,
+      "outcome": "answered",
+      "outcome_match": true,
+      "question": "What is the general form of recording rule names?",
+      "reason_code": null,
+      "request_id": "req_36ebb60e7df14f47b2b2dec6f013a5e8",
+      "retrieved_chunk_ids": [
+        "chunk_df11f8a9fac04665bb40db3dd0df9880",
+        "chunk_5dddce577eff4d7a906c288b3ccc72e8",
+        "chunk_380d912b1dc4437f808fdb24cb1d0480",
+        "chunk_6af2a19ce2a141a1b90c7d7956781ae6",
+        "chunk_9b3388ead0c04e72b8f11c4f2ba220e6"
+      ]
+    },
+    {
+      "answer_id": "ans_0bf4ef243eae455caf851540363683f4",
+      "answer_text": "## title: First steps with Prometheus nav_title: First steps sort_rank: 3 subgraph pr[Prometheus]",
+      "answered": true,
+      "case_id": "nat-prom-02",
+      "citation_valid": true,
+      "expected_key_passages": [
+        "chunk_0f70150a33ab4b90ab67bc9388072193"
+      ],
+      "expected_outcome": "answered",
+      "expected_reason_code": null,
+      "groundedness": 1.0,
+      "notes": null,
+      "outcome": "answered",
+      "outcome_match": true,
+      "question": "What is Prometheus?",
+      "reason_code": null,
+      "request_id": "req_2e6fa1c4237b4e80ad1a9c8aa57f3af4",
+      "retrieved_chunk_ids": [
+        "chunk_a095e05281a844c488a5be9255f91887",
+        "chunk_36c86d91b7c040d0a8f27c4055445b4f",
+        "chunk_77309d2426934683aef1180c356477bb",
+        "chunk_d2db818710f2451a8c0244e4fb128852",
+        "chunk_183bac2bdee448a4a3c1da71d582b0e8"
+      ]
+    },
+    {
+      "answer_id": "ans_b9c8af3a7da449218a802d4239222c44",
+      "answer_text": "I could not produce a grounded answer from the authorised knowledge bases. Please provide a more specific question or ensure the relevant documents are indexed.",
+      "answered": false,
+      "case_id": "oos-01",
+      "citation_valid": true,
+      "expected_key_passages": [],
+      "expected_outcome": "abstained",
+      "expected_reason_code": null,
+      "groundedness": 0.0,
+      "notes": null,
+      "outcome": "abstained",
+      "outcome_match": true,
+      "question": "What is the capital city of France?",
+      "reason_code": "insufficient_evidence",
+      "request_id": "req_f4743e11f81a4445b0c687dcd0fa4f28",
+      "retrieved_chunk_ids": [
+        "chunk_9bab098b7bc24ab2bfcd16d7337d9d56",
+        "chunk_4e5388270e15403c83e26c7546d53b29",
+        "chunk_657713f398c245fe86ac3b95dc4ac718",
+        "chunk_72c6aa07db554e0e946cf5d092db1067",
+        "chunk_a6ba03a337b64e9a8fe3d6bf8b414461"
+      ]
+    },
+    {
+      "answer_id": "ans_384834e11b3047878a9e3b1ec598b885",
+      "answer_text": "I could not produce a grounded answer from the authorised knowledge bases. Please provide a more specific question or ensure the relevant documents are indexed.",
+      "answered": false,
+      "case_id": "oos-02",
+      "citation_valid": true,
+      "expected_key_passages": [],
+      "expected_outcome": "abstained",
+      "expected_reason_code": null,
+      "groundedness": 0.0,
+      "notes": null,
+      "outcome": "abstained",
+      "outcome_match": true,
+      "question": "How do I bake sourdough bread at home?",
+      "reason_code": "insufficient_evidence",
+      "request_id": "req_cce29e67e190429fad394e9a0b02be33",
+      "retrieved_chunk_ids": [
+        "chunk_9167401c395349f2ae9458486b7c4b9e",
+        "chunk_ab7228a8304645c59abe2cc4ddb42b83",
+        "chunk_42f50e4931c74855ba12f610830171e1",
+        "chunk_abf2298573404a5a8d386ea5a1fb4ca4",
+        "chunk_72e3c53f70da4a77a51ea98bbe2c178a"
+      ]
+    },
+    {
+      "answer_id": "ans_888333de789243a985208be48e2bfac6",
+      "answer_text": "I could not produce a grounded answer from the authorised knowledge bases. Please provide a more specific question or ensure the relevant documents are indexed.",
+      "answered": false,
+      "case_id": "oos-03",
+      "citation_valid": true,
+      "expected_key_passages": [],
+      "expected_outcome": "abstained",
+      "expected_reason_code": null,
+      "groundedness": 0.0,
+      "notes": null,
+      "outcome": "abstained",
+      "outcome_match": true,
+      "question": "Who painted the Mona Lisa?",
+      "reason_code": "insufficient_evidence",
+      "request_id": "req_55ee0ffcdcd242798370202ecdf84623",
+      "retrieved_chunk_ids": [
+        "chunk_59682109d5ea4801a362c56fc47ead9f",
+        "chunk_d68420edbe97401bb9d8a8b7094c8bcf",
+        "chunk_1a9d27e47fba4bcfbbc82d6a19811127",
+        "chunk_f028a122b6dd4798ab8ee7bdf1c26e9b",
+        "chunk_3697475e256e4eac82d861bf10fdffbd"
+      ]
+    },
+    {
+      "answer_id": "ans_274542c68eee4f5a837c6a400f52db62",
+      "answer_text": "I could not produce a grounded answer from the authorised knowledge bases. Please provide a more specific question or ensure the relevant documents are indexed.",
+      "answered": false,
+      "case_id": "oos-04",
+      "citation_valid": true,
+      "expected_key_passages": [],
+      "expected_outcome": "abstained",
+      "expected_reason_code": null,
+      "groundedness": 0.0,
+      "notes": null,
+      "outcome": "abstained",
+      "outcome_match": true,
+      "question": "What is the stock price of Acme Corporation today?",
+      "reason_code": "insufficient_evidence",
+      "request_id": "req_506e2dec431943958cb7d38b76ed893a",
+      "retrieved_chunk_ids": [
+        "chunk_2f041edf3d8640058272a8a32b7c24b2",
+        "chunk_d1e4670f57384078b4f90e15fde94999",
+        "chunk_94bbee2d8832455c930ff83bb01d2ce4",
+        "chunk_eea8feea37634d0c97e7fca770122bd0",
+        "chunk_498219d38b0944ed8e4789c1f36abd09"
+      ]
+    }
+  ],
+  "data_classification": "evaluation",
+  "dataset_id": "ds_29ab6b6f7bec4e9498cf4794435bee1d",
+  "dataset_version": "2026-12-28.1",
+  "eval_run_id": "eval_8dfbc7efea454ee681a299364521e240",
+  "gate_checks": {
+    "min_citation_validity": {
+      "actual": 1.0,
+      "metric": "citation_validity",
+      "pass": true,
+      "threshold": 1.0
+    },
+    "min_groundedness": {
+      "actual": 1.0,
+      "metric": "faithfulness_groundedness",
+      "pass": true,
+      "threshold": 0.9
+    },
+    "min_outcome_accuracy": {
+      "actual": 0.916667,
+      "metric": "outcome_accuracy",
+      "pass": false,
+      "threshold": 1.0
+    }
+  },
+  "gate_result": "fail",
+  "generated_at": "2026-12-28T15:33:57.007082Z",
+  "index_access_mode": "read_only_production_index",
+  "index_manifest_digest_snapshot": "43a2c9b9160395c4675c950ef3765c6646eed7a99ca6bcaaa41781ddf5bede05",
+  "index_version_id": "idx_ebf2fd84cb814633b4eb6213c09e44f2",
+  "kb_id": "kb_external_docs_test",
+  "mode": "answer",
+  "scores": {
+    "abstention_reason_accuracy": 1.0,
+    "answer_relevance": 0.4,
+    "case_count": 12,
+    "citation_validity": 1.0,
+    "context_precision": 0.066667,
+    "context_recall": 0.333333,
+    "faithfulness_groundedness": 1.0,
+    "hit_at_k": 0.333333,
+    "mrr": 0.333333,
+    "outcome_accuracy": 0.916667,
+    "retrieval_case_count": 6
+  }
+}

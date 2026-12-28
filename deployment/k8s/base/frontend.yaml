@@ -1,0 +1,58 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: rag-streamlit
+  labels:
+    app.kubernetes.io/part-of: rag-pipeline-performance-monitoring
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: rag-streamlit
+  template:
+    metadata:
+      labels:
+        app: rag-streamlit
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: rag-streamlit
+          image: rag-platform-frontend:local
+          ports:
+            - containerPort: 8501
+          readinessProbe:
+            httpGet:
+              path: "/_stcore/health"
+              port: 8501
+          envFrom:
+            - secretRef:
+                name: rag-api-secrets
+                optional: true
+          resources:
+            requests:
+              cpu: 100m
+              memory: 256Mi
+            limits:
+              cpu: "1"
+              memory: 1Gi
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: ["ALL"]
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: rag-streamlit
+  labels:
+    app.kubernetes.io/part-of: rag-pipeline-performance-monitoring
+spec:
+  selector:
+    app: rag-streamlit
+  ports:
+    - port: 8501
+      targetPort: 8501

@@ -1,0 +1,71 @@
+name: ci
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # Install exactly the pinned lock, then the project editable without
+      # re-resolving dependencies so CI cannot drift from requirements.lock.
+      - run: python -m venv .venv && .venv/bin/pip install -r requirements.lock && .venv/bin/pip install --no-deps -e .
+      - run: .venv/bin/ruff check .
+      - run: .venv/bin/ruff format --check .
+      - run: .venv/bin/mypy
+      - run: .venv/bin/pytest -q -m "not integration"
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    services:
+      postgres:
+        image: pgvector/pgvector:pg17
+        env:
+          POSTGRES_USER: test
+          POSTGRES_PASSWORD: test
+          POSTGRES_DB: test
+        ports: ["5433:5432"]
+        options: >-
+          --health-cmd "pg_isready -U test -d test" --health-interval 5s
+          --health-timeout 5s --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m venv .venv && .venv/bin/pip install -r requirements.lock && .venv/bin/pip install --no-deps -e .
+      - run: scripts/run_checks.sh --integration
+  security-and-sbom:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m venv .venv && .venv/bin/pip install -r requirements.lock
+      - name: Generate lock-based CycloneDX SBOM
+        run: .venv/bin/python scripts/generate_sbom.py --requirements requirements.lock --output dist/sbom.cdx.json
+      - name: Dependency licence and SBOM validation
+        run: >-
+          .venv/bin/python scripts/check_supply_chain.py
+          --requirements requirements.lock
+          --licences-out dist/licence-inventory.json
+          --sbom dist/sbom.cdx.json
+      - name: Secret scan (local pattern fallback, no credential fixture)
+        run: >-
+          .venv/bin/python scripts/check_supply_chain.py
+          --requirements requirements.lock
+          --secret-scan
+      - uses: actions/upload-artifact@v4
+        with:
+          name: supply-chain-evidence
+          path: |
+            dist/sbom.cdx.json
+            dist/licence-inventory.json
